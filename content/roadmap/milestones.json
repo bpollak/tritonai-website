@@ -273,12 +273,13 @@
       "period": "Q1 2027 — Operate",
       "title": "Path to Supported Services",
       "status": "In development",
-      "summary": "Early 2027 work centers on making what is already in use dependable: a support model for the TritonAI Harness, security review and separate environments for hosted apps, and the next integrations for Class Planner. These are current priorities without committed launch dates.",
+      "summary": "Early 2027 work centers on making what is already in use dependable: a support model for the TritonAI Harness, security review and separate environments for hosted apps, and the next integrations for Class Planner. A cash receipts workflow is also in development. These are current priorities without committed launch dates.",
       "details": [
         "For the TritonAI Harness, the priorities are a longer-term support model, release practices, and usage observability for the pilot.",
         "Further security review and separate development and production environments are planned for Campus App Hosting before the service opens to more teams.",
         "Class Planner integration work continues on campus sign-in and direct data feeds from the student system. In-app booking, degree-audit integration, and later AI features depend on additional campus APIs and review.",
-        "A reviewed path for contributing MCP integrations and data-source patterns to the Skills Library is being prepared."
+        "A reviewed path for contributing MCP integrations and data-source patterns to the Skills Library is being prepared.",
+        "A cash receipts workflow is in development with Business and Financial Services. It is designed to draft receipt details for staff to review and correct, and it will be tested with that team before any production use."
       ],
       "links": [
         { "label": "TritonAI Harness", "href": "/developer-apis/harness.html" },
