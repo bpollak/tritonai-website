@@ -208,10 +208,10 @@
       "summary": "The TritonAI Harness now has a public access and installation path. The pilot is expanding through reusable skills, supported hosting, shared project knowledge, and governance for broader agent work.",
       "details": [
         "The TritonAI Harness pilot now has a public Gateway request, billing, installer, and setup path. Students request Gateway keys for projects through RAIN's Raindrop portal, which reviews each project and issues approved keys for the campus-hosted model pilot. Broader adoption remains staged.",
-        "Class Planner is in production for schedule planning. Further integration work covers campus sign-in, schedule-of-classes data, and seat counts. In-app booking, degree-audit integration, and later AI features depend on additional campus APIs and review.",
+        "Class Planner is in production for schedule planning and now includes Winter 2027 schedule data. Integration work continues on campus sign-in and direct student-system data feeds. In-app booking, degree-audit integration, and later AI features depend on additional campus APIs and review.",
         "Fall instructional AI signup is open for instructors to request a Canvas course tutor. Self-service course activation remains in development.",
-        "Campus App Hosting continues with limited-scope proof-of-concept apps and a shared-responsibility path to support.",
-        "The live UCSD Skills Library publishes reusable skills and is preparing a reviewed path for community contributions, MCP integrations, and data-source patterns. The Citizen Developer Guide now helps teams scope a first project and choose a supported delivery path.",
+        "Campus App Hosting now runs its first production apps, including Passport Visitor Management and Class Planner, under a shared-responsibility path to support. Further security review and separate development and production environments are planned before the service opens to more teams.",
+        "The live UCSD Skills Library publishes reusable skills and accepts community submissions, which go through review before publication. A reviewed path for contributing MCP integrations and data-source patterns is still being prepared. The Citizen Developer Guide now helps teams scope a first project and choose a supported delivery path.",
         "Personal Harness memory is available in the stable desktop release. Shared team and project memory remains in design, including ownership, access, de-identification, and source review before reuse.",
         "Academic advising remains in a scoped prototype and build phase.",
         "Governance and observability work is documenting data, security, reliability, and operational requirements before broader access."
@@ -220,20 +220,22 @@
         { "label": "Get Harness access", "href": "/developer-apis/start.html" },
         { "label": "Skills library", "href": "/skills/index.html" },
         { "label": "TritonGPT Class Planner", "href": "/use-cases/class-planner.html" },
+        { "label": "Class Planner App", "href": "/use-cases/class-planner-app.html" },
+        { "label": "Passport Visitor Management", "href": "/use-cases/passport-app.html" },
         { "label": "Join instructional AI", "href": "/tritongpt/instruction.html" },
         { "label": "Build with TritonAI", "href": "/developer-apis/index.html" },
         { "label": "Trust and architecture", "href": "/about/trust-architecture.html" },
         { "label": "View the Harness access update", "href": "/about/tritonai-updates.html#2026-08-21-harness-builder-resources" }
       ],
       "owner": "TritonAI platform and solutions teams",
-      "lastReviewed": "2026-11-23",
-      "source": "Public builder pages including the Developer APIs get-started page, Harness stable v0.4.2 release, and the September 30 and October 1, 2026 TritonAI team planning review; reviewed November 23, 2026",
+      "lastReviewed": "2026-11-30",
+      "source": "Public builder pages including the Developer APIs get-started page, the Skills Library, and the Class Planner and Passport use cases; Harness stable v0.4.2 release; the September 30 and October 1, 2026 TritonAI team planning review; and approved TritonAI team project records; reviewed November 30, 2026",
       "relatedSlides": ["TritonGPT Initiative", "AI Roadmap 2026 — Quarter 3", "Citizen Developer Ecosystem", "Campus App Hosting", "harness-memory-architecture", "harness-memory-scale-ucsd"],
       "icon": "wrench",
       "highlights": [
         { "value": "Access path live", "label": "TritonAI Harness" },
         { "value": "Library live", "label": "Skills and connectors" },
-        { "value": "Proofs of concept", "label": "Hosted apps" }
+        { "value": "First apps live", "label": "Hosted apps" }
       ]
     },
     {
@@ -246,7 +248,7 @@
         "AI use-case office hours are sharing staff-built agent workflows and lessons from supervised development.",
         "Campus outreach focuses on faculty and staff in this launch wave. Student outreach remains a separate coordination effort with teaching and learning partners.",
         "Readiness and follow-up measures will track access, use, connected tools, and safeguards.",
-        "The Skills Library contribution path will combine automated checks with human review before publication."
+        "The Skills Library contribution path combines automated checks with human review before publication."
       ],
       "links": [
         { "label": "Get Harness access", "href": "/developer-apis/start.html" },
@@ -257,8 +259,8 @@
         { "label": "Explore Connect", "href": "/connect/index.html" }
       ],
       "owner": "TritonAI program, platform team, and learning partners",
-      "lastReviewed": "2026-10-15",
-      "source": "Published Discovery Series, certificate, Connect, and builder pages; October 14, 2026 Discovery Series publication and the Today@UCSD feature of October 7, 2026",
+      "lastReviewed": "2026-11-30",
+      "source": "Published Discovery Series, certificate, Connect, Skills Library, and builder pages; October 14, 2026 Discovery Series publication and the Today@UCSD feature of October 7, 2026; reviewed November 30, 2026",
       "relatedSlides": ["AI Roadmap 2026 — Quarter 3", "Citizen Developer Ecosystem"],
       "icon": "user",
       "highlights": [
