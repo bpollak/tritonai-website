@@ -1,6 +1,6 @@
 {
   "title": "TritonAI Roadmap",
-  "description": "A public, status-based view of approved TritonAI work from the 2023 chatbot launch through the 2026 governed builder path. The platform now serves 73,000+ students, faculty, and staff. Completed work links to verified program updates when a corresponding public update is available.",
+  "description": "A public, status-based view of approved TritonAI work from the 2023 chatbot launch through the 2026 governed builder path and current priorities for early 2027. The platform now serves 73,000+ students, faculty, and staff. Completed work links to verified program updates when a corresponding public update is available.",
   "owner": "TritonAI program",
   "lastReviewed": "2026-08-22",
   "source": "TritonAI Ecosystem Timeline and AI Roadmap 2026 Q1-Q3, approved TritonAI team project records, and public product pages",
@@ -208,10 +208,10 @@
       "summary": "The TritonAI Harness now has a public access and installation path. The pilot is expanding through reusable skills, supported hosting, shared project knowledge, and governance for broader agent work.",
       "details": [
         "The TritonAI Harness pilot now has a public Gateway request, billing, installer, and setup path. Students request Gateway keys for projects through RAIN's Raindrop portal, which reviews each project and issues approved keys for the campus-hosted model pilot. Broader adoption remains staged.",
-        "Class Planner is in production for schedule planning and now includes Winter 2027 schedule data. Integration work continues on campus sign-in and direct student-system data feeds. In-app booking, degree-audit integration, and later AI features depend on additional campus APIs and review.",
+        "Class Planner is in production for schedule planning and now includes Winter 2027 schedule data.",
         "Fall instructional AI signup is open for instructors to request a Canvas course tutor. Self-service course activation remains in development.",
-        "Campus App Hosting now runs its first production apps, including Passport Visitor Management and Class Planner, under a shared-responsibility path to support. Further security review and separate development and production environments are planned before the service opens to more teams.",
-        "The live UCSD Skills Library publishes reusable skills and accepts community submissions, which go through review before publication. A reviewed path for contributing MCP integrations and data-source patterns is still being prepared. The Citizen Developer Guide now helps teams scope a first project and choose a supported delivery path.",
+        "Campus App Hosting now runs its first production apps, including Passport Visitor Management and Class Planner, under a shared-responsibility path to support.",
+        "The live UCSD Skills Library publishes reusable skills and accepts community submissions, which go through review before publication. The Citizen Developer Guide now helps teams scope a first project and choose a supported delivery path.",
         "Personal Harness memory is available in the stable desktop release. Shared team and project memory remains in design, including ownership, access, de-identification, and source review before reuse.",
         "Academic advising remains in a scoped prototype and build phase.",
         "Governance and observability work is documenting data, security, reliability, and operational requirements before broader access."
@@ -270,7 +270,35 @@
       ]
     },
     {
-      "period": "Beyond Q3 2026",
+      "period": "Q1 2027 — Operate",
+      "title": "Path to Supported Services",
+      "status": "In development",
+      "summary": "Early 2027 work centers on making what is already in use dependable: a support model for the TritonAI Harness, security review and separate environments for hosted apps, and the next integrations for Class Planner. These are current priorities without committed launch dates.",
+      "details": [
+        "For the TritonAI Harness, the priorities are a longer-term support model, release practices, and usage observability for the pilot.",
+        "Further security review and separate development and production environments are planned for Campus App Hosting before the service opens to more teams.",
+        "Class Planner integration work continues on campus sign-in and direct data feeds from the student system. In-app booking, degree-audit integration, and later AI features depend on additional campus APIs and review.",
+        "A reviewed path for contributing MCP integrations and data-source patterns to the Skills Library is being prepared."
+      ],
+      "links": [
+        { "label": "TritonAI Harness", "href": "/developer-apis/harness.html" },
+        { "label": "Class Planner App", "href": "/use-cases/class-planner-app.html" },
+        { "label": "Skills library", "href": "/skills/index.html" },
+        { "label": "Bring a campus workflow", "href": "/about/get-involved.html" }
+      ],
+      "owner": "TritonAI platform and solutions teams",
+      "lastReviewed": "2026-11-30",
+      "source": "Approved TritonAI team project records and November 2026 team planning; public builder, use-case, and Skills Library pages; reviewed November 30, 2026",
+      "relatedSlides": ["Citizen Developer Ecosystem", "Campus App Hosting"],
+      "icon": "cog",
+      "highlights": [
+        { "value": "Support model", "label": "TritonAI Harness" },
+        { "value": "Security review", "label": "Hosted apps" },
+        { "value": "Integrations", "label": "Class Planner" }
+      ]
+    },
+    {
+      "period": "Beyond Q1 2027",
       "title": "Governed agency at campus scale",
       "status": "Exploring",
       "summary": "Evaluating repeatable, supervised agent workflows that can use approved tools and connectors while retaining accountable human review.",

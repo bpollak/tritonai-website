@@ -441,12 +441,12 @@ for (const [index, milestone] of (roadmapContent.items || []).entries()) {
   const milestoneMissing = missingFields(milestone, ["period", "title", "status", "summary", "owner", "lastReviewed", "source"]);
   if (milestoneMissing.length) contentFindings.push({ source: `roadmap/milestones.json#${index + 1}`, issue: `Missing fields: ${milestoneMissing.join(", ")}` });
   if (!allowedStatuses.has(milestone.status)) contentFindings.push({ source: `roadmap/milestones.json#${index + 1}`, issue: `Unknown status: ${milestone.status}` });
-  if (/2026/.test(milestone.period)) {
+  if (/202[67]/.test(milestone.period)) {
     if (!Array.isArray(milestone.details) || milestone.details.length < 3 || milestone.details.some((detail) => typeof detail !== "string" || detail.trim().length < 20)) {
-      contentFindings.push({ source: `roadmap/milestones.json#${index + 1}`, issue: "2026 roadmap milestones need at least three useful public detail points" });
+      contentFindings.push({ source: `roadmap/milestones.json#${index + 1}`, issue: "Current roadmap milestones need at least three useful public detail points" });
     }
     if (!Array.isArray(milestone.links) || milestone.links.length < 2 || milestone.links.some((link) => missingFields(link, ["label", "href"]).length)) {
-      contentFindings.push({ source: `roadmap/milestones.json#${index + 1}`, issue: "2026 roadmap milestones need at least two related public resources" });
+      contentFindings.push({ source: `roadmap/milestones.json#${index + 1}`, issue: "Current roadmap milestones need at least two related public resources" });
     }
   }
 }
@@ -1285,8 +1285,8 @@ for (const page of htmlFiles) {
     }
   }
   if (route === "/about/roadmap.html") {
-    const currentItems = (roadmapContent.items || []).filter((item) => /2026/.test(item.period));
-    const historyItems = (roadmapContent.items || []).filter((item) => !/2026/.test(item.period));
+    const currentItems = (roadmapContent.items || []).filter((item) => /202[67]/.test(item.period));
+    const historyItems = (roadmapContent.items || []).filter((item) => !/202[67]/.test(item.period));
     const expectedDetails = currentItems.reduce((total, item) => total + (item.details || []).length, 0);
     const expectedLinks = (roadmapContent.items || []).reduce((total, item) => total + (item.links || []).length, 0);
     if ($(".roadmap-status-key").length !== 1 || $(".roadmap-status-key li").length !== 4) {
