@@ -19,6 +19,7 @@ bannerMode: abstract
     <div class="col-md-7 hub-split-copy">
       <h2 id="connect-intro-heading">The best way to learn AI is by doing</h2>
       <p class="hub-lede">The best way to learn AI is by doing — and by sharing what you learn along the way. TritonAI Connect brings together the communities, communications, and updates that keep you connected to AI at UC San Diego. Join a community of practice like the TritonAI Tools Working Group or the n8n Automation Working Group or bring your questions to AI Consulting Hours. Whether you want to swap experiments, ask questions, or stay in the loop, there's a place for you here.</p>
+      <p><a class="btn btn-primary" href="/connect/peer-connect.html">Get matched with a peer mentor</a></p>
     </div>
     <div class="col-md-5">
       <figure class="triton-graphic triton-choice-lens hub-quote-card" aria-labelledby="connect-ways-heading">

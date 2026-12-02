@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" role="img" aria-hidden="true">
+  <defs>
+    <linearGradient id="peerSessionsBackground" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#16243f"/>
+      <stop offset=".55" stop-color="#1d3557"/>
+      <stop offset="1" stop-color="#0e2c3c"/>
+    </linearGradient>
+    <linearGradient id="peerSessionsBlue" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4f8fd9"/>
+      <stop offset="1" stop-color="#2b6cb0"/>
+    </linearGradient>
+    <linearGradient id="peerSessionsTeal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#39c6c8"/>
+      <stop offset="1" stop-color="#157f83"/>
+    </linearGradient>
+    <linearGradient id="peerSessionsGold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f5cd74"/>
+      <stop offset="1" stop-color="#d79d31"/>
+    </linearGradient>
+    <filter id="peerSessionsShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="18" stdDeviation="24" flood-color="#020814" flood-opacity=".34"/>
+    </filter>
+  </defs>
+
+  <rect width="1600" height="1000" fill="url(#peerSessionsBackground)"/>
+  <g fill="none" stroke="#ffffff" stroke-opacity=".07">
+    <circle cx="310" cy="150" r="210"/>
+    <circle cx="1320" cy="830" r="260"/>
+    <path d="M110 900C360 710 590 660 820 700s440 180 660 10"/>
+  </g>
+  <g fill="#ffffff" opacity=".15">
+    <circle cx="240" cy="230" r="5"/>
+    <circle cx="560" cy="120" r="4"/>
+    <circle cx="1100" cy="160" r="5"/>
+    <circle cx="1470" cy="500" r="5"/>
+    <circle cx="250" cy="880" r="6"/>
+    <circle cx="1180" cy="900" r="4"/>
+  </g>
+
+  <g filter="url(#peerSessionsShadow)">
+    <rect x="120" y="180" width="360" height="350" rx="32" fill="url(#peerSessionsBlue)"/>
+    <text x="162" y="250" font-family="Arial, Helvetica, sans-serif" font-size="52" font-weight="700" fill="#ffffff" opacity=".55">01</text>
+    <g fill="none" stroke="#ffffff" stroke-width="14">
+      <circle cx="300" cy="380" r="86"/>
+      <circle cx="300" cy="380" r="50"/>
+      <circle cx="300" cy="380" r="16" fill="#ffffff"/>
+    </g>
+  </g>
+
+  <g filter="url(#peerSessionsShadow)">
+    <rect x="620" y="180" width="360" height="350" rx="32" fill="url(#peerSessionsTeal)"/>
+    <text x="662" y="250" font-family="Arial, Helvetica, sans-serif" font-size="52" font-weight="700" fill="#ffffff" opacity=".55">02</text>
+    <g fill="none" stroke="#ffffff" stroke-width="14" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="700" y="280" width="145" height="175" rx="16"/>
+      <path d="M730 330h85M730 370h65M730 410h45"/>
+      <path d="M790 475l55-55 30 30-55 55-38 8z"/>
+    </g>
+  </g>
+
+  <g filter="url(#peerSessionsShadow)">
+    <rect x="1120" y="180" width="360" height="350" rx="32" fill="url(#peerSessionsGold)"/>
+    <text x="1162" y="250" font-family="Arial, Helvetica, sans-serif" font-size="52" font-weight="700" fill="#26364e" opacity=".6">03</text>
+    <g fill="none" stroke="#26364e" stroke-width="14" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="1300" cy="380" r="86"/>
+      <path d="M1258 382l30 30 56-66"/>
+    </g>
+  </g>
+
+  <g stroke="#f5cd74" stroke-width="8" stroke-dasharray="4 18" stroke-linecap="round" fill="none">
+    <path d="M484 355h130"/>
+    <path d="M984 355h130"/>
+  </g>
+
+  <g filter="url(#peerSessionsShadow)">
+    <rect x="250" y="640" width="1100" height="220" rx="32" fill="#284765"/>
+    <g fill="none" stroke="#f5cd74" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="390" cy="750" r="24"/>
+      <path d="M378 750l9 9 16-19"/>
+      <circle cx="480" cy="750" r="24"/>
+      <path d="M468 750l9 9 16-19"/>
+      <circle cx="570" cy="750" r="24"/>
+      <path d="M558 750l9 9 16-19"/>
+    </g>
+    <g stroke="#ffffff" stroke-width="10" stroke-linecap="round" fill="none" opacity=".6">
+      <path d="M640 750h180" stroke-dasharray="4 16"/>
+      <path d="M806 730l24 20-24 20"/>
+    </g>
+    <g fill="none" stroke="#ffffff" stroke-width="11" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M900 700v100"/>
+      <path d="M900 700l100 28-100 28"/>
+    </g>
+  </g>
+</svg>
