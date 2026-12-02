@@ -74,7 +74,6 @@ bannerMode: abstract
   <div class="hub-heading">
     <p class="home-kicker">THE HANDOFF</p>
     <h2 id="peer-handoff-heading">Where the handoff leads</h2>
-    <p>Session 3 ends with an introduction to a community that fits what you want to do next. Each one is part of TritonAI Connect.</p>
   </div>
   <div class="row">
     <div class="col-md-6">
