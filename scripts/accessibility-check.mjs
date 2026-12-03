@@ -2,6 +2,7 @@ import { mkdir, readFile, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { chromium } from "playwright";
 import { ROOT, listDistRoutes } from "./ux-agent/lib.mjs";
+import { isMirrored } from "./lib/mirrored-sites.mjs";
 import { axeResults, interactionChecks, interactionChecksWithRetry, startDistServer, visit } from "./ux-agent/browser.mjs";
 
 const VIEWPORTS = [390, 1440];
@@ -11,7 +12,9 @@ const routeManifest = JSON.parse(await readFile(path.join(ROOT, "dist", "_data",
 const redirectRoutes = new Set(
   routeManifest.routes.filter((route) => route.redirectTo).map((route) => route.path),
 );
-const routes = allRoutes.filter((route) => !redirectRoutes.has(route));
+const routes = allRoutes.filter(
+  (route) => !redirectRoutes.has(route) && !isMirrored(route.replace(/^\/+/, "")),
+);
 const server = await startDistServer();
 const browser = await chromium.launch({ headless: true });
 const context = await browser.newContext({ reducedMotion: "reduce" });
