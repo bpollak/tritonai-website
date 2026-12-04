@@ -70,7 +70,8 @@
       "description": "Join us Dec. 14, 2026, at 10:30 a.m. as campus staff demonstrate AI use cases in everyday work and share the steps you can try at your own pace.",
       "image": "/_images/homepage/ai-town-hall-hero.png",
       "optimizedImage": "/_images/homepage/ai-town-hall-hero-2048.webp",
-      "imageAlt": "Navy and blue abstract circles with yellow accent points",
+      "mobileImage": "/_images/homepage/ai-town-hall-hero-828.webp",
+      "imageAlt": "Abstract meeting circle with connected people",
       "link": "https://ucsd.zoom.us/webinar/register/WN_Xm4nPvW1R2KB1iUm4GTonQ#/registration",
       "linkLabel": "Register now"
     }
