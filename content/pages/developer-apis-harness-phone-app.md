@@ -21,7 +21,7 @@ bannerMode: abstract
 <p class="home-kicker">Early beta</p>
 <h2 id="phone-intro-heading">Ask your work computer from your phone</h2>
 <p class="hub-lede">TritonAI Harness Chat is an iPhone companion for <a href="/developer-apis/harness.html">TritonAI Harness</a>. You ask in your own words on your phone. The assistant on your Mac or PC does the work, and the answer appears in one conversation.</p>
-<p>The app is in early beta testing, and parts of it will change. It is a free download from the <a href="https://apps.apple.com/app/id6837802331">App Store</a>. See <a href="/harness-chat/">the app’s own site</a> for an overview.</p>
+<p>The app is in early beta testing, and parts of it will change. It is a free download from the <a href="https://apps.apple.com/app/id6837802331">App Store</a>. See <a href="https://tritonai.ucsd.edu/harness-chat/">the app’s own site</a> for an overview.</p>
 </div>
 <div class="col-md-4">
 <aside class="hub-note-card">

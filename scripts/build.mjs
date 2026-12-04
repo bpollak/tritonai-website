@@ -7,7 +7,7 @@ import MarkdownIt from "markdown-it";
 import { loadCatalog, renderSection } from "./lib/model-catalog.mjs";
 import { HARNESS_RELEASE_PAGE, releaseFragment, releaseSummaryIssues, guidedInstallerIssues } from "./lib/harness-releases.mjs";
 import { applyHarnessPageMetadata } from "./lib/harness-page-metadata.mjs";
-import { copyMirroredSites } from "./lib/mirrored-sites.mjs";
+import { copyMirroredSites, MIRRORED_SITES } from "./lib/mirrored-sites.mjs";
 import { STABLE_FEATURES_FILE, applyHarnessFeatureMap, stableFeatureIssues } from "./lib/harness-features.mjs";
 
 
@@ -1121,6 +1121,9 @@ function prefixInternalUrl(value, relativePath) {
     const parsed = new URL(value, OFFICIAL_ORIGIN);
     if (/^https?:\/\//i.test(value) && parsed.origin !== OFFICIAL_ORIGIN) return value;
     if (/^https?:\/\//i.test(value) && parsed.origin === OFFICIAL_ORIGIN) {
+      // Mirrors are separate projects copied into the root build only, so their
+      // production URLs must not be rewritten into a base-path deployment.
+      if (MIRRORED_SITES.some((name) => parsed.pathname === `/${name}` || parsed.pathname.startsWith(`/${name}/`))) return value;
       candidate = `${parsed.pathname}${parsed.search}${parsed.hash}`;
     }
   } catch {
