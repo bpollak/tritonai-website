@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "owner": "TritonAI",
   "source": "https://tritonai.ucsd.edu/ and the published TritonAI Discovery Series",
-  "lastReviewed": "2026-10-05",
+  "lastReviewed": "2026-12-04",
   "rotationIntervalMs": 7000,
   "slides": [
     {
@@ -62,6 +62,17 @@
       "imageAlt": "Abstract blue circles, layers, and connecting lines on a navy background",
       "link": "/developer-apis/index.html",
       "linkLabel": "Explore Build resources"
+    },
+    {
+      "id": "ai-town-hall",
+      "title": "AI Town Hall",
+      "accent": "Practical AI in everyday work",
+      "description": "Join us Dec. 14, 2026, at 10:30 a.m. as campus staff demonstrate AI use cases in everyday work and share the steps you can try at your own pace.",
+      "image": "/_images/homepage/ai-town-hall-hero.png",
+      "optimizedImage": "/_images/homepage/ai-town-hall-hero-2048.webp",
+      "imageAlt": "Navy and blue abstract circles with yellow accent points",
+      "link": "https://ucsd.zoom.us/webinar/register/WN_Xm4nPvW1R2KB1iUm4GTonQ#/registration",
+      "linkLabel": "Register now"
     }
   ]
 }
