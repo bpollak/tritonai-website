@@ -27,9 +27,10 @@ bannerMode: abstract
 <p class="hub-section-action harness-actions">
 <a class="btn btn-primary" href="/developer-apis/start.html">Get started</a>
 <a class="btn btn-primary harness-training-link" href="/training/harness/">Start training</a>
+<a class="btn btn-default" href="https://tritonai.ucsd.edu/harness-chat/">Get the iPhone app</a>
 </p>
 <p>Already have a key? <a href="/developer-apis/start.html#harness">Download and set up</a>.</p>
-<p class="small"><a href="/skills/index.html">Browse Skills Library</a> · <a href="/developer-apis/harness-release-notes.html">Release notes</a> · <a href="https://tritonai.ucsd.edu/harness-chat/">iPhone app (early beta testing)</a></p>
+<p class="small"><a href="/skills/index.html">Browse Skills Library</a> · <a href="/developer-apis/harness-release-notes.html">Release notes</a></p>
 </div>
 <div class="col-md-5 hub-split-media">
 <figure class="build-architecture" aria-describedby="harness-architecture-caption">
@@ -115,6 +116,20 @@ bannerMode: abstract
 </article>
 </div>
 <p class="hfm-footnote">Skill examples include skills that come with plugins, optional Commons skills from <strong>Settings &gt; Skills</strong>, and campus-provided skills such as Hosting readiness, which installs separately. Based on the stable <span data-harness-feature-version></span> release. <a href="#integrations-heading">Plugin details</a> · <a href="#skills-heading">Skills Library</a></p>
+</div>
+</section>
+
+<section class="hub-section hub-subscribe" id="harness-iphone-app" aria-labelledby="harness-iphone-app-heading">
+<div class="row hub-split hub-split-align-center">
+<div class="col-md-8">
+<p class="home-kicker">iPhone app · Early beta</p>
+<h2 id="harness-iphone-app-heading">Take the Harness with you</h2>
+<p>TritonAI Harness Chat is the phone side of TritonAI Harness. Start a chat at your desk and keep going on your phone, or ask from your phone and pick it up at your desk. Your computer does the work, with the plugins and skills you already set up.</p>
+<p class="small"><a href="https://apps.apple.com/app/id6837802331">Download on the App Store</a> · <a href="https://tritonai.ucsd.edu/harness-chat/support.html">Setup and support</a> · <a href="https://tritonai.ucsd.edu/harness-chat/privacy.html">Privacy statement</a></p>
+</div>
+<div class="col-md-4 hub-subscribe-action">
+<a class="btn btn-primary btn-lg" href="https://tritonai.ucsd.edu/harness-chat/">See the iPhone app</a>
+</div>
 </div>
 </section>
 
