@@ -201,6 +201,8 @@ Do not add new broken internal targets.
 
 `mirrors/harness-chat/` is the TritonAI Harness Chat site, a separate project that lives in `bpollak/harness-chat` and publishes itself to GitHub Pages. A production build copies it unchanged to `/harness-chat/`, so it is also served at `tritonai.ucsd.edu/harness-chat/`. It is not a Decorator page: the build does not rewrite it, the checks for this site do not read it, and it is not in the navigation or the sitemap.
 
+Everything about the phone app lives in that mirror: the overview (`index.html`), setup and support (`support.html`) and the privacy statement (`privacy.html`). The two older routes `/developer-apis/harness-phone-app.html` and `/developer-apis/harness-phone-app-privacy.html` are kept only as redirects to them, because the App Store listing links to those addresses. Do not remove them.
+
 Do not edit the mirror here. Change the source repository, then run `npm run sync:harness-chat` and commit the result. `scripts/lib/mirrored-sites.mjs` lists the mirrors.
 
 ## Crawl safety
