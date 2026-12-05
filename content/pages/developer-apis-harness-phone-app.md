@@ -3,10 +3,10 @@ title: TritonAI Harness Chat for iPhone
 path: /developer-apis/harness-phone-app.html
 description: Set up and get help with TritonAI Harness Chat, the iPhone companion for TritonAI Harness on your Mac or PC.
 eyebrow: Build with TritonAI
-lastReviewed: 2026-11-25
+lastReviewed: 2026-12-05
 audiences: [staff, faculty, researchers, developers]
 owner: TritonAI
-source: "TritonAI Harness Chat 1.0 in-app setup guide and TritonAI Harness Sharing and access settings"
+source: "TritonAI Harness Chat 1.4 in-app setup guide and App Store listing; TritonAI Harness Sharing and access settings"
 canonicalUrl: /developer-apis/harness-phone-app.html
 relatedSlides: [platform-architecture, Citizen Developer Ecosystem]
 landingHub: true
@@ -20,7 +20,7 @@ bannerMode: abstract
 <div class="col-md-8 hub-split-copy">
 <p class="home-kicker">Early beta</p>
 <h2 id="phone-intro-heading">Ask your work computer from your phone</h2>
-<p class="hub-lede">TritonAI Harness Chat is an iPhone companion for <a href="/developer-apis/harness.html">TritonAI Harness</a>. You ask in your own words on your phone. The assistant on your Mac or PC does the work, and the answer appears in one conversation.</p>
+<p class="hub-lede">TritonAI Harness Chat is the phone side of <a href="/developer-apis/harness.html">TritonAI Harness</a>. Start a chat at your desk and keep going on your phone, or ask from your phone in your own words. The assistant on your Mac or PC does the work, and the chat is on both.</p>
 <p>The app is in early beta testing, and parts of it will change. It is a free download from the <a href="https://apps.apple.com/app/id6837802331">App Store</a>. See <a href="https://tritonai.ucsd.edu/harness-chat/">the app’s own site</a> for an overview.</p>
 </div>
 <div class="col-md-4">
@@ -141,8 +141,8 @@ bannerMode: abstract
 <div class="col-md-4">
 <article class="panel panel-default hub-action-card">
 <span class="glyphicon glyphicon-comment" aria-hidden="true"></span>
-<h3>One conversation</h3>
-<p>Type or dictate what you need. There are no projects or models to choose. The menu at the top left lists your chats and starts a new one.</p>
+<h3>Your chats, in one list</h3>
+<p>Type or dictate what you need. There are no projects or models to choose. The menu at the top left starts a new chat and lists your chats, including the ones you used on your computer in the last 14 days. Open one and keep going.</p>
 </article>
 </div>
 <div class="col-md-4">
@@ -157,6 +157,27 @@ bannerMode: abstract
 <span class="glyphicon glyphicon-play-circle" aria-hidden="true"></span>
 <h3>Demo</h3>
 <p>Choose Try a demo first on the opening screen to explore the app with sample answers before you connect a computer.</p>
+</article>
+</div>
+<div class="col-md-4">
+<article class="panel panel-default hub-action-card">
+<span class="glyphicon glyphicon-bell" aria-hidden="true"></span>
+<h3>Notifications</h3>
+<p>A notification opens the chat it is about. When the assistant is waiting for your OK, you can answer Yes, once or No from the notification.</p>
+</article>
+</div>
+<div class="col-md-4">
+<article class="panel panel-default hub-action-card">
+<span class="glyphicon glyphicon-folder-close" aria-hidden="true"></span>
+<h3>Put a chat away</h3>
+<p>Press and hold a chat you started on the phone and choose Archive. The Answers screen keeps everything the assistant wrote for you, with search.</p>
+</article>
+</div>
+<div class="col-md-4">
+<article class="panel panel-default hub-action-card">
+<span class="glyphicon glyphicon-calendar" aria-hidden="true"></span>
+<h3>When the connection ends</h3>
+<p>Settings shows the date your connection to the computer ends. To renew it, create a new link on your computer and choose Reconnect in the app's Settings.</p>
 </article>
 </div>
 </div>

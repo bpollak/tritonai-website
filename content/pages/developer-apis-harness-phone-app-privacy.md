@@ -3,10 +3,10 @@ title: TritonAI Harness Chat Privacy Statement
 path: /developer-apis/harness-phone-app-privacy.html
 description: How the TritonAI Harness Chat iPhone app handles your requests, what it stores on your phone, and which permissions it uses.
 eyebrow: Build with TritonAI
-lastReviewed: 2026-11-26
+lastReviewed: 2026-12-05
 audiences: [staff, faculty, researchers, developers]
 owner: TritonAI
-source: "TritonAI Harness Chat 1.1 privacy manifest and in-app permission descriptions; TritonAI Harness Privacy Statement"
+source: "TritonAI Harness Chat 1.4 privacy manifest and in-app permission descriptions; TritonAI Harness Privacy Statement"
 canonicalUrl: /developer-apis/harness-phone-app-privacy.html
 relatedSlides: [platform-architecture, Citizen Developer Ecosystem]
 landingHub: true
@@ -50,7 +50,7 @@ bannerMode: abstract
 <article class="panel panel-default hub-action-card">
 <span class="glyphicon glyphicon-phone" aria-hidden="true"></span>
 <h3>Stored on your phone</h3>
-<p>The app keeps a copy of your conversation, any messages waiting to send, and a connection key for your computer. The key is held in the iPhone keychain.</p>
+<p>The app keeps a copy of the chats you start on the phone, any messages waiting to send, and a connection key for your computer. The key is held in the iPhone keychain. For a chat from your computer it keeps only the title and the project name. What is in that chat is loaded from your computer while you have it open.</p>
 </article>
 </div>
 <div class="col-md-4">
@@ -70,7 +70,7 @@ bannerMode: abstract
 <h2 id="phone-privacy-notifications-heading">What notifications share</h2>
 <p>If you allow notifications, the app sends a push token to a small relay service run for this app. A push token is a random code Apple gives the app on your phone so notifications can reach it. It is not your phone number.</p>
 <p>The relay stores the token next to a scrambled ID for your computer and uses it only to tell Apple to show a notification. A notification says that a request finished, needs your approval, or has an update.</p>
-<p>Your computer can add a short title for the request, such as "Agenda for Monday's staff meeting". The title is encrypted on your computer with a key that only your computer and your phone hold, so the relay and Apple cannot read it. Your phone decrypts it and shows it in the notification. A notification never includes the answer. To stop the phone from showing the title, turn off "Show what it is about" in the app's Settings.</p>
+<p>Your computer can add a short title for the request, such as "Agenda for Monday's staff meeting". The title is encrypted on your computer with a key that only your computer and your phone hold, so the relay and Apple cannot read it. Your phone decrypts it and shows it in the notification. Two identifiers are encrypted the same way, one for the chat and one for the step that is waiting, so that tapping the notification opens the right chat. A notification never includes the answer. If you answer Yes, once or No from a notification, your answer goes from your phone to your computer, not through the relay. To stop the phone from showing the title, turn off "Show what it is about" in the app's Settings.</p>
 <p>Turning off Notifications in the app's Settings removes the token from the relay.</p>
 </div>
 </section>
