@@ -27,7 +27,7 @@ bannerMode: abstract
 <p class="hub-section-action harness-actions">
 <a class="btn btn-primary" href="/developer-apis/start.html">Get started</a>
 <a class="btn btn-primary harness-training-link" href="/training/harness/">Start training</a>
-<a class="btn btn-default" href="https://tritonai.ucsd.edu/harness-chat/">Get the iPhone app</a>
+<a class="btn btn-default" href="https://tritonai.ucsd.edu/harness-chat/">Get the iPhone app (early beta)</a>
 </p>
 <p>Already have a key? <a href="/developer-apis/start.html#harness">Download and set up</a>.</p>
 <p class="small"><a href="/skills/index.html">Browse Skills Library</a> · <a href="/developer-apis/harness-release-notes.html">Release notes</a></p>
@@ -125,10 +125,11 @@ bannerMode: abstract
 <p class="home-kicker">iPhone app · Early beta</p>
 <h2 id="harness-iphone-app-heading">Take the Harness with you</h2>
 <p>TritonAI Harness Chat is the phone side of TritonAI Harness. Start a chat at your desk and keep going on your phone, or ask from your phone and pick it up at your desk. Your computer does the work, with the plugins and skills you already set up.</p>
+<p><strong>The app is in early beta testing.</strong> A small group of UC San Diego staff is trying it, some things may not work as described, and parts of it will change. Send what you find to <a href="mailto:tritonai@ucsd.edu?subject=TritonAI%20Harness%20Chat%20for%20iPhone">tritonai@ucsd.edu</a>.</p>
 <p class="small"><a href="https://apps.apple.com/app/id6837802331">Download on the App Store</a> · <a href="https://tritonai.ucsd.edu/harness-chat/support.html">Setup and support</a> · <a href="https://tritonai.ucsd.edu/harness-chat/privacy.html">Privacy statement</a></p>
 </div>
 <div class="col-md-4 hub-subscribe-action">
-<a class="btn btn-primary btn-lg" href="https://tritonai.ucsd.edu/harness-chat/">See the iPhone app</a>
+<a class="btn btn-primary btn-lg" href="https://tritonai.ucsd.edu/harness-chat/">See the early beta</a>
 </div>
 </div>
 </section>
