@@ -144,10 +144,16 @@
       "description": "Learn how to use TritonGPT for campus questions, document work, prompting, assistants, and course-specific instructional support.",
       "lastModified": "2026-07-29"
     },
+    "/training-resources/events.html": {
+      "title": "UC San Diego Events and Webinars",
+      "description": "Find upcoming campus events, review past events, and watch recorded TritonAI webinars.",
+      "lastModified": "2026-12-07"
+    },
     "/training-resources/webinars.html": {
-      "title": "UC San Diego AI Webinars",
-      "description": "Watch recorded UC San Diego sessions on TritonGPT, prompting, workflow improvement, and responsible use of AI at work.",
-      "lastModified": "2026-07-29"
+      "title": "UC San Diego Events and Webinars",
+      "description": "Find upcoming campus events, review past events, and watch recorded TritonAI webinars.",
+      "robots": "noindex,follow",
+      "lastModified": "2026-12-07"
     },
     "/tritongpt/bgpt-chat-generator/index.html": {
       "title": "BearGPT Widget Configurator",
