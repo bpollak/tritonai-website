@@ -2,7 +2,7 @@
   "name": "TritonAI",
   "origin": "https://tritonai.ucsd.edu",
   "description": "UC San Diego's trusted ecosystem for using, building, and learning with artificial intelligence.",
-  "lastReviewed": "2026-08-12",
+  "lastReviewed": "2026-12-07",
   "archiveOnlyNewsletterDates": [],
   "navigation": [
     {
@@ -72,12 +72,8 @@
           "href": "/training-resources/prompting/index.html"
         },
         {
-          "label": "AI Webinars",
-          "href": "/training-resources/webinars.html"
-        },
-        {
-          "label": "Faculty AI Symposium",
-          "href": "/training-resources/faculty-ai-symposium.html"
+          "label": "Events and Webinars",
+          "href": "/training-resources/events.html"
         },
         {
           "label": "Certificate",

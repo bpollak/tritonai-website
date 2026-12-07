@@ -3,7 +3,7 @@ title: TritonAI Learn
 path: /training-resources/index.html
 description: Generative AI training, prompting guides, webinars, and role-based learning paths for the UC San Diego community.
 eyebrow: Training and resources
-lastReviewed: 2026-10-01
+lastReviewed: 2026-12-07
 audiences: [students, faculty, staff, developers, leaders]
 source: TritonAI training catalog and UC San Diego learning resources
 canonicalUrl: /training-resources/index.html
@@ -41,15 +41,15 @@ bannerMode: abstract
 <li><strong><a href="/training-resources/tritongpt/index.html">TritonGPT Guide</a></strong><span>Learn how to use TritonGPT, UC San Diego's own AI assistant.</span></li>
 <li><strong><a href="/training-resources/prompting/index.html">Prompting Guides</a></strong><span>Write clearer prompts and get better results with frameworks and examples.</span></li>
 <li><strong><a href="https://youtube.com/playlist?list=PLZoL-14Q0aIkY5gnibNuZZh3X0ikY6VGA&si=Ij44uFTU1rS4YwVH">Everyday AI</a></strong><span>Short videos of everyday AI use cases.</span></li>
-<li><strong><a href="/training-resources/webinars.html">Webinars and workshops</a></strong><span>This webinar series shows how AI is being used across campus to streamline workflows, support decision-making, and enhance learning.</span></li>
+<li><strong><a href="/training-resources/events.html">Events and webinars</a></strong><span>Find upcoming sessions, review past events, and watch recorded webinars from across campus.</span></li>
 <li><strong><a href="https://ai.universityofcalifornia.edu/tools-and-resources/">UC wide resources</a></strong><span>Training and AI guidance shared by the University of California system.</span></li>
 </ul>
 <p class="hub-body">Looking for something tailored to your team or unit? Request a customizable AI training or workshop designed around your goals.</p>
 <p class="hub-section-action"><a class="btn btn-default" href="https://osi.ucsd.edu/contact-us/index.html">Request a training</a></p></div>
 </section>
 
-<section class="hub-section" aria-labelledby="webinars-heading">
-<div class="row hub-split hub-split-align-center"><div class="col-md-7 hub-split-copy"><p class="home-kicker">Step 03 — Go deeper</p><h2 id="webinars-heading">Discover AI webinars</h2><p>Want to see how people across campus are putting AI to work? Explore our AI webinars to find out more about the work happening around AI, with sessions, real use cases, and the ideas shaping what's next.</p><p><a class="btn btn-primary" href="/training-resources/webinars.html">Explore AI webinars</a></p></div></div>
+<section class="hub-section" aria-labelledby="events-heading">
+<div class="row hub-split hub-split-align-center"><div class="col-md-7 hub-split-copy"><p class="home-kicker">Step 03 — Go deeper</p><h2 id="events-heading">Discover AI events and webinars</h2><p>Want to see how people across campus are putting AI to work? Explore upcoming sessions, past events, and recorded webinars to find out more about the work happening around AI.</p><p><a class="btn btn-primary" href="/training-resources/events.html">Explore events and webinars</a></p></div></div>
 </section>
 
 <section class="hub-section hub-section-sand hub-full-bleed" aria-labelledby="certificate-heading">
