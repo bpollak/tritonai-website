@@ -14,7 +14,14 @@ relatedSlides: []
 
 <section class="event-section" id="upcoming-events" aria-labelledby="upcoming-events-heading">
   <h2 id="upcoming-events-heading">Upcoming events</h2>
-  <p>No campus events are currently scheduled. New dates will appear here when they are confirmed.</p>
+  <article class="panel panel-default event-archive-card">
+    <div class="panel-body">
+      <p class="event-date">Dec. 14, 2026, 10:30 a.m.</p>
+      <h3>AI Town Hall</h3>
+      <p>Practical AI in everyday work. Join campus staff as they demonstrate AI use cases in everyday work and share the steps you can try at your own pace.</p>
+      <p><a class="btn btn-primary" href="https://ucsd.zoom.us/webinar/register/WN_Xm4nPvW1R2KB1iUm4GTonQ#/registration">Register for AI Town Hall</a></p>
+    </div>
+  </article>
 </section>
 
 <section class="event-section" id="past-events" aria-labelledby="past-events-heading">
