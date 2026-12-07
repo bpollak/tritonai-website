@@ -28,6 +28,14 @@ relatedSlides: []
   <h2 id="past-events-heading">Past events</h2>
   <article class="panel panel-default event-archive-card">
     <div class="panel-body">
+      <p class="event-date">Nov. 12, 2026</p>
+      <h3>Campus AI Town Hall</h3>
+      <p>Building on last spring’s Faculty AI Symposium which showcased faculty innovations that enhance teaching and ease instructional administrative demands, this town hall turns to the administrative side of the university. Staff from across campus will demonstrate the tools and systems they have built with AI for their everyday work and share practical guidance on how you can do the same. You will also leave with resources to help you and your team build AI knowledge with confidence.</p>
+      <p><a class="btn btn-primary" href="https://mediaspace.ucsd.edu/media/Campus+AI+Town+Hall+-+November+12%2C+2026/1_3tieaopp">Watch the Campus AI Town Hall recording</a></p>
+    </div>
+  </article>
+  <article class="panel panel-default event-archive-card">
+    <div class="panel-body">
       <p class="event-date">May 29, 2026</p>
       <h3>Faculty AI Symposium</h3>
       <p>Faculty-led presentations and panel discussions explored AI in teaching, research, and academic practice. Recordings, slides, and the photo archive remain on the symposium page.</p>
