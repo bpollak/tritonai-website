@@ -22,6 +22,14 @@ relatedSlides: []
       <p><a class="btn btn-primary" href="https://ucsd.zoom.us/webinar/register/WN_Xm4nPvW1R2KB1iUm4GTonQ#/registration">Register for AI Town Hall</a></p>
     </div>
   </article>
+  <article class="panel panel-default event-archive-card">
+    <div class="panel-body">
+      <h3>UC AI Conference Series</h3>
+      <p>The UC AI Steering Committee's AI Conference Series will bring together leaders from across the University of California, research institutions, and industry to explore AI across five thematic areas.</p>
+      <p>Conferences will feature keynote presentations, panel discussions, demonstrations, and networking opportunities designed to showcase innovative AI applications and foster collaboration across the UC ecosystem and beyond.</p>
+      <p><a class="btn btn-primary" href="https://ai.universityofcalifornia.edu/ai-conference-series/">Learn more about the UC AI Conference Series</a></p>
+    </div>
+  </article>
 </section>
 
 <section class="event-section" id="past-events" aria-labelledby="past-events-heading">
