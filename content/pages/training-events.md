@@ -3,7 +3,7 @@ title: Events and Webinars
 path: /training-resources/events.html
 description: Find upcoming campus events, review past events, and watch recorded TritonAI webinars.
 eyebrow: Learn
-lastReviewed: 2026-12-07
+lastReviewed: 2026-12-08
 audiences: [students, faculty, staff, developers, leaders]
 source: TritonAI program events and public webinar recordings
 canonicalUrl: /training-resources/events.html
@@ -20,6 +20,15 @@ relatedSlides: []
       <h3>AI Town Hall</h3>
       <p>Practical AI in everyday work. Join campus staff as they demonstrate AI use cases in everyday work and share the steps you can try at your own pace.</p>
       <p><a class="btn btn-primary" href="https://ucsd.zoom.us/webinar/register/WN_Xm4nPvW1R2KB1iUm4GTonQ#/registration">Register for AI Town Hall</a></p>
+    </div>
+  </article>
+  <article class="panel panel-default event-archive-card">
+    <div class="panel-body">
+      <p class="event-date">Wednesday, Jan. 20, 2027, 9:30 to 11 a.m.</p>
+      <h3>TritonAI Harness Introduction</h3>
+      <p>This live session introduces the TritonAI Harness, a workspace-based assistant that goes beyond ordinary chat tools by reading your files, running commands, and carrying work through to completion.</p>
+      <p>We'll begin with a quick review of how it differs from earlier chat assistants, then walk through installing the harness and getting it connected to your machine. From there, you'll learn your way around the initial settings and controls, including sessions, memory, skills, and integrations. Finally, we'll put it to work with real examples, from drafting documents and managing email to automating multi-step tasks in your own projects.</p>
+      <p><a class="btn btn-primary" href="https://uc.sumtotal.host/rcore/c/pillarRedirect?relyingParty=LM&amp;url=app%2fmanagement%2fLMS_ActDetails.aspx%3fActivityId%3d833674%26UserMode%3d0&amp;domain=15">Register for TritonAI Harness Introduction</a></p>
     </div>
   </article>
   <article class="panel panel-default event-archive-card">
