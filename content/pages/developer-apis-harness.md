@@ -3,7 +3,7 @@ title: TritonAI Harness
 path: /developer-apis/harness.html
 description: A local-first agent control surface connecting campus builders to approved models, local files, and UC San Diego systems under human supervision.
 eyebrow: Build with TritonAI
-lastReviewed: 2026-11-04
+lastReviewed: 2026-12-10
 audiences: [staff, faculty, researchers, developers]
 owner: TritonAI
 source: "TritonAI Harness stable release notes and tagged user documentation; packaged plugin composition; UC San Diego AI service guidance"
@@ -437,7 +437,7 @@ Data classification
 <article>
 <span>02</span>
 <h3>UC-hosted models</h3>
-<p>The stable release uses GLM 5.3 Flash as the managed default and also offers GLM 5.3 and Glimmer. Existing selections of available models are preserved. Check the <a href="/developer-apis/index.html#api-gateway">current models and routes</a> for hosting and data-use guidance.</p>
+<p>Choose <strong>Default</strong> for work and everyday tasks or <strong>Heavy</strong> for building and coding. Harness shows the current model name and reasoning options for each choice. Check the <a href="/developer-apis/index.html#api-gateway">current models and routes</a> for hosting and data-use guidance.</p>
 </article>
 </div>
 <div class="col-sm-6 col-md-3">
@@ -495,7 +495,7 @@ Data classification
 <path fill="#FFB900" d="M13 13h10v10H13z"/>
 </svg>
 <h3>Microsoft 365</h3>
-<p>Read Outlook mail and calendars with your signed-in permissions. Unsent email drafts, mail organization, calendar changes, and Teams chat access are separate opt-in abilities. The plugin has no email-send tool; sending to an existing Teams chat requires its own enabled ability.</p>
+<p>Select Connect next to Microsoft 365 and sign in through your browser. You can read Outlook mail and calendars with your signed-in permissions. Unsent email drafts, mail organization, calendar changes, and Teams chat access are separate opt-in abilities. The plugin has no email-send tool; sending to an existing Teams chat requires its own enabled ability.</p>
 </article>
 </div>
 </div>

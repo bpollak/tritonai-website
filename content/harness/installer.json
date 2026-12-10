@@ -3,7 +3,7 @@
   "product": "TritonAI Harness",
   "owner": "TritonAI service team",
   "source": "https://github.com/dbalders/TritonAI-Harness/releases/latest",
-  "lastReviewed": "2026-11-17",
+  "lastReviewed": "2026-12-10",
   "dataClassification": "Public",
   "canonicalUrl": "/developer-apis/start.html",
   "releaseUrl": "https://github.com/dbalders/TritonAI-Harness/releases/latest",
@@ -12,23 +12,23 @@
       "label": "Download for Mac",
       "architecture": "Apple Silicon",
       "format": "DMG",
-      "downloadUrl": "https://github.com/dbalders/TritonAI-Harness/releases/download/v0.4.2/TritonAI-Harness-0.4.2-arm64.dmg",
-      "filename": "TritonAI-Harness-0.4.2-arm64.dmg",
-      "sizeBytes": 300165779,
-      "sha256": "817dd2549498f2be0e0dae6ac43accdbcd5faf995c47de3ebc449e41891e9bba"
+      "downloadUrl": "https://github.com/dbalders/TritonAI-Harness/releases/download/v0.4.3/TritonAI-Harness-0.4.3-arm64.dmg",
+      "filename": "TritonAI-Harness-0.4.3-arm64.dmg",
+      "sizeBytes": 308362231,
+      "sha256": "9ec8a6473f7896c6a83c945fe71c943b7e9a1ced02cede314add8b0826695ead"
     },
     "windows": {
       "label": "Download for Windows",
       "architecture": "x64",
       "format": "Setup EXE",
-      "downloadUrl": "https://github.com/dbalders/TritonAI-Harness/releases/download/v0.4.2/TritonAI-Harness-0.4.2-x64.exe",
-      "filename": "TritonAI-Harness-0.4.2-x64.exe",
-      "sizeBytes": 351542280,
-      "sha256": "1e6863d7577c21d9e9a36e094738fc1ac2d54b1d88041648ca2b308fb93d44ce"
+      "downloadUrl": "https://github.com/dbalders/TritonAI-Harness/releases/download/v0.4.3/TritonAI-Harness-0.4.3-x64.exe",
+      "filename": "TritonAI-Harness-0.4.3-x64.exe",
+      "sizeBytes": 385034600,
+      "sha256": "619d7b3c58c9a44a93567e03f376988734e230ac6f857f8bea04f50aa6a0caf8"
     }
   },
-  "version": "0.4.2",
-  "publishedAt": "2026-11-14T06:34:06Z",
+  "version": "0.4.3",
+  "publishedAt": "2026-12-10T04:37:49Z",
   "guided": {
     "owner": "TritonAI service team",
     "dataClassification": "Public",
@@ -38,26 +38,26 @@
         "label": "Download for Mac",
         "architecture": "Apple Silicon",
         "format": "DMG",
-        "filename": "TritonAI-Installer-0.4.2-arm64.dmg",
-        "sizeBytes": 620144909,
-        "sha256": "70a3d9f5b33584d0a43a91ee737b29bb8773a0748d0ea3f970f996831936d9e5",
-        "downloadUrl": "https://github.com/dbalders/TritonAI-Installer/releases/download/v0.4.2/TritonAI-Installer-0.4.2-arm64.dmg"
+        "filename": "TritonAI-Installer-0.4.3-arm64.dmg",
+        "sizeBytes": 628032870,
+        "sha256": "c45efb6ee08b9dd732c2991eef2cc9ee6c19eb19980cd3f26488e3f14aaa609c",
+        "downloadUrl": "https://github.com/dbalders/TritonAI-Installer/releases/download/v0.4.3/TritonAI-Installer-0.4.3-arm64.dmg"
       },
       "windows": {
         "label": "Download for Windows",
         "architecture": "x64",
         "format": "Setup EXE",
-        "filename": "TritonAI-Installer-Setup-0.4.2-x64.exe",
-        "sizeBytes": 610178728,
-        "sha256": "4bc41895e384de69d5b912e966c3f9ebf47a51880caf5dff492b077065b7a548",
-        "downloadUrl": "https://github.com/dbalders/TritonAI-Installer/releases/download/v0.4.2/TritonAI-Installer-Setup-0.4.2-x64.exe"
+        "filename": "TritonAI-Installer-Setup-0.4.3-x64.exe",
+        "sizeBytes": 643691840,
+        "sha256": "09b74bc4a792955000b100064f531aebcb84f22de352463cb2a20138ccacafb3",
+        "downloadUrl": "https://github.com/dbalders/TritonAI-Installer/releases/download/v0.4.3/TritonAI-Installer-Setup-0.4.3-x64.exe"
       }
     },
-    "version": "0.4.2",
-    "publishedAt": "2026-11-14T07:35:11Z",
-    "lastReviewed": "2026-11-17",
+    "version": "0.4.3",
+    "publishedAt": "2026-12-10T04:38:06Z",
+    "lastReviewed": "2026-12-10",
     "product": "TritonAI Installer",
     "source": "https://github.com/dbalders/TritonAI-Installer/releases/latest",
-    "releaseUrl": "https://github.com/dbalders/TritonAI-Installer/releases/tag/v0.4.2"
+    "releaseUrl": "https://github.com/dbalders/TritonAI-Installer/releases/tag/v0.4.3"
   }
 }

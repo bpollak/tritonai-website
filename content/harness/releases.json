@@ -4,9 +4,15 @@
   "source": "https://github.com/dbalders/TritonAI-Harness/releases",
   "canonicalUrl": "/developer-apis/harness-release-notes.html",
   "dataClassification": "Public",
-  "lastReviewed": "2026-11-17",
-  "latestTag": "v0.4.2",
+  "lastReviewed": "2026-12-10",
+  "latestTag": "v0.4.3",
   "releases": [
+    {
+      "tag": "v0.4.3",
+      "publishedAt": "2026-12-10T04:37:49Z",
+      "notesUrl": "https://github.com/dbalders/TritonAI-Harness/releases/tag/v0.4.3",
+      "notesDigest": "b5945d1c2dfbee78fa0e22fb8d238313930434491e6c8321ff286287b8817873"
+    },
     {
       "tag": "v0.4.2",
       "publishedAt": "2026-11-14T06:34:06Z",

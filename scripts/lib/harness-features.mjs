@@ -36,9 +36,14 @@ export async function collectStableFeatures(tag, readTagFile) {
   if (catalogText === null) throw new Error(`Stable ${tag} has no managed plugin catalog; saved features were preserved.`);
   let catalog;
   try { catalog = JSON.parse(catalogText); } catch { throw new Error("Stable managed plugin catalog is not valid JSON."); }
-  if (!Array.isArray(catalog.packages) || !catalog.packages.length) throw new Error("Stable managed plugin catalog lists no plugins.");
-  const plugins = catalog.packages.map((entry) => entry?.pluginId);
-  if (plugins.some((id) => !PLUGIN_ID.test(id || "")) || new Set(plugins).size !== plugins.length) throw new Error("Stable managed plugin catalog has invalid plugin IDs.");
+  // Legacy catalogs contain package records. Version 2 lists plugin IDs directly.
+  let plugins;
+  if (catalog?.version === 2) plugins = catalog.plugins;
+  else if (catalog && (catalog.version === 1 || catalog.version === undefined)) {
+    plugins = Array.isArray(catalog.packages) ? catalog.packages.map((entry) => entry?.pluginId) : null;
+  } else throw new Error("Unsupported stable managed plugin catalog version.");
+  if (!Array.isArray(plugins) || !plugins.length) throw new Error("Stable managed plugin catalog lists no plugins.");
+  if (plugins.some((id) => typeof id !== "string" || !PLUGIN_ID.test(id)) || new Set(plugins).size !== plugins.length) throw new Error("Stable managed plugin catalog has invalid plugin IDs.");
   const docs = new Map();
   const features = {};
   for (const [id, rule] of Object.entries(FEATURE_EVIDENCE)) {

@@ -101,7 +101,10 @@ automated source check, not a human review.
 
 The build fills current-version text, source-note links, tagged-document links,
 highlights and page guidance from this same snapshot. The worker changes only
-`content/harness/releases.json`, `installer.json` and `release-summaries.json`.
+`content/harness/releases.json`, `installer.json`, `stable-features.json` and
+`release-summaries.json`. The feature map reads plugin IDs from the tagged
+managed catalog (`packages[].pluginId` in v1, `plugins[]` in v2). Unknown
+versions and empty, duplicate or invalid IDs stop the sync before it writes.
 It cannot rewrite arbitrary page markup or the Decorator shell. Stable content
 outside those generated sections continues to need editorial maintenance.
 

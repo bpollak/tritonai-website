@@ -3,10 +3,10 @@ title: Plan Your First Project
 path: /developer-apis/citizen-developer.html
 description: Try guided TritonAI Harness exercises with skills and connected tools, then plan a first project you can check and support.
 eyebrow: Build with TritonAI
-lastReviewed: 2026-11-07
+lastReviewed: 2026-12-10
 audiences: [staff, faculty, researchers, developers, leaders]
 owner: TritonAI
-source: "TritonAI public build, trust, and service ownership guidance and Harness v0.4.2 permission mode documentation"
+source: "TritonAI public build, trust, and service ownership guidance and Harness stable permission mode documentation"
 canonicalUrl: /developer-apis/citizen-developer.html
 relatedSlides: [Citizen Developer Ecosystem, Reusable Skills and MCP, platform-architecture]
 landingHub: true

@@ -1531,6 +1531,223 @@
         "responseId": "chatcmpl-99c40baee17e9c04",
         "approved": true
       }
+    },
+    "v0.4.3": {
+      "source": "https://github.com/dbalders/TritonAI-Harness/releases/tag/v0.4.3",
+      "sourceDigest": "b5945d1c2dfbee78fa0e22fb8d238313930434491e6c8321ff286287b8817873",
+      "lastReviewed": "2026-12-10",
+      "reviewStatus": "source-verified",
+      "highlights": [
+        "For UC-hosted models, choose Default (Work / Tasks) or Heavy (Build / Code). Harness shows the current model name and reasoning options for each choice.",
+        "In Plugins, select Connect for Microsoft 365. Sign in through your browser to finish connecting without a device code.",
+        "Click the microphone in the message box to dictate through TritonAI. You can start without changing any settings.",
+        "If setup stalls or a connection fails, open Help to check for common problems."
+      ],
+      "guidance": {
+        "setup": [
+          "To update an existing installation, open Settings, choose About and select Check for Updates.",
+          "For help with setup or connection problems, open Help and run the built-in checks."
+        ],
+        "faq": [
+          "Choose permissions in the message box for each chat. New chats remember your last choice on that device. Until you choose, the app or project default starts at Auto. A chat opened inside another chat inherits its mode.",
+          "Computer use is off by default. To enable it on your local desktop, open Settings, select General and turn on Computer use. Remote connections do not support it."
+        ],
+        "privacy": [
+          "Memory is on by default. It saves daily summaries in a local folder. You can turn it off under Settings > General > Memory.",
+          "To copy notes between computers, turn on Sync memory with OneDrive under Settings > General > Memory. This is optional. Notes stay on your computer, and your Notes folder syncs both ways."
+        ],
+        "skills": [
+          "Open Settings > Skills to browse TritonAI Commons. Skills you create or add locally stay under Your Skills until you choose to publish them."
+        ],
+        "citizen": [
+          "For an unfamiliar task, choose Supervised. Where supported, safe reads can proceed while file changes and write tools wait for your approval. How commands are handled depends on the provider."
+        ],
+        "models": [
+          "For UC-hosted models, choose Default (Work / Tasks) or Heavy (Build / Code). Harness shows the current model name and reasoning options for each choice."
+        ]
+      },
+      "audience": {
+        "kind": "nontechnical-staff-and-faculty",
+        "policyVersion": 2
+      },
+      "claimEvidence": {
+        "version": "v0.4.3",
+        "highlights": [
+          {
+            "text": "For UC-hosted models, choose Default (Work / Tasks) or Heavy (Build / Code). Harness shows the current model name and reasoning options for each choice.",
+            "evidence": [
+              {
+                "source": "https://github.com/dbalders/TritonAI-Harness/releases/tag/v0.4.3",
+                "quote": "- On-prem models now appear as **Default** (`Work / Tasks`) and **Heavy** (`Build / Code`) with live underlying model names and reasoning options from TritonAI, so model updates arrive without waiting for a Harness release. Existing conversations on retired model names migrate automatically."
+              }
+            ]
+          },
+          {
+            "text": "In Plugins, select Connect for Microsoft 365. Sign in through your browser to finish connecting without a device code.",
+            "evidence": [
+              {
+                "source": "https://github.com/dbalders/TritonAI-Harness/releases/tag/v0.4.3",
+                "quote": "- Streamlined Plugins view with one row per integration and one-click connect. Microsoft 365 sign-in now opens your browser and finishes automatically without a device code."
+              }
+            ]
+          },
+          {
+            "text": "Click the microphone in the message box to dictate through TritonAI. You can start without changing any settings.",
+            "evidence": [
+              {
+                "source": "https://github.com/dbalders/TritonAI-Harness/releases/tag/v0.4.3",
+                "quote": "- Clicking the microphone in the composer now dictates through TritonAI out of the box without opening settings first."
+              }
+            ]
+          },
+          {
+            "text": "If setup stalls or a connection fails, open Help to check for common problems.",
+            "evidence": [
+              {
+                "source": "https://github.com/dbalders/TritonAI-Harness/releases/tag/v0.4.3",
+                "quote": "- Adds built-in problem diagnosis from Help to inspect common setup and connection issues."
+              }
+            ]
+          }
+        ],
+        "guidance": {
+          "setup": [
+            {
+              "text": "To update an existing installation, open Settings, choose About and select Check for Updates.",
+              "evidence": [
+                {
+                  "source": "https://github.com/dbalders/TritonAI-Harness/blob/v0.4.3/docs/user/updates.md",
+                  "quote": "- **Harness application:** use **Settings > About > Check for Updates**. A Harness update also carries UCSD-managed configuration, built-in skills, and the managed plugin composition."
+                }
+              ]
+            },
+            {
+              "text": "For help with setup or connection problems, open Help and run the built-in checks.",
+              "evidence": [
+                {
+                  "source": "https://github.com/dbalders/TritonAI-Harness/releases/tag/v0.4.3",
+                  "quote": "- Adds built-in problem diagnosis from Help to inspect common setup and connection issues."
+                }
+              ]
+            }
+          ],
+          "faq": [
+            {
+              "text": "Choose permissions in the message box for each chat. New chats remember your last choice on that device. Until you choose, the app or project default starts at Auto. A chat opened inside another chat inherits its mode.",
+              "evidence": [
+                {
+                  "source": "https://github.com/dbalders/TritonAI-Harness/blob/v0.4.3/docs/user/permission-modes.md",
+                  "quote": "The mode is set per thread, from the mode control in the message composer. Changing it in one\nthread does not change any other thread. A thread created from inside another thread keeps that\nthread's mode. New threads opened in the app remember the last mode you chose in the composer\non that device, including after restarting the app. Until you choose a mode, new threads use\nyour app or project default, which starts as **Auto**. Existing threads and their explicit\ncomposer choices keep their mode."
+                }
+              ]
+            },
+            {
+              "text": "Computer use is off by default. To enable it on your local desktop, open Settings, select General and turn on Computer use. Remote connections do not support it.",
+              "evidence": [
+                {
+                  "source": "https://github.com/dbalders/TritonAI-Harness/blob/v0.4.3/docs/user/computer-use.md",
+                  "quote": "Computer use is off by default. In the desktop app, open **Settings > General** and turn on **Computer use** to opt in. Turning it off again removes the computer-use tools after TritonAI Harness restarts."
+                },
+                {
+                  "source": "https://github.com/dbalders/TritonAI-Harness/blob/v0.4.3/docs/user/computer-use.md",
+                  "quote": "Computer use is available only to the local desktop backend. WSL, SSH, and other remote backends intentionally do not receive the host computer-use connection."
+                }
+              ]
+            }
+          ],
+          "privacy": [
+            {
+              "text": "Memory is on by default. It saves daily summaries in a local folder. You can turn it off under Settings > General > Memory.",
+              "evidence": [
+                {
+                  "source": "https://github.com/dbalders/TritonAI-Harness/blob/v0.4.3/docs/user/memory.md",
+                  "quote": "Memory keeps a daily summary of your threads in a folder of Markdown notes, and lets Codex agents look back through it when earlier work matters."
+                },
+                {
+                  "source": "https://github.com/dbalders/TritonAI-Harness/blob/v0.4.3/docs/user/memory.md",
+                  "quote": "Memory is on by default for new and existing installations, including Nightly. When you install an update that adds Memory, it starts automatically unless you have explicitly turned it off. The setting is under **Settings > General > Memory**. Choose **All environments** to turn Memory on or off across connected computers, or select one environment to change it separately. **Mixed** means the connected computers have different settings. Offline computers keep their settings until you reconnect and apply the change."
+                },
+                {
+                  "source": "https://github.com/dbalders/TritonAI-Harness/blob/v0.4.3/docs/user/memory.md",
+                  "quote": "Memory lives in a `memory` folder inside the TritonAI Harness home directory, such as `~/.tritonai-harness/memory` or `~/.tritonai-harness-nightly/memory`. The `general` folder inside it holds:"
+                }
+              ]
+            },
+            {
+              "text": "To copy notes between computers, turn on Sync memory with OneDrive under Settings > General > Memory. This is optional. Notes stay on your computer, and your Notes folder syncs both ways.",
+              "evidence": [
+                {
+                  "source": "https://github.com/dbalders/TritonAI-Harness/blob/v0.4.3/docs/user/memory.md",
+                  "quote": "To see every computer's notes on each of them, turn on **Sync memory with OneDrive** under **Settings > General > Memory**. If the Microsoft 365 plugin is already connected, sync starts right away. Otherwise Memory shows a code to enter at Microsoft's sign-in page with your UC San Diego account. You can turn sync on or off for all connected environments. Expand **Manage environments** for each computer's status, sign-in, sync, and folder actions. If you sign in for a remote computer, open Microsoft's page on your current computer and enter that remote computer's code; the remote environment receives and stores its own credentials. Pending sign-ins identify the computer they authorize. Sync pauses on computers where Memory is off."
+                },
+                {
+                  "source": "https://github.com/dbalders/TritonAI-Harness/blob/v0.4.3/docs/user/memory.md",
+                  "quote": "Your notes stay in the same local folder. Memory copies them to `TritonAI Harness/memory/general` in your OneDrive (Nightly uses `TritonAI Harness Nightly`) and brings in your other computers' notes about every five minutes. Each computer only changes its own notes, so they never overwrite each other. The `Notes` folder syncs both ways; if you edit the same note on two computers before they sync, you keep both versions, one with \"conflict\" and the computer's name in its title."
+                }
+              ]
+            }
+          ],
+          "skills": [
+            {
+              "text": "Open Settings > Skills to browse TritonAI Commons. Skills you create or add locally stay under Your Skills until you choose to publish them.",
+              "evidence": [
+                {
+                  "source": "https://github.com/dbalders/TritonAI-Harness/blob/v0.4.3/docs/user/tritonai-commons.md",
+                  "quote": "TritonAI Commons is the public skill library in **Settings → Skills**. AI Team and Community skills come from Commons; skills you create or add locally stay under **Your Skills** until you decide to publish them."
+                }
+              ]
+            }
+          ],
+          "citizen": [
+            {
+              "text": "For an unfamiliar task, choose Supervised. Where supported, safe reads can proceed while file changes and write tools wait for your approval. How commands are handled depends on the provider.",
+              "evidence": [
+                {
+                  "source": "https://github.com/dbalders/TritonAI-Harness/blob/v0.4.3/docs/user/permission-modes.md",
+                  "quote": "**Supervised**: where supported, safe read-only work may proceed without a prompt. Commands that\nneed additional permissions, file-changing operations, and write tools pause and wait for approval.\nExact command handling depends on the provider; work outside the workspace remains restricted."
+                },
+                {
+                  "source": "https://github.com/dbalders/TritonAI-Harness/blob/v0.4.3/docs/user/permission-modes.md",
+                  "quote": "Use **Supervised** when you want commands needing additional permissions and file changes to wait\nfor approval, or the first time you run an unfamiliar task."
+                }
+              ]
+            }
+          ],
+          "models": [
+            {
+              "text": "For UC-hosted models, choose Default (Work / Tasks) or Heavy (Build / Code). Harness shows the current model name and reasoning options for each choice.",
+              "evidence": [
+                {
+                  "source": "https://github.com/dbalders/TritonAI-Harness/releases/tag/v0.4.3",
+                  "quote": "- On-prem models now appear as **Default** (`Work / Tasks`) and **Heavy** (`Build / Code`) with live underlying model names and reasoning options from TritonAI, so model updates arrive without waiting for a Harness release. Existing conversations on retired model names migrate automatically."
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "sourceDocuments": {
+        "docs/user/updates.md": {
+          "url": "https://github.com/dbalders/TritonAI-Harness/blob/v0.4.3/docs/user/updates.md",
+          "sha256": "b9a2d826a1ee4518de5c49d19a2269659873b2d88dcc9041431e2dee0a2acd08"
+        },
+        "docs/user/permission-modes.md": {
+          "url": "https://github.com/dbalders/TritonAI-Harness/blob/v0.4.3/docs/user/permission-modes.md",
+          "sha256": "f6ed68ae6b5286c6ee23b83b259212ab877c4728eff1badb36da93da017845f0"
+        },
+        "docs/user/computer-use.md": {
+          "url": "https://github.com/dbalders/TritonAI-Harness/blob/v0.4.3/docs/user/computer-use.md",
+          "sha256": "c9f024cd7069830977838d5519fc68df01e3d5103469924cb75a74bf44ce48cb"
+        },
+        "docs/user/memory.md": {
+          "url": "https://github.com/dbalders/TritonAI-Harness/blob/v0.4.3/docs/user/memory.md",
+          "sha256": "7f5e50e3596703f3ac03c0165edf577a289e2d24be095d15679d547eb7ab8de0"
+        },
+        "docs/user/tritonai-commons.md": {
+          "url": "https://github.com/dbalders/TritonAI-Harness/blob/v0.4.3/docs/user/tritonai-commons.md",
+          "sha256": "a40fdb5c2df1e9b7749b335cd8c56529c694d767b8c77bd5b8ee6610902830cd"
+        }
+      }
     }
   }
 }

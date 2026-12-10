@@ -139,3 +139,15 @@ test("unusable model replies are retried, with more room after a cutoff", async 
   await assert.rejects(model([], async () => { calls++; throw new Error("Unverified model identity; refusing summary."); }), /Unverified model identity/);
   assert.equal(calls, 1);
 });
+
+test("catalog v2 lists IDs directly and keeps the same feature checks as v1", async () => {
+  const { collectStableFeatures, PLUGIN_CATALOG } = await import("../scripts/lib/harness-features.mjs");
+  const read = (catalog) => collectStableFeatures("v0.4.3", async (file) => file === PLUGIN_CATALOG ? JSON.stringify(catalog) : null);
+  const plugins = ["github", "microsoft-365"];
+  const legacy = await read({ version: 1, packages: plugins.map((pluginId) => ({ pluginId })) });
+  assert.deepEqual(await read({ version: 2, plugins }), legacy);
+  for (const invalid of [[], null, "github", ["github", "github"], ["Bad ID"], [123], [["github"]]]) {
+    await assert.rejects(read({ version: 2, plugins: invalid, packages: [{ pluginId: "github" }] }), /no plugins|invalid plugin IDs/);
+  }
+  await assert.rejects(read({ version: 3, plugins }), /Unsupported/);
+});
