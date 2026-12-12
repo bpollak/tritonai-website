@@ -31,4 +31,4 @@ relatedSlides: [the-team-behind-tritonai, campus-app-hosting, ai-engagement-at-s
 
 Have a campus use case in mind? Start at <a href="/about/get-involved.html">Get Involved</a>. Building something? Start with the <a href="/developer-apis/start.html">Get Started</a> guide. If you are about to launch an application other people will depend on, read the service ownership rows above first.
 
-<div class="alert alert-info">This page covers service responsibilities only. It leaves out individual employment arrangements, staffing allocations, and internal capacity plans.</div>
+<div class="alert alert-info">For help with a Gateway key or to identify the right service owner, <a href="mailto:tritonai@ucsd.edu">contact the TritonAI team</a>. Describe the task without including sensitive data.</div>

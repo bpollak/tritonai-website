@@ -3,9 +3,10 @@ title: "AI for data, decisions, and communications"
 slug: ai-for-data-decisions-communications
 summary: How AI can analyze data and support decisions without replacing human judgment, plus help for communications and outreach.
 series: Using the tools
-status: Published
+status: Coming soon
+studyGuide: { label: "Explore reviewed campus examples", href: "/use-cases/index.html" }
 owner: TritonAI training program
-lastReviewed: 2026-08-03
+lastReviewed: 2026-12-12
 audiences: [faculty, staff]
 source: AI training video production plan, August 2026
 dataClassification: Public description

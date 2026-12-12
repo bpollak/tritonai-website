@@ -3,7 +3,8 @@ title: "Example: Prompting basics for campus work"
 slug: example-prompting-basics
 summary: Learn the START prompting pattern and practice it on everyday campus tasks before applying it in TritonGPT.
 series: Using the tools
-status: Published
+status: Coming soon
+studyGuide: { label: "Practice the START pattern", href: "/training-resources/prompting/index.html" }
 owner: TritonAI training program (example entry)
 lastReviewed: 2026-08-02
 audiences: [faculty, staff]

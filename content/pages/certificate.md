@@ -19,7 +19,7 @@ sidebar: true
   <div class="hub-heading">
     <p class="home-kicker">ROLE-BASED COURSES</p>
     <h2 id="certificate-streams-heading">A path suited to your role</h2>
-    <p>Choose from streams for staff and leaders, plus faculty courses. All are open at no cost. Log in with your SSO, then select Start Course. Once you begin, you'll have 6 months (180 days) to complete the certificate. Each stream includes 20 hours of content: 16 hours of shared, foundational material plus 4 hours of specialization.</p>
+    <p>Choose from streams for staff and leaders, plus faculty courses. All are open at no cost. Log in with your SSO, then select Start Course. Once you begin, you'll have 180 days to complete the certificate. Each stream includes 20 hours of content: 16 hours of shared, foundational material plus 4 hours of specialization.</p>
   </div>
   <div class="learning-pathway-grid certificate-pathway-grid">
     <article class="learning-pathway-card">
@@ -31,7 +31,7 @@ sidebar: true
           <span>Operations, services, and administration, with responsible use throughout.</span>
         </div>
       </header>
-      <a class="learning-pathway-action" href="https://connect.digitaleducationcouncil.com/saml/374f4b57-dbb2-4022-a197-24bc04903174/login/ae35c351-cc4d-4a60-9397-4138a5f02c56">Link to staff course <span aria-hidden="true">→</span></a>
+      <a class="learning-pathway-action" href="https://connect.digitaleducationcouncil.com/saml/374f4b57-dbb2-4022-a197-24bc04903174/login/ae35c351-cc4d-4a60-9397-4138a5f02c56">Open staff course <span aria-hidden="true">→</span></a>
     </article>
     <article class="learning-pathway-card">
       <header>
@@ -42,7 +42,7 @@ sidebar: true
           <span>Support identifying opportunities and challenges for AI adoption.</span>
         </div>
       </header>
-      <a class="learning-pathway-action" href="https://connect.digitaleducationcouncil.com/saml/374f4b57-dbb2-4022-a197-24bc04903174/login/7dcc46e4-23d8-4e5f-871f-92650a7252d5">Link to Leaders course <span aria-hidden="true">→</span></a>
+      <a class="learning-pathway-action" href="https://connect.digitaleducationcouncil.com/saml/374f4b57-dbb2-4022-a197-24bc04903174/login/7dcc46e4-23d8-4e5f-871f-92650a7252d5">Open Leaders course <span aria-hidden="true">→</span></a>
     </article>
     <article class="learning-pathway-card">
       <header>
@@ -53,7 +53,7 @@ sidebar: true
           <span>Specializing in the pedagogy of AI, including personalizing learning, improving teaching outcomes, and upholding academic integrity in the AI era.</span>
         </div>
       </header>
-      <a class="learning-pathway-action" href="https://connect.digitaleducationcouncil.com/saml/374f4b57-dbb2-4022-a197-24bc04903174/login/a4c59bd7-b4dc-49d7-beb6-341281bfb229">Link to faculty course <span aria-hidden="true">→</span></a>
+      <a class="learning-pathway-action" href="https://connect.digitaleducationcouncil.com/saml/374f4b57-dbb2-4022-a197-24bc04903174/login/a4c59bd7-b4dc-49d7-beb6-341281bfb229">Open faculty course <span aria-hidden="true">→</span></a>
     </article>
     <article class="learning-pathway-card">
       <header>
@@ -64,7 +64,7 @@ sidebar: true
           <span>A foundational 4 hour course that builds on AI literacy, what is AI, how to prompt and evaluate output.</span>
         </div>
       </header>
-      <a class="learning-pathway-action" href="https://connect.digitaleducationcouncil.com/saml/374f4b57-dbb2-4022-a197-24bc04903174/login/b9facbc2-71d5-44db-863e-3b6f76e79e43">Link to AI Literacy course <span aria-hidden="true">→</span></a>
+      <a class="learning-pathway-action" href="https://connect.digitaleducationcouncil.com/saml/374f4b57-dbb2-4022-a197-24bc04903174/login/b9facbc2-71d5-44db-863e-3b6f76e79e43">Open AI Literacy course <span aria-hidden="true">→</span></a>
     </article>
     <article class="learning-pathway-card">
       <header>
@@ -75,7 +75,7 @@ sidebar: true
           <span>An intermediate 6 hour course that explores using AI as a thinking partner, working with AI agents and automation, productivity frameworks, and research ethics.</span>
         </div>
       </header>
-      <a class="learning-pathway-action" href="https://connect.digitaleducationcouncil.com/saml/374f4b57-dbb2-4022-a197-24bc04903174/login/4fb563d7-4a3e-4c9c-baa9-ec6355c6475c">Link to Applied AI Literacy course <span aria-hidden="true">→</span></a>
+      <a class="learning-pathway-action" href="https://connect.digitaleducationcouncil.com/saml/374f4b57-dbb2-4022-a197-24bc04903174/login/4fb563d7-4a3e-4c9c-baa9-ec6355c6475c">Open Applied AI Literacy course <span aria-hidden="true">→</span></a>
     </article>
   </div>
 </section>

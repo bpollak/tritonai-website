@@ -17,8 +17,8 @@ bannerMode: abstract
 <section class="hub-section hub-section-intro about-feature" aria-labelledby="connect-intro-heading">
   <div class="row hub-split">
     <div class="col-md-7 hub-split-copy">
-      <h2 id="connect-intro-heading">The best way to learn AI is by doing</h2>
-      <p class="hub-lede">The best way to learn AI is by doing — and by sharing what you learn along the way. TritonAI Connect brings together the communities, communications, and updates that keep you connected to AI at UC San Diego. Join a community of practice like the TritonAI Tools Working Group or the n8n Automation Working Group or bring your questions to AI Consulting Hours. Whether you want to swap experiments, ask questions, or stay in the loop, there's a place for you here.</p>
+      <h2 id="connect-intro-heading">Meet campus colleagues who use AI</h2>
+      <p class="hub-lede">See a project in action, share a workflow or ask for help with a recurring task. Choose a community for ongoing discussion or book a consultation for a project.</p>
     </div>
     <div class="col-md-5">
       <figure class="triton-graphic triton-choice-lens hub-quote-card" aria-labelledby="connect-ways-heading">
@@ -95,8 +95,8 @@ bannerMode: abstract
     <div class="col-md-6 hub-split-copy">
       <p class="home-kicker">REAL WORK, REAL USE CASES</p>
       <h2 id="connect-use-case-heading">AI Use-Case Group</h2>
-      <p class="hub-body">Explore the group and see how campus teams are applying AI to real work. The group meets every other Friday for presenter-led sessions open to staff, faculty, and researchers: bring an AI idea, and leave with a scoped use case and a clear recommendation on whether to proceed. Sessions are recorded and archived, so one team's experiment becomes shared learning for the whole campus.</p>
-      <p><a class="btn btn-primary" href="https://ai-use-case-meeting.vercel.app/">Explore the AI Use-Case Group</a></p>
+      <p class="hub-body">Staff, faculty and researchers meet every other Friday to show how they use AI. Attend without registering, volunteer to present or subscribe to the session calendar.</p>
+      <p><a class="btn btn-primary" href="https://ai-use-case-meeting.vercel.app/">See upcoming sessions and subscribe</a></p>
     </div>
   </div>
 </section>

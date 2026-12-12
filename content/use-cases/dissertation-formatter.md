@@ -1,7 +1,7 @@
 ---
 title: Dissertation Formatter
 slug: dissertation-formatter
-summary: Checks a dissertation against the graduate formatting rules, fixes what it safely can, and flags the rest for the student to decide.
+summary: Software checks dissertation formatting and fixes common issues. Students review the changes before the graduate reviewer makes the final decision.
 buildPath: TritonAI solutions team build
 status: Pilot
 owner: TritonAI solutions team and the sponsoring graduate-education service owner

@@ -3,7 +3,7 @@ title: Media and recognition
 path: /about/media.html
 description: Media coverage and public appearances about TritonAI and TritonGPT.
 eyebrow: TritonAI in public
-lastReviewed: 2026-08-30
+lastReviewed: 2026-12-12
 audiences: [students, faculty, staff, developers, leaders, media]
 source: https://brettcpollak.com/media and linked original publications
 canonicalUrl: /about/media.html
@@ -79,12 +79,12 @@ bannerMode: abstract
 <div class="container">
 <div class="landing-section-heading"><p class="home-kicker">Written coverage</p><h2 id="media-latest-heading">Latest coverage</h2><p>Recent reporting and case studies about TritonAI and TritonGPT. Browse the full archive by year.</p></div>
 <div class="media-entry-grid">
+<a class="media-entry" href="https://campustechnology.com/articles/transcripts/202611-campus-technology-insider-podcast-nov-2026.aspx" rel="noopener noreferrer" target="_blank"><span class="glyphicon glyphicon-file" aria-hidden="true"></span><div><span class="media-entry-meta">Campus Technology Insider · November 23, 2026</span><h3>Supporting Citizen Developers and AI Innovation at UC San Diego</h3><p>Podcast transcript</p></div></a>
 <a class="media-entry" href="https://today.ucsd.edu/story/uc-san-diegos-halcolu-school-expands-ai-computing-infrastructure-to-address-critical-shortages" rel="noopener noreferrer" target="_blank"><span class="glyphicon glyphicon-file" aria-hidden="true"></span><div><span class="media-entry-meta">UC San Diego Today · November 3, 2026</span><h3>UC San Diego’s Halıcıoğlu School Expands AI Computing Infrastructure to Address Critical Shortages</h3><p>Campus story</p></div></a>
 <a class="media-entry" href="https://today.ucsd.edu/story/learn-today-build-tomorrow" rel="noopener noreferrer" target="_blank"><span class="glyphicon glyphicon-file" aria-hidden="true"></span><div><span class="media-entry-meta">UC San Diego Today · October 7, 2026</span><h3>Learn Today, Build Tomorrow</h3><p>Campus story</p></div></a>
 <a class="media-entry" href="https://www.higheredaiplaybook.com/p/25-hours-to-11-minutes-60000-transcripts" rel="noopener noreferrer" target="_blank"><span class="glyphicon glyphicon-file" aria-hidden="true"></span><div><span class="media-entry-meta">Higher Ed AI Playbook · August 3, 2026</span><h3>2.5 Hours to 11 Minutes, 60,000 Transcripts at 98%, 17 Models Under One Roof: Inside UC San Diego’s Build-It-Yourself AI Strategy</h3><p>Article</p></div></a>
 <a class="media-entry" href="https://www.higheredaiplaybook.com/p/use-case-lab-live-4-with-brett-pollak" rel="noopener noreferrer" target="_blank"><span class="glyphicon glyphicon-file" aria-hidden="true"></span><div><span class="media-entry-meta">Higher Ed AI Playbook · August 3, 2026</span><h3>Use Case Lab Live #4 with Brett Pollak of UCSD</h3><p>Video interview</p></div></a>
 <a class="media-entry" href="https://www.higheredaiplaybook.com/p/uc-san-diego-built-its-own-ai-and" rel="noopener noreferrer" target="_blank"><span class="glyphicon glyphicon-file" aria-hidden="true"></span><div><span class="media-entry-meta">Higher Ed AI Playbook · July 8, 2026</span><h3>UC San Diego Built Its Own AI — and Now Sells It to Berkeley</h3><p>Article</p></div></a>
-<a class="media-entry" href="https://today.ucsd.edu/story/tritongpt-is-here-and-ready-to-help" rel="noopener noreferrer" target="_blank"><span class="glyphicon glyphicon-file" aria-hidden="true"></span><div><span class="media-entry-meta">UC San Diego Magazine · November 21, 2025</span><h3>TritonGPT is Here and Ready to Help</h3><p>Campus story</p></div></a>
 </div>
 <p><a class="btn btn-primary" href="/about/media-articles.html">View articles and coverage</a></p>
 </div>

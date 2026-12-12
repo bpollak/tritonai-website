@@ -3,9 +3,10 @@ title: "Microsoft Copilot overview"
 slug: microsoft-copilot-overview
 summary: Practical campus use cases for Microsoft Copilot across the tools you already use.
 series: Using the tools
-status: Published
+status: Coming soon
+studyGuide: { label: "Compare campus AI tools", href: "/tools/index.html" }
 owner: TritonAI training program
-lastReviewed: 2026-08-03
+lastReviewed: 2026-12-12
 audiences: [faculty, staff]
 source: AI training video production plan, August 2026
 dataClassification: Public description

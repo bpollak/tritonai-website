@@ -3,7 +3,7 @@ title: Responsible AI, Privacy and Hosting
 path: /about/trust-architecture.html
 description: How UC San Diego governs artificial intelligence services across privacy, hosting, data access, and human responsibility.
 eyebrow: Trust, privacy and hosting
-lastReviewed: 2026-09-21
+lastReviewed: 2026-12-12
 audiences: [staff, faculty, students, developers, leaders]
 source: TritonAI architecture and memory presentations, public developer documentation, UC Protection Level Classification
 canonicalUrl: /about/trust-architecture.html
@@ -37,7 +37,8 @@ relatedSlides: [tritongpt-secure-scalable-ai-platform, tritongpt-to-tritonai-com
 
 <section class="hub-section hub-section-sand hub-full-bleed" id="protection-levels" aria-labelledby="protection-levels-heading">
 <div class="container">
-<div class="hub-heading"><p class="home-kicker">UC data classification</p><h2 id="protection-levels-heading">What the Protection Levels mean</h2><p>UC assigns Institutional Information and IT Resources one of four Protection Levels based on the potential impact of unauthorized disclosure or modification. UC San Diego has approved TritonGPT and TritonAI Harness for use with information up to P3 when the use is within an approved service or setup. P4 data is not approved.</p></div>
+<div class="hub-heading"><p class="home-kicker">UC data classification</p><h2 id="protection-levels-heading">What the Protection Levels mean</h2><p>UC assigns Institutional Information and IT Resources one of four Protection Levels based on the potential impact of unauthorized disclosure or modification. UC San Diego has approved TritonGPT and TritonAI Harness for use with information up to P3 when the use is within an approved service or setup. P4 data is not approved for these standard services. See the <a href="/tritongpt/privacy.html">TritonGPT privacy statement</a> and the <a href="/developer-apis/harness-privacy.html">Harness privacy statement</a>.</p></div>
+<div class="alert alert-info"><h3>When a workflow involves P4 data</h3><p>Some workflows may use P4 data with specific approval. Before entering P4 data, confirm that the approval covers your data, the service and your intended use. If you are unsure, leave the data out. Ask the office responsible for the information or <a href="mailto:tritonai@ucsd.edu">contact the TritonAI team</a> without sending the data itself.</p></div>
 <div class="row hub-number-grid hub-number-grid-light">
 <div class="col-sm-6 col-md-3"><article><span>P1</span><h3>Minimal</h3><p>Public information or information intended for public access. Protecting its integrity is the primary concern.</p></article></div>
 <div class="col-sm-6 col-md-3"><article><span>P2</span><h3>Low</h3><p>Internal information that is generally not public. Unauthorized use or loss could cause minor harm, financial loss, or privacy impact.</p></article></div>

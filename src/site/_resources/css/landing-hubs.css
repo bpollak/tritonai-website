@@ -6971,3 +6971,12 @@ main#main-content .integrations-resp-card li + li {
     border-radius: 32px;
   }
 }
+
+/* Leave space for the first task below the page title. */
+main#main-content .landing-hub-hero--abstract { min-height: 185px; }
+main#main-content .landing-hub-hero--abstract .landing-hub-title { padding: 34px 0; }
+@media (max-width: 767px) {
+  main#main-content .landing-hub-hero--abstract { min-height: 135px; }
+  main#main-content .landing-hub-hero--abstract .landing-hub-title { padding: 24px 0; }
+  main#main-content .landing-hub-content > .hub-section:first-child { padding-top: 32px; }
+}

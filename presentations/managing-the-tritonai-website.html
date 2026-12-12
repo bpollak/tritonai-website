@@ -1054,15 +1054,15 @@ td code { font-size: 13px; }
 <section class="slide slide-content slide-sand slide-dense" data-slide="3">
   <p class="kicker">Roles and TritonAI capabilities</p>
   <h2>Each stage pairs a human owner with Harness skills</h2>
-  <div class="skill-pipeline" role="img" aria-label="A contributor defines the request and approved context. The TritonAI Harness finds the source, creates a branch, shapes the content, and runs checks. A content owner judges accuracy, audience fit, accessibility, and open decisions. An authorized approver merges in GitHub, then the site pipeline publishes through Cascade and supports live verification.">
+  <div class="skill-pipeline" role="img" aria-label="A contributor defines the request and approved context. The TritonAI Harness finds the source, creates a branch, shapes the content, and runs checks. A content owner judges accuracy, audience fit, accessibility, and open decisions. A person approves the destination. A push to main starts production checks and Cascade publication. Verify the public result.">
     <div class="arch-node review"><span class="skill-stage-label">Direction</span><strong>Contributor</strong><span>Audience · route · approved source · goal</span><span>Prompt, schedule, or permissioned context</span></div><div class="arch-arrow">→</div>
     <div class="arch-node"><span class="skill-stage-label">Create</span><strong>Harness</strong><span>Find source · create branch · edit content</span><span>Voice match · humanize · UC San Diego brand</span></div><div class="arch-arrow">→</div>
     <div class="arch-node"><span class="skill-stage-label">Review</span><strong>Content owner</strong><span>Accuracy · audience fit · accessibility</span><span>Automated checks plus human judgment</span></div><div class="arch-arrow">→</div>
-    <div class="arch-node core"><span class="skill-stage-label">Release</span><strong>Approver + site pipeline</strong><span>GitHub review and human merge</span><span>Cascade publish · live comparison · rollback evidence</span></div>
+    <div class="arch-node core"><span class="skill-stage-label">Release</span><strong>Approver + site pipeline</strong><span>Rendered review and approved push</span><span>Cascade publish · live comparison · rollback evidence</span></div>
   </div>
   <div class="responsibility-strip">
     <div class="responsibility-lane"><span class="responsibility-label">Automatic after direction</span><p>The Harness selects skills, edits the canonical source, checks the result, prepares GitHub review, and follows the release.</p></div>
-    <div class="responsibility-lane user-lane"><span class="responsibility-label">Prompt / decide</span><p>Choose the audience, context, voice, and visual; direct revisions; judge the evidence; approve the pull request and merge.</p></div>
+    <div class="responsibility-lane user-lane"><span class="responsibility-label">Prompt / decide</span><p>Choose the audience, context, voice, and visual; direct revisions; judge the evidence; approve the destination and push.</p></div>
   </div>
   <!-- [Sources] Configured TritonAI Harness skills; /docs/voice-and-language.md; /AGENTS.md; /.github/workflows/cascade-upload.yml; /docs/skills-library-sync.md -->
 </section>
@@ -1071,11 +1071,11 @@ td code { font-size: 13px; }
 <section class="slide slide-content slide-sand slide-dense" data-slide="4">
   <p class="kicker">Skills invoked by the Harness</p>
   <h2>Each update assembles a visible skill stack</h2>
-  <div class="skill-pipeline skill-invocation" role="img" aria-label="The Harness invokes the UCSD website maintainer skill to locate and edit the canonical source. With approved voice context, it invokes voice match followed by humanizer, and uses UCSD branding for visual work. It invokes UCSD accessibility compliance for accessibility review, UCSD data classification when relevant, and TritonAI auto-review before release. Browser and GitHub skills handle preview, live verification, and an authorized pull-request handoff; the Cascade workflow runs only after human merge.">
+  <div class="skill-pipeline skill-invocation" role="img" aria-label="The Harness invokes the UCSD website maintainer skill to locate and edit the canonical source. With approved voice context, it invokes voice match followed by humanizer, and uses UCSD branding for visual work. It invokes UCSD accessibility compliance for accessibility review, UCSD data classification when relevant, and TritonAI auto-review before release. Browser and GitHub skills handle preview, live verification, and the approved push. Cascade publishes from preview or main after validation.">
     <div class="arch-node review"><span class="skill-stage-label">Discover and edit</span><strong>Find the source and rules</strong><span class="skill-name"><code>ucsd-website-maintainer</code></span><span>Invoked for every repository-backed website update.</span></div><div class="arch-arrow">→</div>
     <div class="arch-node"><span class="skill-stage-label">Write and design</span><strong>Shape the content</strong><span class="skill-name"><code>voice-match</code> → <code>humanizer</code></span><span class="skill-name"><code>ucsd-branding</code></span><span>Voice skills require approved context; branding is added for layout or template work.</span></div><div class="arch-arrow">→</div>
     <div class="arch-node"><span class="skill-stage-label">Check and review</span><strong>Test the result</strong><span class="skill-name"><code>ucsd-accessibility-compliance</code></span><span class="skill-name"><code>ucsd-data-classification</code> · <code>tritonai-autoreview</code></span><span>Data classification is conditional; accessibility and closeout review support the release gate.</span></div><div class="arch-arrow">→</div>
-    <div class="arch-node core"><span class="skill-stage-label">Preview and release</span><strong>Prepare the handoffs</strong><span class="skill-name"><code>browser</code> · <code>github:yeet</code></span><span class="skill-name"><code>cascade-upload.yml</code></span><span>Browser verifies local and live pages. GitHub prepares review. Cascade runs after human merge.</span></div>
+    <div class="arch-node core"><span class="skill-stage-label">Preview and release</span><strong>Prepare the handoffs</strong><span class="skill-name"><code>browser</code> · <code>github:yeet</code></span><span class="skill-name"><code>cascade-upload.yml</code></span><span>Verify the rendered page. Push to preview for Stage or main for production.</span></div>
   </div>
   <p class="skill-kind-note"><strong>How selection works:</strong> the website skill is the base layer; the Harness adds matching public or permissioned skills from the request and page content, announces what it is using, and reports the evidence. You approve permissioned voice context and the GitHub handoff. The Cascade item is a repository job, not a skill.</p>
   <!-- [Sources] Configured ucsd-website-maintainer skill; /content/skills/library.json; configured permissioned voice-match and humanizer skills; browser and GitHub Harness plugins; /.github/workflows/cascade-upload.yml -->
@@ -1176,7 +1176,7 @@ td code { font-size: 13px; }
   <div class="layer-stack" role="img" aria-label="Release review combines automated site tests with human content, accessibility, and approval decisions.">
     <div class="layer-row creative"><div class="layer-title">Automated checks</div><div class="layer-items"><div class="arch-node"><strong>Build and validate</strong><span>Run <code>npm test</code> across routes, metadata, integrations, and content rules</span></div><div class="arch-node"><strong>Language and auto-review</strong><span>Flag mechanical writing patterns and report bounded content or design findings</span></div><div class="arch-node review"><strong>Accessibility and compatibility</strong><span>Check mobile and desktop views, overflow, axe findings, and the preview prefix</span></div></div></div>
     <div class="layer-connector">↓</div>
-    <div class="layer-row"><div class="layer-title">Human review</div><div class="layer-items"><div class="arch-node"><strong>Content and voice</strong><span>Confirms accuracy, source authority, audience fit, natural language, and public suitability</span></div><div class="arch-node"><strong>Experience review</strong><span>Checks responsive layout, keyboard use, focus, zoom, and screen-reader behavior</span></div><div class="arch-node review"><strong>Approve PR preparation</strong><span>Reviews the complete diff and rendered result in the Harness before commit, push, and pull-request creation</span></div></div></div>
+    <div class="layer-row"><div class="layer-title">Human review</div><div class="layer-items"><div class="arch-node"><strong>Content and voice</strong><span>Confirms accuracy, source authority, audience fit, natural language, and public suitability</span></div><div class="arch-node"><strong>Experience review</strong><span>Checks responsive layout, keyboard use, focus, zoom, and screen-reader behavior</span></div><div class="arch-node review"><strong>Approve publication</strong><span>Reviews the page and confirms the files and destination before the push</span></div></div></div>
   </div>
   <div class="responsibility-strip">
     <div class="responsibility-lane"><span class="responsibility-label">Automatic</span><p>The language gate flags mechanical patterns without rewriting approved copy. Build, compatibility, accessibility, and auto-review checks report evidence.</p></div>
@@ -1204,11 +1204,11 @@ td code { font-size: 13px; }
   <p class="kicker">Automated maintenance</p>
   <h2>Scheduled jobs refresh the Skills Library and audit the site</h2>
   <div class="two-col">
-    <article class="card"><span class="card-type card-type-cyan">PR · hourly staging · daily production</span><h3>Skills Library refresh</h3><p>Pages refreshes the approved public catalog for pull-request and staging validation. Cascade compares the upstream commit with production each day and after an upstream event, then publishes only when the live catalog is behind. Permissioned team and personal skills remain outside the public feed.</p></article>
+    <article class="card"><span class="card-type card-type-cyan">Hourly checks · release builds</span><h3>Skills Library refresh</h3><p>Hourly checks and upstream notifications validate the approved catalog. Each Cascade release pulls the public skills again. Team and personal collections stay private.</p></article>
     <article class="card"><span class="card-type card-type-gold">Monday · 16:17 UTC</span><h3>CMS UX review</h3><p>Audits generated pages against approved layout rules, publishes a tracking issue, and may open constrained draft pull requests. Content-owner, responsive, keyboard, zoom, and screen-reader review remain required.</p></article>
   </div>
   <div class="responsibility-strip">
-    <div class="responsibility-lane"><span class="responsibility-label">Automatic on trigger</span><p>Workflows refresh the catalog and run their assigned validations. Daily production checks compare source and live commit IDs, skipping the Cascade build and publish when current.</p></div>
+    <div class="responsibility-lane"><span class="responsibility-label">Automatic on trigger</span><p>Workflows refresh the catalog and run their assigned validations. Scheduled checks leave production unchanged.</p></div>
     <div class="responsibility-lane user-lane"><span class="responsibility-label">Prompt / decide</span><p>Review changes in the Skills Library source. Ask the Harness to implement accepted UX findings, compare before and after, or explore a stronger design; people still approve proposed page changes.</p></div>
   </div>
   <!-- [Sources] /.github/workflows/pages.yml; /.github/workflows/cascade-upload.yml; /.github/workflows/ux-review.yml; /docs/skills-library-sync.md -->
@@ -1218,16 +1218,16 @@ td code { font-size: 13px; }
 <section class="slide slide-content slide-sand" data-slide="13">
   <p class="kicker">Inside the Harness · Prepare GitHub review</p>
   <h2>Approve repository actions only after the page is ready</h2>
-  <div class="workflow-pipeline" role="img" aria-label="Inside the TritonAI Harness, ask for the final status and diff, ask it to run every required check, approve only intended files for commit, authorize the push and pull request, and monitor GitHub checks before a person reviews and merges.">
+  <div class="workflow-pipeline" role="img" aria-label="Inside the TritonAI Harness, ask for the final status and diff, ask it to run every required check, approve only intended files for commit, approve the destination and monitor the checks.">
     <div class="arch-node"><strong>“Show final status and diff”</strong><span>The Harness lists changed files, scope, preview, warnings, and rollback</span></div><div class="arch-arrow">→</div>
     <div class="arch-node"><strong>“Run every required check”</strong><span>It runs the repository test, compatibility, language, and accessibility gates</span></div><div class="arch-arrow">→</div>
     <div class="arch-node core"><strong>“Commit these files”</strong><span>Name the approved files and confirm the proposed commit message</span></div><div class="arch-arrow">→</div>
-    <div class="arch-node review"><strong>“Push and open the PR”</strong><span>The Harness pushes the branch and creates a focused pull request with evidence</span></div><div class="arch-arrow">→</div>
-    <div class="arch-node"><strong>“Monitor the checks”</strong><span>It reports passed, failed, cancelled, or blocked GitHub checks without merging</span></div>
+    <div class="arch-node review"><strong>“Push to playground”</strong><span>Check the rendered page on GitHub Pages. Request a pull request if you need a diff.</span></div><div class="arch-arrow">→</div>
+    <div class="arch-node"><strong>“Monitor the checks”</strong><span>Verify the workflow result and view the published page</span></div>
   </div>
   <div class="responsibility-strip">
-    <div class="responsibility-lane"><span class="responsibility-label">Automatic after authorization</span><p>The Harness stages only approved files, commits, pushes, opens the focused pull request, and monitors checks without merging.</p></div>
-    <div class="responsibility-lane user-lane"><span class="responsibility-label">Prompt / decide</span><p>“Commit these files,” “push and open the PR,” and “monitor the checks.” You authorize the content, approve the rendered result, and merge in GitHub.</p></div>
+    <div class="responsibility-lane"><span class="responsibility-label">Automatic after authorization</span><p>The Harness stages approved files, commits and pushes to the chosen branch. It monitors checks and verifies the result.</p></div>
+    <div class="responsibility-lane user-lane"><span class="responsibility-label">Prompt / decide</span><p>Review the rendered page and choose the next destination. A push to main publishes to campus after checks pass.</p></div>
   </div>
   <!-- [Sources] /AGENTS.md; /docs/content-governance.md -->
 </section>
@@ -1235,17 +1235,17 @@ td code { font-size: 13px; }
 <!-- SLIDE 14: Publish -->
 <section class="slide slide-content slide-navy" data-slide="14">
   <p class="kicker">Publishing workflow</p>
-  <h2>GitHub records the decision; Cascade publishes the approved site</h2>
-  <div class="workflow-pipeline" role="img" aria-label="Publishing begins with a focused pull request, continues through checks and human approval, merges to main, builds and publishes through Cascade, and ends with verification on the public website.">
-    <div class="arch-node"><strong>Open pull request</strong><span>The Harness runs <code>gh pr create</code> from the feature branch to <code>main</code></span></div><div class="arch-arrow">→</div>
-    <div class="arch-node review"><strong>Review in GitHub</strong><span>People inspect Files changed and Checks, then submit approval</span></div><div class="arch-arrow">→</div>
-    <div class="arch-node"><strong>Merge to main</strong><span>An authorized person merges the approved pull request in GitHub</span></div><div class="arch-arrow">→</div>
-    <div class="arch-node core"><strong>GitHub Actions</strong><span>The merge triggers <code>cascade-upload.yml</code> to check language, build, validate, upload, and queue publishing</span></div><div class="arch-arrow">→</div>
+  <h2>Which branch publishes where?</h2>
+  <div class="workflow-pipeline" role="img" aria-label="Playground publishes to GitHub Pages, preview to Cascade Stage and main to Cascade Production. Approve each promotion and verify the live result.">
+    <div class="arch-node"><strong>Try it</strong><span>Push to <code>playground</code> to test on GitHub Pages</span></div><div class="arch-arrow">→</div>
+    <div class="arch-node review"><strong>Review on Stage</strong><span>With approval, push to <code>preview</code> and inspect Cascade Stage</span></div><div class="arch-arrow">→</div>
+    <div class="arch-node"><strong>Publish to campus</strong><span>After approval, push to <code>main</code> for Cascade Production</span></div><div class="arch-arrow">→</div>
+    <div class="arch-node core"><strong>GitHub Actions</strong><span>The push triggers <code>cascade-upload.yml</code> to check language, build, validate, upload, and queue publishing</span></div><div class="arch-arrow">→</div>
     <div class="arch-node review"><strong>Verify live</strong><span>Open the public URL and compare it with the approved version</span></div>
   </div>
   <div class="responsibility-strip">
-    <div class="responsibility-lane"><span class="responsibility-label">Automatic after merge</span><p>GitHub Actions checks language, builds, validates, uploads, and queues Cascade publishing. The Harness can monitor the release and compare the public page.</p></div>
-    <div class="responsibility-lane user-lane"><span class="responsibility-label">Prompt / decide</span><p>Merge the approved pull request, then ask: “Monitor Cascade and verify the public URL.” Confirm the live page matches what you approved.</p></div>
+    <div class="responsibility-lane"><span class="responsibility-label">Automatic after push</span><p>GitHub Actions checks language, builds, validates, uploads, and queues Cascade publishing. The Harness can monitor the release and compare the public page.</p></div>
+    <div class="responsibility-lane user-lane"><span class="responsibility-label">Prompt / decide</span><p>Approve each promotion. Ask the Harness to compare the public page with the version you reviewed.</p></div>
   </div>
   <!-- [Sources] /.github/workflows/cascade-upload.yml -->
 </section>
@@ -1261,7 +1261,7 @@ td code { font-size: 13px; }
         <li><strong>Set the content goal</strong>Name the route, audience, approved source, desired result, and any open decisions.</li>
         <li><strong>Choose context and voice</strong>Name the approved personal or team context. Select institutional or approved personal voice.</li>
         <li><strong>Improve the design</strong>Ask for an on-brand composition, accessible workflow visual, or better responsive reading order.</li>
-        <li><strong>Approve the result</strong>Review the preview, diff, evidence, pull request, and live page. An authorized person merges.</li>
+        <li><strong>Approve the result</strong>Check the rendered page and test results. Approve the destination and verify the published page.</li>
       </ul>
     </div>
     <div>
@@ -1269,8 +1269,8 @@ td code { font-size: 13px; }
       <ul class="checklist">
         <li><strong>Discover the rules</strong>Select matching skills, find the canonical source, and preserve routes, brand, accessibility, and integrations.</li>
         <li><strong>Draft and humanize</strong>Edit the source, apply the selected voice, run the final humanization pass, and keep responsive previews current.</li>
-        <li><strong>Validate and prepare review</strong>Run brand, language, accessibility, data, and repository checks, then prepare the approved pull request.</li>
-        <li><strong>Follow the release</strong>After the human merge, monitor Cascade and compare production with the approved result.</li>
+        <li><strong>Validate and prepare review</strong>Run brand, language, accessibility, data, and repository checks, then show the rendered page.</li>
+        <li><strong>Follow the release</strong>After the approved push, monitor Cascade and compare the public page with the version you approved.</li>
       </ul>
     </div>
   </div>

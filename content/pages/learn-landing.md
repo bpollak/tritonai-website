@@ -3,7 +3,7 @@ title: TritonAI Learn
 path: /training-resources/index.html
 description: Generative AI training, prompting guides, webinars, and role-based learning paths for the UC San Diego community.
 eyebrow: Training and resources
-lastReviewed: 2026-12-07
+lastReviewed: 2026-12-12
 audiences: [students, faculty, staff, developers, leaders]
 source: TritonAI training catalog and UC San Diego learning resources
 canonicalUrl: /training-resources/index.html
@@ -15,13 +15,13 @@ bannerMode: abstract
 ---
 
 <section class="hub-section hub-section-intro" aria-labelledby="intro-heading">
-<div class="container"><div class="hub-heading"><p class="home-kicker">Welcome</p><h2 id="intro-heading">Build your AI skills</h2><p class="hub-lede">Welcome to TritonAI Learn, the campus home for building your AI skills. Learn how to use AI safely and responsibly, explore the tools available at UC San Diego, find the right fit for your work, and discover pathways into building and creating with AI.</p></div>
+<div class="container"><div class="hub-heading"><p class="home-kicker">Guided practice</p><h2 id="intro-heading">Try TritonAI Harness with sample files</h2><p class="hub-lede">Follow a narrated lesson, try the task on your computer and check your work. The practice kit uses fictional documents.</p><p><a class="btn btn-primary" href="/training/harness/">Start Harness training</a></p><div class="task-links"><a href="/developer-apis/start.html">Get a Gateway key and install</a><a href="/training-resources/videos/index.html">Watch the Discovery Series</a><a href="/training-resources/pathways.html">Choose a learning path</a></div></div>
 <div class="tritongpt-capability-grid" aria-label="Learning pathways">
-<article class="tritongpt-capability-card"><span class="glyphicon glyphicon-facetime-video" aria-hidden="true"></span><div><h3>TritonAI Discovery Series</h3><p>Start with short videos that introduce the ecosystem.</p></div></article>
-<article class="tritongpt-capability-card"><span class="glyphicon glyphicon-education" aria-hidden="true"></span><div><h3>Certificate in AI for Higher Education</h3><p>Go further with the Digital Education Council certificate.</p></div></article>
-<article class="tritongpt-capability-card"><span class="glyphicon glyphicon-tasks" aria-hidden="true"></span><div><h3>Hands-on trainings</h3><p>Build skills you can put to work now.</p></div></article>
-<article class="tritongpt-capability-card"><span class="glyphicon glyphicon-film" aria-hidden="true"></span><div><h3>Webinars</h3><p>See what is possible across campus.</p></div></article>
-<article class="tritongpt-capability-card"><span class="glyphicon glyphicon-user" aria-hidden="true"></span><div><h3>TritonAI Connect</h3><p>Stay connected through communities and channels.</p></div></article>
+<article class="tritongpt-capability-card"><span class="glyphicon glyphicon-facetime-video" aria-hidden="true"></span><div><h3><a href="/training-resources/videos/index.html">TritonAI Discovery Series</a></h3><p>See how people use AI tools at UC San Diego.</p></div></article>
+<article class="tritongpt-capability-card"><span class="glyphicon glyphicon-education" aria-hidden="true"></span><div><h3><a href="/training-resources/certificate.html">Certificate in AI for Higher Education</a></h3><p>Go further with the Digital Education Council certificate.</p></div></article>
+<article class="tritongpt-capability-card"><span class="glyphicon glyphicon-tasks" aria-hidden="true"></span><div><h3><a href="/training/harness/">Hands-on trainings</a></h3><p>Build skills you can put to work now.</p></div></article>
+<article class="tritongpt-capability-card"><span class="glyphicon glyphicon-film" aria-hidden="true"></span><div><h3><a href="/training-resources/events.html">Webinars</a></h3><p>See what is possible across campus.</p></div></article>
+<article class="tritongpt-capability-card"><span class="glyphicon glyphicon-user" aria-hidden="true"></span><div><h3><a href="/connect/index.html">TritonAI Connect</a></h3><p>Stay connected through communities and channels.</p></div></article>
 </div></div>
 </section>
 <!-- AGENT_SECTION: harness-training -->

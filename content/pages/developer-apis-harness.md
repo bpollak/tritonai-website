@@ -1,9 +1,9 @@
 ---
 title: TritonAI Harness
 path: /developer-apis/harness.html
-description: A local-first agent control surface connecting campus builders to approved models, local files, and UC San Diego systems under human supervision.
+description: Use TritonAI Harness to work with local files and approved campus tools. Get a Gateway key, install the desktop app and practice with sample files.
 eyebrow: Build with TritonAI
-lastReviewed: 2026-12-10
+lastReviewed: 2026-12-12
 audiences: [staff, faculty, researchers, developers]
 owner: TritonAI
 source: "TritonAI Harness stable release notes and tagged user documentation; packaged plugin composition; UC San Diego AI service guidance"
@@ -18,23 +18,21 @@ bannerMode: abstract
 <section class="hub-section hub-section-intro" aria-labelledby="harness-intro-heading">
 <div class="row hub-split hub-split-align-center">
 <div class="col-md-7 hub-split-copy">
-<p class="home-kicker">Agent control surface</p>
-<h2 id="harness-intro-heading">Work directly with your code, files, and systems</h2>
-<p class="hub-lede">TritonAI Harness is UC San Diego's primary supported agent workspace. It runs on your computer and connects to campus models, local files, and approved campus tools under your supervision. It is in pilot on Mac (Apple Silicon) and Windows, and anyone with a Gateway key can request it.</p>
-<p>Use it to work through a task in your project folder: read source material, prepare a draft, and check the result. You supervise the work and review consequential actions.</p>
-<p>Prefer another client? Claude Code, Codex, Hermes, OpenCode, and other compatible clients connect to the same Gateway with the same key. <a href="/developer-apis/index.html#tritonai-harness">Compare the client options</a>.</p>
-<p>You’ll need an approved TritonAI Gateway key to connect the Harness to campus models.</p>
+<p class="home-kicker">Desktop pilot</p>
+<h2 id="harness-intro-heading">Work with files in TritonAI Harness</h2>
+<p class="hub-lede">Use a Gateway key to connect to campus models. Compare drafts or prepare a report, then review the changes before you keep them.</p>
 <p class="hub-section-action harness-actions">
-<a class="btn btn-primary" href="/developer-apis/start.html">Get started</a>
+<a class="btn btn-primary" href="/developer-apis/start.html">Get a key and install</a>
 <a class="btn btn-primary harness-training-link" href="/training/harness/">Start training</a>
 <a class="btn btn-default" href="https://tritonai.ucsd.edu/harness-chat/">Get the iPhone app (early beta)</a>
 </p>
 <p>Already have a key? <a href="/developer-apis/start.html#harness">Download and set up</a>.</p>
-<p class="small"><a href="/skills/index.html">Browse Skills Library</a> · <a href="/developer-apis/harness-release-notes.html">Release notes</a></p>
+<p>TritonAI Harness is UC San Diego's primary supported agent workspace. It is in pilot on Mac (Apple Silicon) and Windows. <a href="/developer-apis/index.html#tritonai-harness">Compare clients that use the same Gateway key</a>.</p>
+<p class="small"><a href="#harness-in-action">Watch a demo</a> · <a href="/skills/index.html">Browse Skills Library</a> · <a href="/developer-apis/harness-release-notes.html">Release notes</a></p>
 </div>
 <div class="col-md-5 hub-split-media">
 <figure class="build-architecture" aria-describedby="harness-architecture-caption">
-<p class="build-architecture-label">Governed agent execution</p>
+<p class="build-architecture-label">How a task runs</p>
 <ol class="build-architecture-flow">
 <li><span>01</span><div><strong>Local workspace</strong><small>Files and task history are stored locally; selected context is sent to the model.</small></div></li>
 <li><span>02</span><div><strong>Campus gateway</strong><small>Zero-retention UC-hosted models on UC San Diego infrastructure.</small></div></li>

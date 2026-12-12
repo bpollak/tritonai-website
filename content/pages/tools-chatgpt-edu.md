@@ -3,7 +3,7 @@ title: ChatGPT Edu at UC San Diego
 path: /tools/chatgpt-edu.html
 description: What the University of California's systemwide agreement with OpenAI means for UC San Diego, and why ChatGPT Edu is not available on campus yet.
 eyebrow: AI Tools
-lastReviewed: 2026-11-21
+lastReviewed: 2026-12-12
 audiences: [students, faculty, staff, researchers]
 source: "UC Office of the President announcement of November 19, 2026, and the UC San Diego Information Technology Services statement approved by the Executive Director, IT Services"
 canonicalUrl: /tools/chatgpt-edu.html
@@ -17,10 +17,11 @@ bannerMode: abstract
 <section class="hub-section hub-section-intro" aria-labelledby="chatgpt-edu-intro-heading">
 <div class="row">
 <div class="col-md-9 hub-split-copy">
-<p class="home-kicker">Updated November 21, 2026</p>
-<h2 id="chatgpt-edu-intro-heading">A systemwide agreement with OpenAI</h2>
-<p class="hub-lede">On November 19, the University of California announced a systemwide agreement with OpenAI for ChatGPT Edu. As part of the UC system, UC San Diego will make ChatGPT Edu available under that agreement, though it is not available on campus yet.</p>
-<p>Each UC campus is responsible for its own rollout, and UC San Diego is planning its implementation now. We are not publishing launch dates yet and will share timing once we can stand behind it.</p>
+<p class="home-kicker">Updated December 12, 2026</p>
+<h2 id="chatgpt-edu-intro-heading">Campus access is still being planned</h2>
+<p class="hub-lede">No sign-up is needed. UC San Diego has not announced a launch date for campus access under the new UC agreement.</p>
+<p>Before buying or renewing a departmental subscription, <a href="mailto:tritonai@ucsd.edu">contact the TritonAI team</a>. For tools you can use now, <a href="/tools/index.html">see campus AI services</a>.</p>
+<p>On November 19, the University of California announced a systemwide agreement with OpenAI for ChatGPT Edu. Each campus manages its own rollout.</p>
 <p><a href="https://www.universityofcalifornia.edu/press-room/uc-expands-collaboration-openai-offering-free-access-students-faculty-and-staff-secure">Read the UC Office of the President announcement <span aria-hidden="true">→</span></a></p>
 </div>
 </div>
@@ -75,8 +76,7 @@ bannerMode: abstract
 <li><strong>Advanced use that draws on credits.</strong> More capable reasoning models, longer research and agent tasks, and coding tools such as Codex. Each use deducts credits, and heavier tasks consume more.</li>
 </ul>
 <h3>Shared campus credits are limited</h3>
-<p>Within the one-year contract, UC San Diego has a set credit allocation purchased in advance and shared across campus, and OpenAI sets how many credits each feature uses. If campus use exceeds that allocation during the year, the university is charged for the difference. Access to credit-based features therefore has to be planned: who can use them, how much, and what happens when a group needs more than its share.</p>
-<p>UC San Diego has not yet decided which credit-based features will be enabled or how credits will be shared. Until those decisions are made, descriptions from OpenAI or other UC campuses may differ from what UC San Diego accounts include.</p>
+<p>Campus guidance will explain which features are available and how credits are allocated. Check UC San Diego guidance before planning work around a feature offered at another campus.</p>
 </div>
 </div>
 </div>
@@ -88,10 +88,8 @@ bannerMode: abstract
 <p class="home-kicker">Current guidance</p>
 <h2 id="chatgpt-edu-meantime-heading">In the meantime</h2>
 <ul>
-<li><strong>No action needed.</strong> You do not need to sign up, submit a request, or change anything right now, even if you already have a ChatGPT account.</li>
-<li><strong>Rady School of Management.</strong> Rady already uses ChatGPT Edu under its own agreement with OpenAI. We are working with Rady to determine how the systemwide agreement affects that arrangement; Rady users can continue using their accounts as they do today.</li>
-<li><strong>Current campus AI tools.</strong> <a href="/tritongpt/index.html">TritonGPT</a> and the other <a href="/tools/index.html">supported TritonAI tools</a> remain available for campus work today.</li>
-<li><strong>Department subscriptions and renewals.</strong> If your department is about to buy or renew ChatGPT subscriptions, please contact us first at <a href="mailto:tritonai@ucsd.edu">tritonai@ucsd.edu</a>.</li>
+<li><strong>Rady School of Management.</strong> If you already use ChatGPT Edu through Rady, follow the guidance for your existing account.</li>
+<li><strong>Campus projects.</strong> <a href="/developer-apis/harness.html">Explore TritonAI Harness</a> for work with files or <a href="/developer-apis/index.html#api-gateway">use the Gateway</a> to connect an application to campus models.</li>
 </ul>
 <p>We will update this page as soon as there is more to share. Send questions to <a href="mailto:tritonai@ucsd.edu">tritonai@ucsd.edu</a>.</p>
 </div>

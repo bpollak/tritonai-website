@@ -1,13 +1,13 @@
 ---
 title: AI Use-Case Meeting
 slug: ai-use-case-meeting
-summary: Biweekly sessions where campus staff bring an AI idea and leave with a scoped use case and a recommendation on whether to proceed.
+summary: Campus colleagues demonstrate AI workflows and share what they learned in sessions held every other Friday.
 buildPath: Program service
 status: Production
 owner: TritonAI program and solutions teams
-lastReviewed: 2026-07-24
+lastReviewed: 2026-12-12
 audiences: [staff, faculty, leaders]
-source: TritonAI strategy presentation and current service status
+source: https://ai-use-case-meeting.vercel.app/
 measurementPeriod: Production as of July 2026
 dataClassification: Public description; discovery notes follow the meeting's approved handling
 canonicalUrl: /use-cases/ai-use-case-meeting.html
@@ -21,6 +21,15 @@ stats:
   - { value: "All", label: "Audience", sub: "Staff, faculty, researchers" }
 toolHighlights: ["Presenter Intake", "Agenda Generation", "Recording Archive"]
 
+primaryGuidance:
+  kicker: Every other Friday
+  title: Join the AI Use-Case Meeting
+  description: Staff, faculty and researchers can attend without registering. Find the meeting link, volunteer to present or subscribe for new dates.
+  links:
+    - label: See sessions and join
+      href: https://ai-use-case-meeting.vercel.app/
+    - label: Download the calendar (.ics)
+      href: https://ai-use-case-meeting.vercel.app/api/calendar/series.ics
 relatedSlides: [the-flywheel-in-action-ai-use-case-meeting]
 humanOversight: A TritonAI facilitator and campus service owner confirm the scope and recommendation.
 measurableOutcome: Time to decision, completeness of intake, appropriate routing, and participant usefulness.

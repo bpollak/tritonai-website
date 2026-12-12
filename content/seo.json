@@ -5,14 +5,14 @@
   "routes": {
     "/": {
       "title": "UC San Diego AI Tools, Training and Support",
-      "description": "Find artificial intelligence tools, generative AI training, TritonGPT support, and developer services for the UC San Diego community.",
+      "description": "Explore TritonAI Harness, request a Gateway key, connect to campus AI models and open TritonGPT. Find training and support at UC San Diego.",
       "schemaAbout": [
         "Artificial intelligence",
         "Generative artificial intelligence",
         "AI tools",
         "AI training"
       ],
-      "lastModified": "2026-08-12"
+      "lastModified": "2026-12-12"
     },
     "/about/index.html": {
       "title": "Campus Artificial Intelligence at UC San Diego",

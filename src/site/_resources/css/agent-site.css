@@ -6596,3 +6596,91 @@ main#main-content #model-catalog .model-catalog-refreshed {
     padding-right: 8px;
   }
 }
+
+/* Permanent entry points remain available on every promotional slide. */
+main#main-content .launch-grid {
+  display: grid;
+  gap: 28px;
+  align-items: center;
+  margin: 36px 0 22px;
+}
+main#main-content .launch-grid > * { min-width: 0; }
+main#main-content .launch-copy h1 {
+  color: #182b49;
+  font: 700 clamp(36px, 3.65vw, 54px)/1 Teko-SemiBold, sans-serif;
+  margin: 12px 0;
+}
+main#main-content .launch-copy > p:not(.home-kicker) { font-size: 18px; line-height: 1.45; }
+main#main-content .launch-actions,
+main#main-content .task-links,
+main#main-content .campus-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 20px;
+  align-items: center;
+  margin: 18px 0 12px;
+}
+main#main-content .launch-actions { gap: 10px; }
+main#main-content .launch-actions .btn { padding: 13px 15px; white-space: normal; }
+main#main-content .task-links a,
+main#main-content .campus-links a {
+  font-size: 16px;
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+main#main-content .campus-links {
+  justify-content: space-evenly;
+  border-top: 4px solid #ffcd00;
+  background: #edf5f9;
+  padding: 16px;
+}
+main#main-content .launch-grid #heroslider { margin: 0; overflow: hidden; border-radius: 10px; }
+main#main-content .launch-grid #heroslider .hero-slide-heading { line-height: 1.04; }
+main#main-content .edition-index { padding: 16px 20px; background: #edf5f9; margin-bottom: 20px; }
+main#main-content .edition-index summary { cursor: pointer; color: #005581; font-weight: 700; }
+main#main-content .edition-index ul { display: flex; flex-wrap: wrap; gap: 6px 18px; list-style: none; margin: 8px 0; padding: 0; }
+main#main-content .edition-index li { min-width: 90px; }
+main#main-content .edition-index a { display: inline-block; padding: 6px 0; }
+@media (min-width: 992px) {
+  main#main-content .launch-grid { grid-template-columns: 1.08fr 1fr; gap: 36px; }
+}
+@media (min-width: 768px) {
+  main#main-content .launch-grid #heroslider .item { height: 382px; }
+  main#main-content .launch-grid #heroslider .first-slide,
+  main#main-content .launch-grid #heroslider .home-hero-media { height: 100%; width: 100%; object-fit: cover; }
+  main#main-content .launch-grid #heroslider .item > .container {
+    position: absolute; inset: 0; width: auto; padding: 0;
+  }
+  main#main-content .launch-grid #heroslider .cr-item-container {
+    margin: 0; position: absolute; top: 24px; left: 10%; width: 80%;
+  }
+  main#main-content .launch-grid #heroslider .herotextbg-dark-opaque {
+    background: rgba(13,37,66,.92); padding: 18px 20px; max-width: none;
+  }
+  main#main-content .launch-grid #heroslider .hero-slide-heading { font-size: 34px; margin: 0 0 10px; }
+  main#main-content .launch-grid #heroslider .home-training-artwork { inset: 0; opacity: .52; }
+  main#main-content .launch-grid #heroslider .item > .container { z-index: 2; }
+  main#main-content .launch-grid #heroslider .carousel-control { width: 10%; }
+}
+@media (max-width: 767px) {
+  main#main-content .launch-grid { margin: 20px 0 12px; gap: 10px; }
+  main#main-content .launch-copy > p:not(.home-kicker) { font-size: 16px; }
+  main#main-content .launch-actions .btn { flex: 1 1 100%; }
+  main#main-content .launch-copy .task-links,
+  main#main-content .campus-links { display: grid; grid-template-columns: 1fr 1fr; gap: 4px 12px; margin-top: 8px; }
+  main#main-content .task-links a,
+  main#main-content .campus-links a { padding: 7px 0; }
+  main#main-content .launch-grid #heroslider .hero-slide-heading { font-size: 19px; max-width: 100%; }
+  main#main-content .launch-grid #heroslider .cr-item-container { margin: 14px 22px 62px; }
+}
+main#main-content .update-jump { margin: 14px auto; max-width: 1140px; padding: 0 15px; font-weight: 700; }
+main#main-content .launch-grid #heroslider .herotextbg-dark-opaque,
+main#main-content .launch-grid #heroslider .herotextbg-dark-opaque p { width: 100%; }
+main#main-content .launch-grid #heroslider .first-slide { height: 100% !important; object-fit: cover; }
+main#main-content .launch-grid #heroslider .item { background-color: #102b4e; }
+main#main-content .launch-grid #heroslider .hero-slide-heading { text-wrap: balance; }
+@media (min-width: 768px) {
+  main#main-content .launch-grid #heroslider .herotextbg-dark-opaque p { max-width: 34ch; }
+  main#main-content .launch-grid #heroslider .herotextbg-dark-opaque .btn { max-width: 100%; white-space: normal; }
+}

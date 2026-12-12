@@ -3,9 +3,10 @@ title: "AI for daily tasks"
 slug: ai-for-daily-tasks
 summary: Put AI to work on drafting, summarizing, and scheduling in everyday campus work.
 series: Using the tools
-status: Published
+status: Coming soon
+studyGuide: { label: "Try a prompt for a daily task", href: "/training-resources/prompting/prompt-library.html" }
 owner: TritonAI training program
-lastReviewed: 2026-08-03
+lastReviewed: 2026-12-12
 audiences: [faculty, staff]
 source: AI training video production plan, August 2026
 dataClassification: Public description

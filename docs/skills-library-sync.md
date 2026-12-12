@@ -1,13 +1,13 @@
 # TritonAI Skills Library synchronization
 
-The public page at `/skills/index.html` is generated from active entries in the `tritonai/` collection in the public [`UCSD/UCSD-Skills-Library`](https://github.com/UCSD/UCSD-Skills-Library) repository. It does not read from community or restricted skill collections. Compatibility pointers are not published in the catalog.
+The public page at `/skills/index.html` is generated from active entries in the `tritonai/` collection in the public [`dbalders/UCSD-Skills-Library`](https://github.com/dbalders/UCSD-Skills-Library) repository. It does not read from community or restricted skill collections. Compatibility pointers are not published in the catalog.
 
 ## Which repository
 
 `config/skills-source.json` is the single source of truth. `scripts/sync-skills.mjs` pulls from it, `scripts/validate.mjs` asserts the synced snapshot came from it, and `scripts/skills-release-gate.mjs` looks for its commit link on the live page.
 
 ```json
-{ "owner": "UCSD", "repository": "UCSD-Skills-Library", "collections": ["tritonai"] }
+{ "owner": "dbalders", "repository": "UCSD-Skills-Library", "collections": ["tritonai"] }
 ```
 
 `SKILLS_REPOSITORY_OWNER` and `SKILLS_REPOSITORY_NAME` override it at runtime, which is how you test against a fork without committing a config change.

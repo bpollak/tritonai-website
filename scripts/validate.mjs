@@ -1400,6 +1400,13 @@ for (const page of htmlFiles) {
       contentFindings.push({ source: route, issue: `Expected 2 pathway sections; found ${$(".learning-pathways").length}` });
     }
   }
+  if (route === "/about/ai-updates.html") {
+    const editions = $("article.agent-newsletter").map((_, item) => `#${$(item).attr("id")}`).get();
+    const links = $(".edition-index a").map((_, item) => $(item).attr("href")).get();
+    if (editions.length !== links.length || editions.some((id, i) => links[i] !== id)) {
+      contentFindings.push({ source: route, issue: "AI Weekly month index must link to each edition in archive order" });
+    }
+  }
   if (route === "/") {
     const multipleHeroSlides = (homeHeroContent.slides || []).length > 1;
     if ($("#heroslider").length !== 1) accessibility.push({ page: route, issue: "Homepage hero rotator is missing" });
@@ -1408,6 +1415,12 @@ for (const page of htmlFiles) {
     }
     if ($("#heroslider h1").length || $("#heroslider .hero-slide-heading").length !== (homeHeroContent.slides || []).length) {
       accessibility.push({ page: route, issue: "Homepage carousel must use one h2 heading per slide and no h1 headings" });
+    }
+    const entryLinks = $("main .launch-copy a").map((_, a) => $(a).attr("href")).get();
+    for (const destination of ["/developer-apis/harness.html", "/developer-apis/start.html#request-access", "/developer-apis/index.html#model-catalog", "/training/harness/"]) {
+      if (!entryLinks.some((href) => href.endsWith(destination))) {
+        contentFindings.push({ source: route, issue: `Missing homepage task link to ${destination}` });
+      }
     }
     if ($("h1").length !== 1 || !$("#home-feature-heading").is("h1")) {
       accessibility.push({ page: route, issue: "Homepage must have exactly one h1 in the feature section" });

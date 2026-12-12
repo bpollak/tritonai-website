@@ -8,7 +8,7 @@ owner: TritonAI solutions team and the sponsoring legal service owner
 lastReviewed: 2026-07-25
 audiences: [staff, leaders]
 source: TritonAI strategy presentation
-measurementPeriod: Production — 91% time savings (120 min to 11 min average)
+measurementPeriod: FY 2025-26 procurement workflow (120 to 11 minutes on average)
 dataClassification: Public description; contract data follows the approved production controls
 canonicalUrl: /use-cases/contract-review.html
 videoSrc: https://tritongpt-deck.vercel.app/media/media7.mp4

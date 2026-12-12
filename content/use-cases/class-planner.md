@@ -39,3 +39,5 @@ This assistant is distinct from the standalone <a href="/use-cases/class-planner
 ## Current status
 
 In production in TritonGPT. It produces a proposed schedule for students to review. Students still have to verify the course requirements, meeting details, and availability, and do the actual booking themselves.
+
+For degree requirements or exceptions, check with your academic adviser.

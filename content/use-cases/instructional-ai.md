@@ -8,7 +8,7 @@ owner: Participating instructors and the TritonAI instructional AI team
 lastReviewed: 2026-07-25
 audiences: [students, faculty]
 source: TritonAI Instructional AI public page and strategy presentation
-measurementPeriod: 2026 course pilots
+measurementPeriod: 2025-26 course pilot survey, 68 responses
 dataClassification: Public description; course data follows approved instructional controls
 canonicalUrl: /use-cases/instructional-ai.html
 stats:
@@ -42,4 +42,4 @@ Participating courses can test assistants grounded in approved course material. 
 
 Instructional AI is available only in participating pilot courses. We are evaluating learning quality and equity, along with how many students use it.
 
-<p><a class="btn btn-default" href="/tritongpt/instruction.html">Read the instructional AI pilot page</a></p>
+<p><a class="btn btn-default" href="/tritongpt/instruction.html">Request a Canvas tutor and review the pilot results</a></p>

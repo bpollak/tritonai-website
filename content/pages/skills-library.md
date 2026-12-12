@@ -3,14 +3,15 @@ title: TritonAI Skills Library
 path: /skills/index.html
 description: Find a TritonAI skill for your task, see how to ask for it, and learn what help to expect.
 eyebrow: Build with TritonAI
-lastReviewed: 2026-10-02
+lastReviewed: 2026-12-12
 audiences: [developers, staff, faculty, students]
-source: https://github.com/UCSD/UCSD-Skills-Library
+source: https://github.com/dbalders/UCSD-Skills-Library
 canonicalUrl: /skills/index.html
 relatedSlides: [Citizen Developer Ecosystem, Reusable Skills and MCP]
 ---
 
-<p class="lead">A skill gives your AI assistant instructions for a particular task, such as checking a document for accessibility or finding a saved project decision. This library explains what each skill can help you do and gives you a request to try.</p>
+<p class="lead">Find a skill for TritonAI Harness. Try a sample request or <a href="#install-skills">learn how to install and share skills</a>.</p>
+<div data-skills-library="true"></div>
 
 <h2>How skills help with your request</h2>
 <ol>
@@ -23,12 +24,11 @@ relatedSlides: [Citizen Developer Ecosystem, Reusable Skills and MCP]
 
 <p>New to skills in the Harness? The <a href="/training/harness/">TritonAI Harness training</a> shows how to use and share them, with a practice kit you can try in your own project.</p>
 
-<h2>Install and share skills in the Harness</h2>
+<h2 id="install-skills">Install and share skills in the Harness</h2>
+<p>This page lists TritonAI-maintained skills. The desktop app also shows community contributions.</p>
 <p>Open <strong>Settings &gt; Skills</strong>. Browse published skills under <strong>AI Team</strong> and <strong>Community</strong>; local skills appear under <strong>Your Skills</strong>. Install the skill you need and check that it is enabled before using it.</p>
 <p>To propose a local skill for the campus library, choose <strong>Share with UCSD</strong>. Review its instructions and files for sensitive information before confirming public sharing. The submission opens a GitHub pull request for review; it does not publish automatically. GitHub access is required.</p>
 <p>Catalog listings refresh automatically. To refresh an installed copy, remove and re-add that skill after checking any local changes.</p>
-
-<div data-skills-library="true"></div>
 
 <script defer src="/_resources/js/skills-library.js"></script>
 

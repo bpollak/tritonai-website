@@ -15,10 +15,10 @@ relatedSlides: [uc-san-diego-ai-strategy-2026, tritongpt-to-tritonai-comparison,
 ## Campus impact at a glance
 
 <ul class="row agent-metric-grid" aria-label="Campus impact measures">
-<li class="col-sm-6 col-md-3"><div class="agent-metric-card"><strong class="agent-metric-value">16</strong><span class="agent-metric-label">Campus websites</span><span class="agent-metric-note">Powered by the TritonGPT widget</span></div></li>
-<li class="col-sm-6 col-md-3"><div class="agent-metric-card"><strong class="agent-metric-value">91%</strong><span class="agent-metric-label">Faster contract review</span><span class="agent-metric-note">120 to 11 minutes in the reported workflow</span></div></li>
-<li class="col-sm-6 col-md-3"><div class="agent-metric-card"><strong class="agent-metric-value">99.86%</strong><span class="agent-metric-label">Transcript match accuracy</span><span class="agent-metric-note">Published validation sample of 3,700+ records</span></div></li>
-<li class="col-sm-6 col-md-3"><div class="agent-metric-card"><strong class="agent-metric-value">81%</strong><span class="agent-metric-label">Helped understanding</span><span class="agent-metric-note">Instructional AI pilot survey response</span></div></li>
+<li class="col-sm-6 col-md-3"><div class="agent-metric-card"><strong class="agent-metric-value">16</strong><span class="agent-metric-label">Campus websites</span><span class="agent-metric-note">TritonGPT widget inventory, FY 2025-26</span></div></li>
+<li class="col-sm-6 col-md-3"><div class="agent-metric-card"><strong class="agent-metric-value">91%</strong><span class="agent-metric-label">Faster contract review</span><span class="agent-metric-note">120 to 11 minutes on average, FY 2025-26</span></div></li>
+<li class="col-sm-6 col-md-3"><div class="agent-metric-card"><strong class="agent-metric-value">99.86%</strong><span class="agent-metric-label">Transcript match accuracy</span><span class="agent-metric-note">Validation sample of 3,700+ records, five reported errors</span></div></li>
+<li class="col-sm-6 col-md-3"><div class="agent-metric-card"><strong class="agent-metric-value">81%</strong><span class="agent-metric-label">Helped understanding</span><span class="agent-metric-note">Instructional AI pilot, 68 survey responses in 2025-26</span></div></li>
 </ul>
 
 <p><small>Each result covers only the service and measurement period shown. None of them is a campus-wide average.</small></p>

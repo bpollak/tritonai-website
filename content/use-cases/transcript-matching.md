@@ -22,7 +22,7 @@ featured: true
 stats:
   - { value: "60,000", label: "Annual workflow volume", sub: "Approximate transcripts per year" }
   - { value: "225/hr", label: "Processing throughput", sub: "Reported workflow rate" }
-  - { value: "99.86%", label: "Published accuracy", sub: "3,700+ records; five reported errors" }
+  - { value: "99.86%", label: "Validation sample accuracy", sub: "Five reported errors in 3,700+ records" }
 toolHighlights: ["OCR Extraction", "Confidence Scoring", "Human Review Queue"]
 
 ---

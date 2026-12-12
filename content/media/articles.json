@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "lastReviewed": "2026-11-20",
+  "lastReviewed": "2026-12-12",
   "owner": "TritonAI program",
   "source": "Curated archive plus automated web search via scripts/sync-media-coverage.mjs",
   "queries": [
@@ -15,6 +15,14 @@
       "heading": "Current program perspective",
       "description": "Recent writing about adoption and the choices behind shared institutional AI.",
       "articles": [
+        {
+          "date": "2026-11-23",
+          "source": "Campus Technology Insider",
+          "title": "Supporting Citizen Developers and AI Innovation at UC San Diego",
+          "url": "https://campustechnology.com/articles/transcripts/202611-campus-technology-insider-podcast-nov-2026.aspx",
+          "kind": "Podcast transcript",
+          "curated": true
+        },
         {
           "date": "2026-11-03",
           "source": "UC San Diego Today",

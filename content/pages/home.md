@@ -3,7 +3,7 @@ title: TritonAI
 path: /index.html
 description: Artificial intelligence tools, training, and developer services for UC San Diego students, faculty, and staff.
 eyebrow: AI at UC San Diego
-lastReviewed: 2026-10-04
+lastReviewed: 2026-12-12
 audiences: [students, faculty, staff, developers, leaders]
 source: TritonAI public services and strategy presentation
 canonicalUrl: /
@@ -11,15 +11,42 @@ relatedSlides: [uc-san-diego-ai-strategy-2026, citizen-developer-ecosystem, plat
 ---
 
 <!-- AGENT_SECTION: homepage-feature -->
-<section class="hub-section hub-section-intro home-feature" aria-labelledby="home-feature-heading">
+<section class="launch-grid" aria-labelledby="home-feature-heading">
+<div class="launch-copy">
+<p class="home-kicker">AI at UC San Diego</p>
+<h1 id="home-feature-heading">TritonAI Harness and Gateway</h1>
+<p>Use TritonAI Harness on your computer to compare files, draft changes and check the results. The Gateway connects the Harness or your own application to approved AI models.</p>
+<div class="launch-actions">
+<a class="btn btn-primary" href="/developer-apis/harness.html">Explore TritonAI Harness</a>
+<a class="btn btn-default" href="/developer-apis/start.html#request-access">Get a Gateway key</a>
+</div>
+<div class="task-links">
+<a href="/developer-apis/start.html#harness">Install the Harness</a>
+<a href="/training/harness/">Start training</a>
+<a href="/developer-apis/index.html#api-gateway">Explore the Gateway</a>
+<a href="/developer-apis/index.html#model-catalog">Browse models</a>
+</div>
+</div>
+<div data-home-promotions></div>
+</section>
+<div class="campus-links">
+<a href="https://tritongpt.ucsd.edu/">Open TritonGPT</a>
+<a href="/tools/index.html">Choose an AI tool</a>
+<a href="/training-resources/index.html">Learn the basics</a>
+<a href="/about/trust-architecture.html#protection-levels">Check data requirements</a>
+</div>
+<!-- END_AGENT_SECTION -->
+
+<!-- AGENT_SECTION: ux-home-starting-points -->
+<section class="hub-section first-task" aria-labelledby="starting-point-heading">
 <div class="row hub-split hub-split-align-center">
 <div class="col-md-6 hub-split-copy">
-<p class="home-kicker">For students, faculty, and staff</p>
-<h1 id="home-feature-heading">AI tools, training, and support for UC San Diego</h1>
-<p class="hub-lede">TritonAI is UC San Diego's campus artificial intelligence program. We run TritonGPT, review which generative AI tools can be used with university data, train people to use them well, and help teams build their own.</p>
-<div class="home-feature-actions"><a class="btn btn-primary btn-lg" href="https://tritongpt.ucsd.edu/">Open TritonGPT</a><a class="home-feature-link" href="/about/strategy.html">See the strategy <span aria-hidden="true">→</span></a></div>
+<p class="home-kicker">A first task in the Harness</p>
+<h2 id="starting-point-heading">Compare two drafts</h2>
+<p>Open a folder with two sample documents. Ask the Harness to list what changed, point to the source of each change and flag anything that needs a decision. Check its list against the originals.</p>
+<p><a href="/developer-apis/citizen-developer.html#harness-practice">Try a guided exercise</a> · <a href="/skills/index.html">Find a reusable skill</a></p>
 </div>
-<div class="col-md-6 hub-split-media"><figure class="hub-browser-frame"><img alt="Scripps Pier beneath a rainbow over the Pacific Ocean" class="img-responsive" src="/_images/homepage/scripps-pier-768.webp" srcset="/_images/homepage/scripps-pier-768.webp 768w, /_images/homepage/scripps-pier-1200.webp 1200w" sizes="(max-width: 767px) calc(100vw - 108px), 50vw" width="1200" height="410"></figure></div>
+<div class="col-md-6 hub-split-media"><img alt="Scripps Pier beneath a rainbow over the Pacific Ocean" class="img-responsive" src="/_images/homepage/scripps-pier-768.webp" srcset="/_images/homepage/scripps-pier-768.webp 768w, /_images/homepage/scripps-pier-1200.webp 1200w" sizes="(max-width: 991px) 94vw, 50vw" width="1200" height="410"></div>
 </div>
 </section>
 <!-- END_AGENT_SECTION -->
@@ -30,45 +57,31 @@ relatedSlides: [uc-san-diego-ai-strategy-2026, citizen-developer-ecosystem, plat
 </section>
 <!-- END_AGENT_SECTION -->
 
-<!-- AGENT_SECTION: ux-home-starting-points -->
-<section class="hub-section" aria-labelledby="starting-point-heading">
-<div class="hub-heading"><p class="home-kicker">Start where you are</p><h2 id="starting-point-heading">What do you want to do?</h2><p>Pick the one that matches your work.</p></div>
-<div class="row hub-action-grid">
-<div class="col-sm-6 col-lg-3"><article class="panel panel-default hub-action-card"><span class="glyphicon glyphicon-comment" aria-hidden="true"></span><h3>Use AI</h3><p>Ask questions, work with your own documents, and pick which model answers.</p><a href="/tritongpt/index.html">Explore TritonGPT <span aria-hidden="true">→</span></a></article></div>
-<div class="col-sm-6 col-lg-3"><article class="panel panel-default hub-action-card"><span class="glyphicon glyphicon-wrench" aria-hidden="true"></span><h3>Find a tool</h3><p>See which AI tools are approved for meetings, research, teaching, and office work.</p><a href="/tools/index.html">Browse AI tools <span aria-hidden="true">→</span></a></article></div>
-<div class="col-sm-6 col-lg-3"><article class="panel panel-default hub-action-card"><span class="glyphicon glyphicon-console" aria-hidden="true"></span><h3>Build a service</h3><p>Use the TritonAI Harness, n8n, shared APIs, and campus skills to move a bounded idea toward a supported service.</p><a href="/developer-apis/index.html">Build with TritonAI <span aria-hidden="true">→</span></a></article></div>
-<div class="col-sm-6 col-lg-3"><article class="panel panel-default hub-action-card"><span class="glyphicon glyphicon-education" aria-hidden="true"></span><h3>Learn the basics</h3><p>Training on writing prompts, checking what you get back, and using AI responsibly.</p><a href="/training-resources/index.html">See the training <span aria-hidden="true">→</span></a></article></div>
-</div>
-</section>
-<!-- END_AGENT_SECTION -->
-
 <!-- AGENT_SECTION: ux-home-ecosystem -->
 <section class="hub-section hub-section-dark hub-full-bleed" aria-labelledby="ecosystem-heading">
-<div class="container">
-<div class="row hub-split hub-split-align-center">
-<div class="col-md-6 hub-split-copy"><p class="home-kicker">Shared foundation</p><h2 id="ecosystem-heading">Start with chat, grow into a supported service</h2><p>Every TritonAI service draws on the same approved model access, campus data, and shared components. Most teams start by chatting, then add AI to a system they already run, then automate the parts that repeat.</p><div class="home-feature-actions"><a class="btn btn-primary" href="/developer-apis/index.html">Explore the Build path</a><a class="btn btn-default" href="/about/trust-architecture.html">See the trust architecture</a></div></div>
-<div class="col-md-6"><ol class="hub-path-list"><li><strong>Ask</strong><span>Start in TritonGPT.</span></li><li><strong>Embed</strong><span>Add an approved capability to a system people already use.</span></li><li><strong>Automate</strong><span>Automate the steps that repeat, with someone reviewing the result.</span></li></ol></div>
-</div>
-</div>
+<div class="container"><div class="row hub-split hub-split-align-center">
+<div class="col-md-6 hub-split-copy"><p class="home-kicker">TritonAI LLM Gateway</p><h2 id="ecosystem-heading">Connect an application to campus models</h2><p>Use the Gateway to send a request from your code or a workflow. Your key determines which models you can use. Check access and costs before you begin.</p><div class="home-feature-actions"><a class="btn btn-primary" href="/developer-apis/start.html#other-clients">Set up API access</a><a class="btn btn-default" href="/developer-apis/index.html#what-it-costs">Check costs</a></div></div>
+<div class="col-md-6"><ol class="hub-path-list"><li><strong>Choose a model</strong><span>Match the task to an approved model and hosting option.</span></li><li><strong>Test a request</strong><span>Use sample data and check the result against a known answer.</span></li><li><strong>Plan for use</strong><span>Identify who reviews the output and who supports the workflow.</span></li></ol></div>
+</div></div>
 </section>
 <!-- END_AGENT_SECTION -->
 
 <!-- AGENT_SECTION: home-build-paths -->
 <section class="hub-section hub-section-sand hub-full-bleed" aria-labelledby="home-build-heading">
 <div class="container">
-<div class="hub-heading"><p class="home-kicker">Build with TritonAI</p><h2 id="home-build-heading">Move from an idea to a supported workflow</h2><p>Start with the TritonAI Harness for interactive agent work, use n8n for repeatable workflow automation, or connect through shared APIs and campus skills. The Build guide brings these paths together with access, hosting, review, and ownership guidance.</p></div>
+<div class="hub-heading"><p class="home-kicker">Build with TritonAI</p><h2 id="home-build-heading">Ways to build with TritonAI</h2><p>Choose the path that fits how often the work runs and who needs to review it.</p></div>
 <div class="row hub-action-grid">
 <div class="col-md-4"><article class="panel panel-default hub-action-card"><span class="glyphicon glyphicon-console" aria-hidden="true"></span><h3>TritonAI Harness</h3><p>Work interactively across files, browser tasks, and connected tools.</p><a href="/developer-apis/index.html#tritonai-harness">Explore the Harness <span aria-hidden="true">→</span></a></article></div>
 <div class="col-md-4"><article class="panel panel-default hub-action-card"><span class="glyphicon glyphicon-random" aria-hidden="true"></span><h3>n8n workflow automation</h3><p>Run repeatable steps from schedules, webhooks, messages, or file events.</p><a href="/developer-apis/index.html#workflow-automation">Explore workflow automation <span aria-hidden="true">→</span></a></article></div>
 <div class="col-md-4"><article class="panel panel-default hub-action-card"><span class="glyphicon glyphicon-transfer" aria-hidden="true"></span><h3>APIs and shared skills</h3><p>Add approved models and reusable campus capabilities to an application.</p><a href="/developer-apis/index.html#api-gateway">Explore APIs and skills <span aria-hidden="true">→</span></a></article></div>
 </div>
-<div class="home-feature-actions"><a class="btn btn-primary" href="/developer-apis/index.html">Explore Build resources</a><a class="btn btn-default" href="/developer-apis/start.html">Start the access process</a></div>
+<div class="home-feature-actions"><a class="btn btn-primary" href="/developer-apis/index.html">Explore Build resources</a><a class="btn btn-default" href="/developer-apis/start.html">Set up the Harness</a><a href="/about/strategy.html">See the strategy</a></div>
 </div>
 </section>
 <!-- END_AGENT_SECTION -->
 
 <section class="hub-section" aria-labelledby="home-work-heading">
-<div class="hub-heading"><p class="home-kicker">Campus work in focus</p><h2 id="home-work-heading">What campus teams have built</h2><p>One of these runs in production; two are bounded pilots. A person reviews the output in all three.</p></div>
+<div class="hub-heading"><p class="home-kicker">Campus work in focus</p><h2 id="home-work-heading">What campus teams have built</h2><p>See where campus teams use AI and what people check before acting on the results.</p></div>
 <div class="row hub-story-grid">
 <div class="col-md-4"><article class="panel panel-default hub-story-card"><a href="/use-cases/contract-review.html"><img alt="Open contract with original clauses beside tracked revisions as a reviewer completes the final approval" class="img-responsive" src="/_images/use-cases/contract-review-public-768.webp" width="768" height="432"></a><div class="hub-story-body"><span class="agent-status agent-status-shipped">Production</span><h3><a href="/use-cases/contract-review.html">Contract Review</a></h3><p>Procurement staff get a marked-up contract that flags where the language departs from UC's approved positions.</p></div></article></div>
 <div class="col-md-4"><article class="panel panel-default hub-story-card"><a href="/use-cases/dissertation-formatter.html"><img alt="Dissertation page on a technical drafting table with margin, hierarchy, and alignment guides" class="img-responsive" src="/_images/use-cases/dissertation-formatter-public-768.webp" width="768" height="432"></a><div class="hub-story-body"><span class="agent-status agent-status-pilot">Pilot</span><h3><a href="/use-cases/dissertation-formatter.html">Dissertation Formatter</a></h3><p>Students see which formatting rules their dissertation breaks, and which fixes still need a person to decide.</p></div></article></div>

@@ -36,3 +36,5 @@ Class Planner pulls live section data for the chosen term. Students add courses,
 ## Current status
 
 In production for undergraduate schedule planning. The planner drafts and compares options; students verify section details and finish booking in TSS. The <a href="/use-cases/class-planner.html">TritonGPT Class Scheduling Assistant</a> remains available for conversational planning.
+
+For degree requirements or exceptions, check with your academic adviser.
