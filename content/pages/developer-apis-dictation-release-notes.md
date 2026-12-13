@@ -27,6 +27,15 @@ bannerMode: abstract
 </section>
 
 <!-- DICTATION_RELEASES -->
+<section class="hub-section legal-text legal-text-body" aria-labelledby="dictation-0-3-23">
+<p class="home-kicker">Version 0.3.23 · December 13, 2026</p>
+<h2 id="dictation-0-3-23">A simpler shortcut for voice editing</h2>
+<ul>
+<li>Turn on Voice editing in Settings under Speech &amp; editing. Select text, tap the Command key to the right of the space bar on Mac or F9 on Windows, say what to change and tap again. Review the suggestion before you accept.</li>
+<li>Choose another editing key in the same settings. If you already turned on Voice editing in 0.3.22, your shortcut stays Control + Shift + 9 until you change it.</li>
+</ul>
+</section>
+
 <section class="hub-section legal-text legal-text-body" aria-labelledby="dictation-0-3-22">
 <p class="home-kicker">Version 0.3.22 · December 13, 2026</p>
 <h2 id="dictation-0-3-22">Voice editing, three spoken languages and AI prompts</h2>
