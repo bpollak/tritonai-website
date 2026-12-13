@@ -11,7 +11,7 @@ relatedSlides: [uc-san-diego-ai-strategy-2026, citizen-developer-ecosystem, plat
 ---
 
 <!-- AGENT_SECTION: homepage-feature -->
-<section class="launch-grid" aria-labelledby="home-feature-heading">
+<section class="home-introduction" aria-labelledby="home-feature-heading">
 <div class="launch-copy">
 <p class="home-kicker">AI at UC San Diego</p>
 <h1 id="home-feature-heading">TritonAI Harness and Gateway</h1>
@@ -27,7 +27,7 @@ relatedSlides: [uc-san-diego-ai-strategy-2026, citizen-developer-ecosystem, plat
 <a href="/developer-apis/index.html#model-catalog">Browse models</a>
 </div>
 </div>
-<div data-home-promotions></div>
+<div class="home-pier"><img alt="Scripps Pier beneath a rainbow over the Pacific Ocean" class="img-responsive" src="/_images/homepage/scripps-pier-768.webp" srcset="/_images/homepage/scripps-pier-768.webp 768w, /_images/homepage/scripps-pier-1200.webp 1200w" sizes="(max-width: 991px) 94vw, 50vw" width="1200" height="410"></div>
 </section>
 <div class="campus-links">
 <a href="https://tritongpt.ucsd.edu/">Open TritonGPT</a>
@@ -39,14 +39,11 @@ relatedSlides: [uc-san-diego-ai-strategy-2026, citizen-developer-ecosystem, plat
 
 <!-- AGENT_SECTION: ux-home-starting-points -->
 <section class="hub-section first-task" aria-labelledby="starting-point-heading">
-<div class="row hub-split hub-split-align-center">
-<div class="col-md-6 hub-split-copy">
+<div class="first-task-copy">
 <p class="home-kicker">A first task in the Harness</p>
 <h2 id="starting-point-heading">Compare two drafts</h2>
 <p>Open a folder with two sample documents. Ask the Harness to list what changed, point to the source of each change and flag anything that needs a decision. Check its list against the originals.</p>
 <p><a href="/developer-apis/citizen-developer.html#harness-practice">Try a guided exercise</a> · <a href="/skills/index.html">Find a reusable skill</a></p>
-</div>
-<div class="col-md-6 hub-split-media"><img alt="Scripps Pier beneath a rainbow over the Pacific Ocean" class="img-responsive" src="/_images/homepage/scripps-pier-768.webp" srcset="/_images/homepage/scripps-pier-768.webp 768w, /_images/homepage/scripps-pier-1200.webp 1200w" sizes="(max-width: 991px) 94vw, 50vw" width="1200" height="410"></div>
 </div>
 </section>
 <!-- END_AGENT_SECTION -->

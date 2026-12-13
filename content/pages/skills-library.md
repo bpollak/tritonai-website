@@ -10,22 +10,20 @@ canonicalUrl: /skills/index.html
 relatedSlides: [Citizen Developer Ecosystem, Reusable Skills and MCP]
 ---
 
-<p class="lead">Search by task, then open a skill for an example. <a href="#install-skills">Install or share a skill</a>.</p>
+<p class="lead">Search by task to find an example and setup instructions. <a href="#install-skills">Install or share a skill</a>.</p>
 
 <div data-skills-library="true"></div>
 
-<details class="build-fold">
-<summary>How to use a skill</summary>
+<h2>How to use a skill</h2>
 <ol>
 <li><strong>Check that the skill is available.</strong> Open your AI workspace and ask, “Which skills can I use here?” Some skills need a particular app, connected service, or local setup.</li>
-<li><strong>Describe what you want to do.</strong> Try an example below and provide the file or context the agent needs. The Harness can select an installed, enabled skill when your request and conversation context match what it does. You can also name a skill to direct the agent, but that is usually optional.</li>
+<li><strong>Describe what you want to do.</strong> Try an example from the library and provide the file or context the agent needs. The Harness can select an installed, enabled skill when your request and conversation context match what it does. You can also name a skill to direct the agent, but that is usually optional.</li>
 <li><strong>Review the result.</strong> Ask which checks it completed and what still needs your attention. A skill can guide the work; it does not grant access to accounts or services.</li>
 </ol>
 
 <p>Looking for Outlook or Google Drive connections? Explore <a href="/developer-apis/harness.html#integrations-heading">TritonAI Harness plugins</a>, then try the <a href="/developer-apis/citizen-developer.html#harness-practice">guided Harness exercises</a>.</p>
 
 <p>New to skills in the Harness? The <a href="/training/harness/">TritonAI Harness training</a> shows how to use and share them, with a practice kit you can try in your own project.</p>
-</details>
 
 <h2 id="install-skills">Install and share skills in the Harness</h2>
 <p>This page lists TritonAI-maintained skills. The desktop app also shows community contributions.</p>

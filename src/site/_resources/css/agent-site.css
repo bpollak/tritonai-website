@@ -1338,12 +1338,6 @@ main#main-content .skills-setup {
   padding-top: 14px;
 }
 
-.skills-details summary {
-  color: var(--triton-blue);
-  cursor: pointer;
-  font-weight: 700;
-}
-
 .skills-details > p:first-of-type {
   line-height: 1.55;
   margin-top: 12px;
@@ -6472,44 +6466,10 @@ main#main-content #model-catalog .model-catalog-table td.model-catalog-cost {
   color: var(--triton-navy);
 }
 
-main#main-content #model-catalog .model-catalog-family summary {
+main#main-content #model-catalog .model-catalog-label {
   display: flex;
+  gap: 10px;
   align-items: center;
-  gap: 12px;
-  min-height: 48px;
-  padding-right: 16px;
-  cursor: pointer;
-  list-style: none;
-  border-radius: 3px;
-}
-
-main#main-content #model-catalog .model-catalog-family summary::-webkit-details-marker {
-  display: none;
-}
-
-main#main-content #model-catalog .model-catalog-family summary::after {
-  content: "";
-  flex: 0 0 6px;
-  width: 6px;
-  height: 6px;
-  border-bottom: 1.5px solid #536775;
-  border-right: 1.5px solid #536775;
-  transform: rotate(45deg);
-  margin: -4px 2px 0 auto;
-}
-
-main#main-content #model-catalog .model-catalog-family[open] summary::after {
-  transform: rotate(225deg);
-  margin-top: 4px;
-}
-
-main#main-content #model-catalog .model-catalog-family summary:hover {
-  background: #f3f6f8;
-}
-
-main#main-content #model-catalog .model-catalog-family summary:focus-visible {
-  outline: 2px solid var(--triton-blue);
-  outline-offset: 3px;
 }
 
 main#main-content #model-catalog .model-catalog-logo {
@@ -6541,8 +6501,8 @@ main#main-content #model-catalog .model-catalog-name > span {
 
 main#main-content #model-catalog .model-catalog-routes {
   list-style: none;
-  padding: 0 16px 4px 44px;
-  margin: 8px 0 0;
+  padding: 0;
+  margin: 5px 0 0;
   font-size: 13px;
 }
 
@@ -6591,20 +6551,20 @@ main#main-content #model-catalog .model-catalog-refreshed {
     white-space: normal;
   }
 
-  main#main-content #model-catalog .model-catalog-family summary {
-    gap: 10px;
-    padding-right: 8px;
-  }
+  main#main-content #model-catalog .model-catalog-label { flex-wrap: wrap; gap: 4px; }
+  main#main-content #model-catalog .model-catalog-table th:last-child { width: 28%; }
+  main#main-content #model-catalog .model-catalog-name { overflow-wrap: anywhere; }
 }
 
-/* Permanent entry points remain available on every promotional slide. */
-main#main-content .launch-grid {
+/* Keep permanent actions beside the campus photo below the full-width carousel. */
+main#main-content .home-introduction {
   display: grid;
-  gap: 28px;
+  gap: 24px;
   align-items: center;
-  margin: 36px 0 22px;
+  margin: 32px 0 22px;
 }
-main#main-content .launch-grid > * { min-width: 0; }
+main#main-content .home-introduction > * { min-width: 0; }
+main#main-content .home-pier img { width: 100%; object-fit: cover; aspect-ratio: 16 / 9; }
 main#main-content .launch-copy h1 {
   color: #182b49;
   font: 700 clamp(36px, 3.65vw, 54px)/1 Teko-SemiBold, sans-serif;
@@ -6635,56 +6595,24 @@ main#main-content .campus-links {
   background: #edf5f9;
   padding: 16px;
 }
-main#main-content .launch-grid #heroslider { margin: 0; overflow: hidden; border-radius: 10px; }
-main#main-content .launch-grid #heroslider .hero-slide-heading { line-height: 1.04; }
 main#main-content .edition-index { padding: 16px 20px; background: #edf5f9; margin-bottom: 20px; }
 main#main-content .edition-index summary { cursor: pointer; color: #005581; font-weight: 700; }
 main#main-content .edition-index ul { display: flex; flex-wrap: wrap; gap: 6px 18px; list-style: none; margin: 8px 0; padding: 0; }
 main#main-content .edition-index li { min-width: 90px; }
 main#main-content .edition-index a { display: inline-block; padding: 6px 0; }
 @media (min-width: 992px) {
-  main#main-content .launch-grid { grid-template-columns: 1.08fr 1fr; gap: 36px; }
-}
-@media (min-width: 768px) {
-  main#main-content .launch-grid #heroslider .item { height: 382px; }
-  main#main-content .launch-grid #heroslider .first-slide,
-  main#main-content .launch-grid #heroslider .home-hero-media { height: 100%; width: 100%; object-fit: cover; }
-  main#main-content .launch-grid #heroslider .item > .container {
-    position: absolute; inset: 0; width: auto; padding: 0;
-  }
-  main#main-content .launch-grid #heroslider .cr-item-container {
-    margin: 0; position: absolute; top: 24px; left: 10%; width: 80%;
-  }
-  main#main-content .launch-grid #heroslider .herotextbg-dark-opaque {
-    background: rgba(13,37,66,.92); padding: 18px 20px; max-width: none;
-  }
-  main#main-content .launch-grid #heroslider .hero-slide-heading { font-size: 34px; margin: 0 0 10px; }
-  main#main-content .launch-grid #heroslider .home-training-artwork { inset: 0; opacity: .52; }
-  main#main-content .launch-grid #heroslider .item > .container { z-index: 2; }
-  main#main-content .launch-grid #heroslider .carousel-control { width: 10%; }
+  main#main-content .home-introduction { grid-template-columns: 1.08fr 1fr; gap: 36px; }
 }
 @media (max-width: 767px) {
-  main#main-content .launch-grid { margin: 20px 0 12px; gap: 10px; }
+  main#main-content .home-introduction { margin: 20px 0 12px; gap: 10px; }
   main#main-content .launch-copy > p:not(.home-kicker) { font-size: 16px; }
   main#main-content .launch-actions .btn { flex: 1 1 100%; }
   main#main-content .launch-copy .task-links,
   main#main-content .campus-links { display: grid; grid-template-columns: 1fr 1fr; gap: 4px 12px; margin-top: 8px; }
   main#main-content .task-links a,
   main#main-content .campus-links a { padding: 7px 0; }
-  main#main-content .launch-grid #heroslider .hero-slide-heading { font-size: 19px; max-width: 100%; }
-  main#main-content .launch-grid #heroslider .cr-item-container { margin: 14px 22px 62px; }
 }
 main#main-content .update-jump { margin: 14px auto; max-width: 1140px; padding: 0 15px; font-weight: 700; }
-main#main-content .launch-grid #heroslider .herotextbg-dark-opaque,
-main#main-content .launch-grid #heroslider .herotextbg-dark-opaque p { width: 100%; }
-main#main-content .launch-grid #heroslider .first-slide { height: 100% !important; object-fit: cover; }
-main#main-content .launch-grid #heroslider .item { background-color: #102b4e; }
-main#main-content .launch-grid #heroslider .hero-slide-heading { text-wrap: balance; }
-@media (min-width: 768px) {
-  main#main-content .launch-grid #heroslider .herotextbg-dark-opaque p { max-width: 34ch; }
-  main#main-content .launch-grid #heroslider .herotextbg-dark-opaque .btn { max-width: 100%; white-space: normal; }
-}
-
 /* Build pages share the same entry points on landing and legacy layouts. */
 main#main-content.build-subpage .intro-banner {
   height: auto !important;
@@ -6705,8 +6633,8 @@ main#main-content.build-guide #builder-entry-points > h2 { margin-top: 0; }
 main#main-content.build-subpage .intro-banner .text-indent { margin: 0; padding: 0; }
 main#main-content.build-subpage .intro-banner-heading { font-size: clamp(30px, 3.5vw, 48px); line-height: 1.1; margin: 0; }
 main#main-content.build-guide .landing-hub-content > .hub-section { padding-block: 32px; }
-main#main-content.build-guide .build-welcome > p { max-width: 76ch; font-size: 18px; }
-main#main-content.build-guide .build-welcome > .home-kicker { font-size: 14px; }
+main#main-content.build-guide .build-welcome p:not(.home-kicker) { max-width: 76ch; font-size: 18px; }
+main#main-content.build-guide .build-welcome .home-kicker { font-size: 14px; }
 main#main-content.build-guide .build-actions,
 main#main-content.build-guide .build-links {
   display: flex;
@@ -6754,43 +6682,15 @@ main#main-content.build-guide .build-paths article:first-child { border-top-colo
 main#main-content.build-guide .build-paths .glyphicon { color: #00629b; font-size: 24px; }
 main#main-content.build-guide .build-paths h3 { font-size: 24px; margin: 12px 0; }
 main#main-content.build-guide .build-paths a { margin-top: auto; }
-main#main-content.build-guide .build-fold { border-block-start: 1px solid #c2d4df; margin: 0; }
-main#main-content.build-guide .build-fold > summary {
-  display: list-item;
-  list-style: disclosure-closed inside;
-  padding: 17px 6px;
-  color: #005d87;
-  cursor: pointer;
-  font-size: 18px;
-  font-weight: bold;
-  line-height: 1.35;
-}
-main#main-content.build-guide .build-fold[open] > summary { list-style-type: disclosure-open; }
-main#main-content.build-guide .build-fold > summary:hover { background: #e8f3fa; }
-main#main-content.build-guide .gateway-usage-details .table-responsive:focus-visible,
-main#main-content.build-guide .build-fold > summary:focus-visible {
+main#main-content.build-guide .gateway-usage-details .table-responsive:focus-visible {
   outline: 3px solid #00629b;
-  outline-offset: -3px;
-  background: #fff7d2;
-}
-main#main-content.build-guide .build-fold[open] { padding-bottom: 12px; }
-main#main-content.build-guide .build-fold > .hub-section {
-  width: auto;
-  margin-inline: 0;
-  padding: 28px 20px;
-}
-main#main-content.build-guide .build-fold .container { max-width: 100%; }
-main#main-content.build-guide :is(#gateway-usage, #tritonai-harness, #workflow-automation, #built-on-tritonai, #service-ladder) {
-  padding-block: 0;
-  background: white;
+  outline-offset: 3px;
 }
 main#main-content.build-guide .build-demo video { max-width: min(100%, 800px); height: auto; margin-bottom: 14px; }
 main#main-content.build-guide .build-demo .hub-heading { margin-bottom: 18px; }
 main#main-content.build-guide [id] { scroll-margin-top: 18px; }
 main#main-content.build-guide .skills-entry { padding: 16px; gap: 12px; }
-main#main-content.build-guide .skills-entry .build-fold > summary { font-size: 16px; padding-block: 12px; }
 main#main-content.build-guide .skills-entry-meta { margin-top: 4px; }
-main#main-content.build-guide .developer-start-flow > .build-fold > summary { background: #edf6fa; padding-inline: 16px; }
 @media (max-width: 991px) {
   main#main-content.build-guide .build-paths { grid-template-columns: 1fr; gap: 12px; }
   main#main-content.build-guide .build-paths article { padding: 14px 16px 6px; }
@@ -6802,8 +6702,253 @@ main#main-content.build-guide .developer-start-flow > .build-fold > summary { ba
   main#main-content.build-subpage .intro-banner .cr-item-container { padding-block: 18px; }
   main#main-content.build-guide .landing-hub-content > .hub-section { padding: 22px 20px; }
   main#main-content.build-guide .landing-hub-breadcrumbs .breadcrumb { padding-block: 10px; }
-  main#main-content.build-guide .build-welcome > p { font-size: 16px; }
+  main#main-content.build-guide .build-welcome p:not(.home-kicker) { font-size: 16px; }
   main#main-content.build-guide .build-actions .btn { width: 100%; padding-inline: 10px; }
   main#main-content.build-guide .build-links { column-gap: 18px; }
-  main#main-content.build-guide .build-fold > .hub-section { padding-inline: 12px; }
+}
+
+/* Inline Build guides. The illustration reads in document order at every width. */
+main#main-content.build-guide .illustrated-intro {
+  display: grid;
+  gap: 24px;
+  align-items: center;
+}
+main#main-content.build-guide .intro-copy h2 { margin-top: 0; }
+main#main-content.build-guide .task-flow {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  list-style: none;
+  background: #142e50;
+  border-bottom: 5px solid #ffcd00;
+  color: white;
+  margin: 0;
+  padding: 30px 10px;
+}
+main#main-content.build-guide .task-flow li {
+  color: white;
+  text-align: center;
+  position: relative;
+  padding: 0 4px;
+  margin: 0;
+  font-size: 16px;
+  line-height: 1.3;
+}
+main#main-content.build-guide .task-flow svg { display: block; margin: 0 auto 14px; }
+main#main-content.build-guide .task-flow li + li::before {
+  content: "";
+  position: absolute;
+  top: 30px;
+  left: -17%;
+  width: 34%;
+  border-top: 2px solid #84d7eb;
+}
+main#main-content.build-guide .task-flow li + li::after {
+  content: "";
+  position: absolute;
+  left: calc(17% - 9px);
+  top: 26px;
+  width: 10px;
+  height: 10px;
+  border: solid #84d7eb;
+  border-width: 2px 2px 0 0;
+  transform: rotate(45deg);
+}
+main#main-content.build-guide .workflow-lines,
+main#main-content.build-guide .hosting-steps {
+  padding: 0;
+  margin: 12px 0;
+  list-style: none;
+}
+main#main-content.build-guide .workflow-lines li,
+main#main-content.build-guide .hosting-steps .hosting-lane {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  align-items: center;
+  gap: 16px;
+  background: #eef6fa;
+  margin: 4px 0;
+  padding: 14px 18px;
+  border: 0;
+  border-left: 5px solid #007a86;
+  box-shadow: none;
+  min-height: 0;
+}
+main#main-content.build-guide .workflow-lines span + span { position: relative; padding-left: 22px; }
+main#main-content.build-guide .workflow-lines span + span::before {
+  content: "";
+  position: absolute;
+  border: solid #00629b;
+  border-width: 2px 2px 0 0;
+  transform: rotate(45deg);
+  width: 9px;
+  height: 9px;
+  left: -4px;
+  top: .48em;
+}
+main#main-content.build-guide .hosting-steps { counter-reset: stage; }
+main#main-content.build-guide .hosting-steps .hosting-lane {
+  grid-template-columns: auto minmax(10rem, 20%) 1fr;
+  background: white;
+  counter-increment: stage;
+  border-color: #00629b;
+}
+main#main-content.build-guide .hosting-steps .hosting-lane::before {
+  content: "0" counter(stage);
+  font: 700 24px/1.1 Teko-SemiBold, sans-serif;
+  color: #00629b;
+}
+main#main-content.build-guide .build-answer {
+  border-top: 1px solid #c2d4df;
+  padding: 16px 0 6px;
+}
+main#main-content.build-guide .build-answer h4 {
+  margin-top: 0;
+  color: #005581;
+  font: 700 18px/1.35 Roboto, sans-serif;
+}
+main#main-content.build-guide .build-answer p { max-width: 78ch; }
+main#main-content.build-guide .build-references > .hub-section { padding-block: 26px; }
+main#main-content.build-guide .hub-heading { margin-bottom: 18px; }
+main#main-content.build-guide .build-architecture { margin: 18px 0; padding: 20px; }
+main#main-content.build-guide .build-architecture-flow > li { padding: 2px 0; min-height: 0; }
+main#main-content.build-guide .hub-number-grid article,
+main#main-content.build-guide .hub-principle-grid article,
+main#main-content.build-guide .build-tool-grid article,
+main#main-content.build-guide .hub-action-card { padding: 18px; min-height: 0; }
+main#main-content.build-guide .api-gateway-workflow { margin-top: 22px; }
+main#main-content.build-guide .api-gateway-lane,
+main#main-content.build-guide .api-gateway-capabilities { padding: 16px; }
+main#main-content.build-guide .api-gateway-node-list > li { min-height: 0; padding-block: 8px; }
+main#main-content.build-guide .skills-example { margin-top: 10px; }
+main#main-content.build-guide .skills-details { overflow-wrap: anywhere; margin-top: 10px; padding-top: 8px; }
+main#main-content.build-guide .skills-details p { margin: 4px 0; }
+main#main-content.build-guide .skills-path { padding-block: 4px; }
+main#main-content.build-guide .exercise-grid { display: grid; gap: 16px; margin: 18px 0; }
+main#main-content.build-guide .exercise-grid article {
+  padding: 16px;
+  background: white;
+  margin: 0;
+  border-left: none;
+  border-top: 4px solid #007a86;
+}
+main#main-content.build-guide .exercise-grid h3 { font-size: 22px; margin: 0 0 10px; }
+main#main-content.build-guide .exercise-grid p:last-child { margin-bottom: 0; }
+@media (min-width: 992px) {
+  main#main-content.build-guide .illustrated-intro { grid-template-columns: 1.25fr 1fr; gap: 36px; }
+  main#main-content.build-guide .exercise-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  main#main-content.build-guide .skills-entry { grid-template-columns: 48px 1fr; }
+  main#main-content.build-guide .skills-entry-action { grid-column: 2; justify-self: start; }
+  main#main-content.build-guide .skills-entry-main { display: grid; gap: 6px 24px; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  main#main-content.build-guide .skills-entry-main > * { grid-column: 1; }
+  main#main-content.build-guide .skills-entry-main .skills-details { grid-column: 2; grid-row: 1 / span 7; margin: 0; padding: 0 0 0 20px; border: 0; border-left: 1px solid #c2d4df; }
+}
+@media (max-width: 767px) {
+  main#main-content.build-guide .illustrated-intro { gap: 12px; }
+  main#main-content.build-guide .task-flow { padding: 16px 2px; }
+  main#main-content.build-guide .task-flow li { font-size: 14px; }
+  main#main-content.build-guide .task-flow svg { width: 44px; height: 44px; margin-bottom: 8px; }
+  main#main-content.build-guide .task-flow li + li::before { top: 22px; }
+  main#main-content.build-guide .task-flow li + li::after { top: 18px; }
+  main#main-content.build-guide .workflow-lines li { grid-template-columns: 1fr; gap: 6px; }
+  main#main-content.build-guide .workflow-lines span { padding-left: 22px; }
+  main#main-content.build-guide .workflow-lines span + span::before { left: 1px; transform: rotate(135deg); }
+  main#main-content.build-guide .hosting-steps .hosting-lane { grid-template-columns: auto 1fr; gap: 6px 14px; }
+  main#main-content.build-guide .hosting-steps .hosting-lane span { grid-column: 2; }
+  main#main-content.build-guide .build-architecture { padding: 12px; }
+  main#main-content.build-guide .hub-section > .container { max-width: 100%; }
+  main#main-content.build-guide .build-references > .hub-section { padding-inline: 14px; }
+}
+
+/* Parallel reference columns on wide screens and compact, readable rows on phones. */
+main#main-content.build-guide .gateway-usage-metrics { margin: 16px 0; gap: 12px; }
+main#main-content.build-guide .gateway-usage-metrics li { padding: 12px; min-height: auto; }
+main#main-content.build-guide .gateway-usage-metrics strong { font-size: 32px; }
+main#main-content.build-guide .gateway-usage-metrics span { font-size: 14px; margin-top: 6px; }
+main#main-content.build-guide .gateway-usage-metrics small { margin-top: 6px; }
+main#main-content.build-guide .gateway-usage-monthly-drivers ul {
+  display: grid;
+  gap: 0 22px;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 330px), 1fr));
+}
+main#main-content.build-guide .gateway-usage-monthly-drivers li { padding: 10px 0; }
+main#main-content.build-guide .gateway-usage-monthly-drivers li p { font-size: 15px; line-height: 1.45; }
+main#main-content.build-guide .gateway-usage-details { padding: 0; }
+main#main-content.build-guide .gateway-usage-trend { padding: 20px; }
+main#main-content.build-guide .gateway-usage-month { margin-top: 9px; }
+main#main-content.build-guide .gateway-usage-details .table > tbody > tr > * { padding: 6px; }
+main#main-content.build-guide .gateway-usage-meta { gap: 12px; }
+main#main-content.build-guide .hub-number-grid article { display: block; }
+main#main-content.build-guide .hub-number-grid article > span { font-size: 30px; line-height: 1; }
+main#main-content.build-guide .hub-number-grid h3 { margin: 8px 0; font-size: 21px; }
+main#main-content.build-guide .hub-number-grid p { margin-bottom: 0; }
+main#main-content.build-guide .gateway-usage-trend-heading { flex-wrap: wrap; gap: 10px; }
+main#main-content.build-guide .hub-section .hub-action-grid article:has(.plugin-logo) {
+  display: grid;
+  align-content: start;
+  align-items: center;
+  gap: 10px;
+  grid-template-columns: auto 1fr;
+}
+main#main-content.build-guide .hub-action-grid [data-harness-plugin] h3 { margin: 0; font-size: 22px; }
+main#main-content.build-guide .hub-action-grid [data-harness-plugin] p { grid-column: 1 / -1; margin-bottom: 0; }
+main#main-content.build-guide .hub-action-card .plugin-logo { margin: 0; width: 30px; height: 30px; object-fit: contain; }
+main#main-content.build-guide .hub-action-card .plugin-logo-wordmark { width: 58px; }
+main#main-content.build-guide .harness-component { padding: 16px; }
+main#main-content.build-guide .harness-component-visual { max-width: 230px; }
+main#main-content.build-guide .harness-example-steps li { padding: 10px; }
+@media (min-width: 992px) {
+  main#main-content.build-guide .build-architecture-flow {
+    display: grid;
+    grid-auto-flow: column;
+    grid-auto-columns: minmax(0, 1fr);
+    gap: 16px;
+  }
+  main#main-content.build-guide .build-architecture-flow > li { display: block; }
+  main#main-content.build-guide .build-architecture-flow li::after { content: none; }
+  main#main-content.build-guide .build-architecture-flow li > span { margin: 0 0 10px; }
+  main#main-content.build-guide .build-architecture-flow li > div { padding: 10px 14px; }
+  main#main-content.build-guide [data-gateway-usage] {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 22px;
+    align-items: start;
+  }
+  main#main-content.build-guide [data-gateway-usage] > *,
+  main#main-content.build-guide .gateway-usage-details > * { grid-column: 1 / -1; }
+  main#main-content.build-guide .gateway-usage-details { display: contents; }
+  main#main-content.build-guide [data-gateway-usage] .gateway-usage-trend { grid-column: 1; grid-row: 3 / span 2; align-self: stretch; }
+  main#main-content.build-guide .gateway-usage-details > :is(h3, .table-responsive) { grid-column: 2; }
+  main#main-content.build-guide .gateway-usage-details > h3 { margin: 0; }
+  main#main-content.build-guide .gateway-usage-details table { margin-bottom: 0; }
+}
+@media (max-width: 767px) {
+  main#main-content.build-guide .gateway-usage-meta,
+  main#main-content.build-guide .gateway-usage-metrics { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  main#main-content.build-guide .gateway-usage-metrics span { font-size: 13px; overflow-wrap: anywhere; }
+  main#main-content.build-guide .gateway-usage-metrics small { font-size: 14px; }
+  main#main-content.build-guide .gateway-usage-trend { padding: 14px; }
+  main#main-content.build-guide .gateway-usage-month { font-size: 14px; gap: 6px; }
+  main#main-content.build-guide .gateway-usage-legend { flex-wrap: wrap; }
+  main#main-content.build-guide .hub-number-grid article { display: grid; grid-template-columns: 36px 1fr; gap: 4px; padding: 12px; }
+  main#main-content.build-guide .hub-number-grid h3 { margin: 2px 0; }
+  main#main-content.build-guide .hub-number-grid article > span { grid-row: 1 / span 2; }
+  main#main-content.build-guide .hub-number-grid p { grid-column: 2; }
+  main#main-content.build-guide .hub-principle-grid article { padding: 12px; }
+  main#main-content.build-guide .hub-principle-grid article > .glyphicon { float: left; margin-right: 12px; font-size: 22px; }
+  main#main-content.build-guide .hub-principle-grid h3 { margin: 0 0 6px; }
+  main#main-content.build-guide .build-tool-grid article { padding: 12px; }
+  main#main-content.build-guide .api-gateway-builders ul { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px; }
+  main#main-content.build-guide .api-gateway-builders .api-gateway-node-list > li { margin: 0; padding: 8px 4px; }
+  main#main-content.build-guide .api-gateway-node-list > li { margin-top: 6px; }
+  main#main-content.build-guide .api-gateway-map { gap: 10px; }
+  main#main-content.build-guide .api-gateway-core { min-height: 190px; }
+  main#main-content.build-guide .build-architecture-flow li > div { padding: 8px; }
+  main#main-content.build-guide .hub-link-columns li { padding-block: 6px; }
+}
+/* Reserve the carousel control row when tablet layouts show full slide copy. */
+@media (min-width: 769px) and (max-width: 1023px) {
+  main#main-content #heroslider .hero-slide-heading { margin: 4px 0 8px; font-size: 30px; line-height: 1; }
+  main#main-content #heroslider .herotextbg-dark-opaque { padding: 12px 16px; min-width: 344px; }
+  main#main-content #heroslider .herotextbg-dark-opaque p { font-size: 15px; line-height: 1.3; margin-bottom: 8px; width: 100%; }
+  main#main-content #heroslider [data-module="hero-homepage"] { padding: 9px 14px; font-size: 15px; line-height: 22px; min-height: 44px; }
 }

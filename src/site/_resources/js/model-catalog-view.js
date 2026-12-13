@@ -155,9 +155,9 @@ function renderGroup(group, endpoint, siteOrigin) {
     const meta = cost === "See details"
       ? formatContext(model.maxInputTokens)
       : `${formatContext(model.maxInputTokens)} · ${cost} per 1M`;
-    return `<li data-model-id="${escapeHtml(model.id)}"><code class="model-catalog-request-id">${escapeHtml(model.id)}</code><span>${escapeHtml(meta)}</span></li>`;
+    return `<li data-model-id="${escapeHtml(model.id)}"><code class="model-catalog-request-id">${escapeHtml(model.id)}</code>${group.models.length > 1 ? `<span>${escapeHtml(meta)}</span>` : ""}</li>`;
   }).join("");
-  return `<tr><td><details class="model-catalog-family" data-model-family="${escapeHtml(JSON.stringify([group.hosting, group.type, group.family]))}"><summary>${logoFor(group, endpoint, siteOrigin)}<span class="model-catalog-name"><strong>${escapeHtml(label)}</strong>${subtitle ? `<span>${escapeHtml(subtitle)}</span>` : ""}</span><span class="sr-only"> (request IDs, limits, and rates)</span></summary><ul class="model-catalog-routes" aria-label="Request IDs for ${escapeHtml(label)}">${ids}</ul></details></td><td class="model-catalog-context">${escapeHtml(groupContext(group))}</td><td class="model-catalog-cost">${escapeHtml(groupCost(group))}</td></tr>`;
+  return `<tr><td><div class="model-catalog-family" data-model-family="${escapeHtml(JSON.stringify([group.hosting, group.type, group.family]))}"><div class="model-catalog-label">${logoFor(group, endpoint, siteOrigin)}<span class="model-catalog-name"><strong>${escapeHtml(label)}</strong>${subtitle ? `<span>${escapeHtml(subtitle)}</span>` : ""}</span><span class="sr-only"> (request IDs, limits, and rates)</span></div><ul class="model-catalog-routes" aria-label="Request IDs for ${escapeHtml(label)}">${ids}</ul></div></td><td class="model-catalog-context">${escapeHtml(groupContext(group))}</td><td class="model-catalog-cost">${escapeHtml(groupCost(group))}</td></tr>`;
 }
 
 export function renderModelCatalog(models, endpoint, options = {}) {
@@ -167,6 +167,6 @@ export function renderModelCatalog(models, endpoint, options = {}) {
     const selected = groups.filter((group) => group.hosting === hosting);
     if (!selected.length) return "";
     const label = hosting === "UC-hosted" ? "UCSD-Hosted" : hosting;
-    return `<section class="model-catalog-hosting" aria-label="${label}"><h3>${label}</h3><table class="table model-catalog-table"><caption class="sr-only">${label} model families. Expand a family for request IDs, context limits, and per-million-token rates.</caption><thead><tr><th scope="col">Model family</th><th scope="col">Context</th><th scope="col">Per 1M (in/out)</th></tr></thead><tbody>${selected.map((group) => renderGroup(group, endpoint, siteOrigin)).join("")}</tbody></table></section>`;
+    return `<section class="model-catalog-hosting" aria-label="${label}"><h3>${label}</h3><table class="table model-catalog-table"><caption class="sr-only">${label} model families. Request IDs, context limits and rates per million tokens.</caption><thead><tr><th scope="col">Model family</th><th scope="col">Context</th><th scope="col">Per 1M (in/out)</th></tr></thead><tbody>${selected.map((group) => renderGroup(group, endpoint, siteOrigin)).join("")}</tbody></table></section>`;
   }).join("");
 }

@@ -58,20 +58,15 @@ bannerPosition: center 44%
 <p class="dsmlp-access-pathway-note"><span class="glyphicon glyphicon-envelope" aria-hidden="true"></span> For help with coursework and student access, contact <a href="mailto:datahub@ucsd.edu">datahub@ucsd.edu</a>.</p>
 </div>
 
-<details class="build-fold">
-<summary>Compare browser and command-line access</summary>
 <div class="row dsmlp-access-grid">
 <div class="col-md-6"><article class="dsmlp-access-card dsmlp-access-card-web"><header><span class="glyphicon glyphicon-new-window" aria-hidden="true"></span><div><p>Browser-based</p><h3>DataHub</h3></div></header><ul><li>Launch a course or independent-study environment from the web.</li><li>Work in Jupyter notebooks, terminals, and supported graphical tools.</li><li>Use curated software images and shared course resources.</li></ul><p><a href="https://datahub.ucsd.edu/hub/login?next=%2Fhub%2F">Go to DataHub <span aria-hidden="true">→</span></a></p></article></div>
 <div class="col-md-6"><article class="dsmlp-access-card dsmlp-access-card-cli"><header><span class="glyphicon glyphicon-console" aria-hidden="true"></span><div><p>Command-line</p><h3>PARASOL launch tools</h3></div></header><ul><li>Start interactive, batch, or custom-container workloads with <code>launch.sh</code>.</li><li>Request CPU, memory, and GPU resources for the container.</li><li>Use advanced workflows without running jobs on the shared login host.</li></ul><p><a href="https://support.ucsd.edu/services?id=kb_article_view&amp;sysparm_article=KB0032269">Read the container launch guide <span aria-hidden="true">→</span></a></p></article></div>
 </div>
-</details>
 
 </section>
 
 <div class="hub-section build-references">
 
-<details class="build-fold">
-<summary>Course environments and teaching support</summary>
 <section class="hub-section hub-section-sand hub-full-bleed dsmlp-learning-value" aria-labelledby="dsmlp-learning-value-heading">
 <div class="container">
 <div class="hub-heading"><p class="home-kicker">Why shared infrastructure matters</p><h2 id="dsmlp-learning-value-heading">Start supported, grow into advanced work</h2><p>Eligible students and instructors get an environment that already works for computational coursework, and can move to custom tooling when they outgrow it.</p></div>
@@ -82,10 +77,7 @@ bannerPosition: center 44%
 </div>
 </div>
 </section>
-</details>
 
-<details class="build-fold">
-<summary>Computing resources and software</summary>
 <section class="hub-section hub-section-dark hub-full-bleed dsmlp-capabilities" aria-labelledby="dsmlp-capabilities-heading">
 <div class="container">
 <div class="hub-heading"><p class="home-kicker">Platform capabilities</p><h2 id="dsmlp-capabilities-heading">Start in a notebook or build a custom ML workflow</h2><p>PARASOL turns a notebook or command-line request into an isolated workspace with the computing resources it needs.</p></div>
@@ -97,7 +89,6 @@ bannerPosition: center 44%
 </div>
 </div>
 </section>
-</details>
 
 </div>
 

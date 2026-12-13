@@ -220,7 +220,7 @@ test("browser marks upstream fallback data as stale", async (t) => {
   assert.equal(await page.locator("tbody tr").count(), 1);
 });
 
-test("grouped variants expand by keyboard and preserve expansion and focus on visibility refresh", async (t) => {
+test("grouped variants stay visible and preserve keyboard focus during a visibility refresh", async (t) => {
   const page = await openPage(t);
   const variants = [
     { ...models[0], id: "gpt-6.1-sol", displayName: "GPT 6.1 Sol", family: "GPT", maxInputTokens: 922000 },
@@ -231,17 +231,20 @@ test("grouped variants expand by keyboard and preserve expansion and focus on vi
   await page.goto(origin);
   await page.waitForFunction(() => document.querySelector('[data-model-catalog-status]').textContent.startsWith("Model list updated "));
   assert.equal(await page.locator("tbody tr").count(), 1);
-  const summary = page.locator("details summary");
-  await summary.focus();
-  await summary.press("Enter");
-  assert.equal(await page.locator("details").evaluate((detail) => detail.open), true);
+  const explorer = page.locator("a[href='" + MODEL_EXPLORER_URL + "']");
+  await explorer.focus();
+  const checkRows = async () => {
+    assert.equal(await page.locator("details").count(), 0);
+    assert.equal(await page.locator("tbody code:visible").count(), variants.length);
+  };
+  await checkRows();
   assert.deepEqual(await page.locator("tbody code").allTextContents(), variants.map((model) => model.id));
   responsePayload = payload({ fetchedAt: new Date(initialTime + ONE_HOUR_MS).toISOString(), models: variants.map((model) => ({ ...model, maxInputTokens: 1000000 })) });
   await page.clock.fastForward(ONE_HOUR_MS);
   await page.evaluate(() => document.dispatchEvent(new Event("visibilitychange")));
   await page.waitForFunction(() => document.querySelector(".model-catalog-context").textContent === "1M");
-  assert.equal(await page.locator("details").evaluate((detail) => detail.open), true);
-  assert.equal(await summary.evaluate((element) => element === document.activeElement), true);
+  await checkRows();
+  assert.equal(await explorer.evaluate((element) => element === document.activeElement), true);
 });
 
 test("renderAndWrite replaces only the model-catalog block when an earlier AGENT_SECTION exists", async () => {

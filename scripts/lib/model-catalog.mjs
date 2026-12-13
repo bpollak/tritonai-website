@@ -87,7 +87,7 @@ export function renderSection(catalog) {
   const refreshed = escapeHtml(catalog.lastSynced.slice(0, 10));
   return `${SECTION_START}
 <section class="hub-section" id="model-catalog" aria-labelledby="model-catalog-heading" data-model-catalog-endpoint="${escapeHtml(MODELS_ENDPOINT)}">
-<div class="hub-heading"><p class="home-kicker">Models and routes</p><h2 id="model-catalog-heading">Models available through the Gateway</h2><p>This view highlights the Gateway's most recent model series; it does not include every available model. Expand a family for request IDs, context limits, and per-million-token rates. See the <a href="${MODEL_EXPLORER_URL}">full model list and details</a> for capabilities and rates.</p></div>
+<div class="hub-heading"><p class="home-kicker">Models and routes</p><h2 id="model-catalog-heading">Models available through the Gateway</h2><p>Use the request ID under each model name. Rates show input and output costs per million tokens. See the <a href="${MODEL_EXPLORER_URL}">full model list</a> for additional models and capabilities.</p></div>
 <div data-model-catalog-list>${renderModelCatalog(catalog.models, MODELS_ENDPOINT)}</div>
 <p class="model-catalog-refreshed" data-model-catalog-status role="status">Saved model list from ${refreshed}.</p>
 <script type="application/json" data-model-catalog-pricing>${pricingSnapshotJson(catalog.models)}</script>

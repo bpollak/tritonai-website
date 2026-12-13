@@ -25,7 +25,7 @@ async function homeHeroLayoutChecks(page) {
   const originalViewport = page.viewportSize();
   const issues = [];
   try {
-    for (const width of [320, 390, 430, 767]) {
+    for (const width of [320, 390, 430, 767, 768, 769, 820, 1024, 1440]) {
       await page.setViewportSize({ ...originalViewport, width });
       issues.push(...(await homeHeroSlideChecks(page)).map((issue) => `${width}px: ${issue}`));
     }
@@ -64,7 +64,7 @@ async function homeHeroSlideChecks(page) {
     positions.push(state.followingContentTop);
     if (state.clippedButton) issues.push(`${state.id}: call to action is clipped or overlaps carousel controls`);
     if (state.overflow) issues.push(`${state.id}: horizontal overflow`);
-    if (state.oversizedHero) issues.push(`${state.id}: mobile banner exceeds the compact department proportions`);
+    if (state.oversizedHero) issues.push(`${state.id}: banner exceeds the department proportions`);
     await page.locator("[data-home-hero-direction='next']").click();
     await page.waitForFunction((previousId) => {
       const active = document.querySelector("#heroslider .item.active");
@@ -85,23 +85,13 @@ try {
       try {
         const url = `${server.origin}${route}`;
         await visit(page, url, { settleMs: 150 });
-        // Check the short reading path as well as the reference material. The
-        // comparison-table measurements below require the table to be visible.
-        const disclosures = page.locator("main.build-guide details.build-fold:not([open])");
-        const hasDisclosures = await disclosures.count() > 0;
-        const initialAxe = hasDisclosures ? await axeResults(page) : [];
-        const initialOverflow = hasDisclosures && await page.evaluate(() => document.documentElement.scrollWidth > innerWidth + 1);
-        if (hasDisclosures) {
-          await disclosures.evaluateAll((panels) => {
-            for (const panel of panels) {
-              panel.open = true;
-              for (const nested of panel.querySelectorAll("details")) nested.open = true;
-            }
-          });
+        // Build reference content must be visible on arrival, including API identifiers.
+        if (await page.locator("main.build-guide details").count()) {
+          throw new Error("Build pages must present their content inline");
         }
         const viewportResult = {
           width,
-          horizontalOverflow: initialOverflow || await page.evaluate(() => document.documentElement.scrollWidth > window.innerWidth + 1),
+          horizontalOverflow: await page.evaluate(() => document.documentElement.scrollWidth > window.innerWidth + 1),
           comparisonTableIssues: await page.evaluate(() => {
             const issues = [];
             for (const table of document.querySelectorAll("main .comparison-table")) {
@@ -213,7 +203,7 @@ try {
             check("main h3, main h4, main h5, main h6, nav, main .btn", "Roboto");
             return findings;
           }),
-          axe: [...initialAxe, ...await axeResults(page)],
+          axe: await axeResults(page),
           homeHeroIssues: route === "/" && width < 768 ? await homeHeroLayoutChecks(page) : [],
         };
         const interactionResult = await interactionChecksWithRetry(

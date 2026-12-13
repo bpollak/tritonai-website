@@ -70,13 +70,7 @@ import { renderModelCatalog } from "./model-catalog-view.js";
       var models = mergePricing(payload.models, fallbackPricing);
       var signature = JSON.stringify(models);
       if (signature !== renderedModels) {
-        var openFamilies = Array.from(list.querySelectorAll("details[open]"), function (detail) { return detail.dataset.modelFamily; });
-        var focusedFamily = document.activeElement?.closest("details")?.dataset.modelFamily;
         list.innerHTML = renderModelCatalog(models, endpoint, { siteBasePath: basePath });
-        list.querySelectorAll("details").forEach(function (detail) {
-          if (openFamilies.includes(detail.dataset.modelFamily)) detail.open = true;
-          if (focusedFamily && detail.dataset.modelFamily === focusedFamily) detail.querySelector("summary").focus();
-        });
         renderedModels = signature;
       }
       var date = new Date(payload.fetchedAt).toLocaleString("en-US");

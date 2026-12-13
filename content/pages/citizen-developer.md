@@ -16,12 +16,10 @@ bannerMode: abstract
 ---
 
 <section class="hub-section hub-section-intro build-welcome" aria-labelledby="citizen-intro-heading">
-<h2 id="citizen-intro-heading">Choose a project you can check</h2>
+<h2 id="citizen-intro-heading">Plan your first task</h2>
 <p id="first-project-heading">Start with a recurring task that has a clear result. Use sample files and compare the draft with the sources before sharing it.</p>
 <div class="build-actions"><a class="btn btn-primary" href="#practice-meeting">Try a meeting brief</a><a class="btn btn-default" href="/developer-apis/start.html">Set up Harness</a></div>
 
-<details class="build-fold">
-<summary>Check your project idea</summary>
 <div class="row hub-principle-grid">
 <div class="col-sm-6 col-md-4"><article><span class="glyphicon glyphicon-repeat" aria-hidden="true"></span><h3>Need</h3><p>Who is doing the work, what keeps slowing them down, and how often does it come up?</p></article></div>
 <div class="col-sm-6 col-md-4"><article><span class="glyphicon glyphicon-user" aria-hidden="true"></span><h3>Owner</h3><p>Who decides what good looks like, and who decides whether to keep, change, support, or retire the build?</p></article></div>
@@ -40,7 +38,6 @@ bannerMode: abstract
 </ol>
 <figcaption id="citizen-decision-caption">Decide these three things before you build: how the work changes, who depends on the result, and which TritonAI path fits.</figcaption>
 </figure>
-</details>
 
 </section>
 
@@ -60,24 +57,12 @@ bannerMode: abstract
 <blockquote><p>Use only Agenda.txt and Notes.txt. Draft a brief with decisions, open questions and action items. Cite the file for each point and flag missing information.</p></blockquote>
 <p><strong>Check your brief.</strong> The schedule was approved. Jordan will check availability on Thursday. The room is still undecided. Verify each statement in the original notes.</p>
 
-<details class="build-fold">
-<summary>Adapt the brief to an approved calendar and inbox</summary>
-<p><strong>Uses:</strong> Microsoft 365 mail and calendar reads. Have the meeting name and date ready.</p>
-<ol>
-<li><strong>Identify the meeting.</strong> Ask: “Find my department meeting tomorrow in Outlook. Show me the matching event and its time before preparing the brief.” If several events match, tell the Harness which one to use.</li>
-<li><strong>Gather the context.</strong> Continue: “Review related email conversations from the past two weeks. Draft an agenda with open questions and proposed follow-ups. Include source references and identify any gaps.”</li>
-<li><strong>Refine the draft.</strong> Try: “Keep this to one page. Separate decisions already recorded in the sources from items we still need to discuss. Mark proposed owners and dates as unconfirmed.”</li>
-</ol>
-<p><strong>Expected result:</strong> A meeting brief in your workspace with the event details, discussion topics, and references you can check.</p>
-<p><strong>Check before sharing:</strong> Confirm the meeting and time, open the cited messages, and verify that proposals are not presented as commitments. Reading the calendar and drafting the brief do not require sending invitations or email.</p>
-</details>
-
+<h4>Adapt the brief to an approved calendar and inbox</h4>
+<p>With Microsoft 365 connected, try “Find tomorrow’s department meeting in Outlook. Confirm the date and time, then use the last two weeks of related messages to draft a one-page agenda. Cite each message and separate proposals from decisions.”</p>
+<p>Check the event and cited messages before sharing the brief.</p>
 </article>
 
-<h3>More exercises with connected tools</h3>
-
-<details class="build-fold">
-<summary>Set up your workspace and connections</summary>
+<h3>Connect your workspace</h3>
 <ol>
 <li><strong>Open the Harness and a project folder.</strong> If you are starting from scratch, follow <a href="/developer-apis/start.html">access and setup</a> to get a Gateway key and install the Harness. Use a folder where you can keep the draft and its supporting files.</li>
 <li><strong>Choose Supervised.</strong> Before sending your first request, select <strong>Supervised</strong> in the message composer. Harness starts with Auto when there’s no saved override or remembered choice. Supervised allows safe reads and pauses file changes and write tools for approval; command handling depends on the provider.</li>
@@ -85,54 +70,28 @@ bannerMode: abstract
 <li><strong>Name the result you want.</strong> Tell the Harness the topic, relevant dates, and output format. Ask it to identify the sources it used and any information it could not read. If a connection is unavailable, you can work from files you are approved to save in your project folder.</li>
 </ol>
 <p>Plugins connect the Harness to your information. Skills guide how it carries out a task. For the onboarding exercise, an installed, enabled accessibility skill can guide the draft review. You can also <a href="#skill-practice">practice tasks with skills</a> below or explore the <a href="/skills/index.html">Skills Library</a>.</p>
-</details>
 
-<details class="build-fold">
-<summary>Summarize workshop feedback</summary>
+<div class="exercise-grid">
 <article class="harness-worked-example" id="practice-feedback" aria-labelledby="practice-feedback-heading">
 <h3 id="practice-feedback-heading">Summarize workshop feedback</h3>
-<p><strong>Uses:</strong> Google Workspace spreadsheet reads and the Harness’s local file tools. Choose a workshop feedback sheet you are approved to analyze.</p>
-<ol>
-<li><strong>Find the input.</strong> Ask: “Find the feedback spreadsheet for our latest workshop in Google Drive. Show me the matching file, its tabs, and the columns you can read.” Confirm the correct workshop and tab.</li>
-<li><strong>Request the analysis.</strong> Continue: “Summarize the ratings and recurring themes, flag missing responses, and create a chart with a one-page summary. Suggest changes for the next session and show how you calculated the results.”</li>
-<li><strong>Check the calculation.</strong> Try: “State which rows you analyzed, the number of responses to each question, and how blanks were handled. Link the themes to supporting responses without including people’s names.”</li>
-</ol>
-<p><strong>Expected result:</strong> A chart and summary saved in your workspace. The connected Google Sheet stays unchanged.</p>
-<p><strong>Review the findings:</strong> Recalculate a sample of the totals, check the chart labels, and compare the themes with the responses. If only part of the sheet was read, narrow the task or provide an approved export before describing the results as a summary of the whole workshop.</p>
+<p>“Find the latest workshop feedback sheet in Google Drive. Confirm the tab, chart the ratings and summarize themes without names.”</p>
+<p><strong>Review.</strong> Check counts and missing answers against the source. Save the summary locally and leave the sheet unchanged.</p>
 </article>
-</details>
 
-<details class="build-fold">
-<summary>Create an onboarding guide</summary>
 <article class="harness-worked-example" id="practice-onboarding" aria-labelledby="practice-onboarding-heading">
 <h3 id="practice-onboarding-heading">Create an onboarding guide</h3>
-<p><strong>Uses:</strong> Google Workspace document reads and the UCSD accessibility skill. Identify the department and the role the guide should support.</p>
-<ol>
-<li><strong>Locate the material.</strong> Ask: “Find our department’s onboarding documents in Google Drive. List the likely sources and their update dates, and identify any that you cannot read.” Select the documents that apply to the role.</li>
-<li><strong>Draft the guide.</strong> Continue: “Create a first-week checklist, explain how to request access to common tools, and link to the source documents. Flag conflicting instructions or missing information for me to resolve.”</li>
-<li><strong>Make it easier to use.</strong> Try: “Review the draft for accessibility, including headings, descriptive links, and reading order. Explain unfamiliar abbreviations and separate required steps from optional resources.”</li>
-</ol>
-<p><strong>Expected result:</strong> A draft guide in your workspace, with source links and a list of questions for the department owner.</p>
-<p><strong>Confirm the instructions:</strong> Ask the process owner to resolve conflicting versions, verify contacts and access-request links, and review the guide before sharing it with a new employee. Request an accessibility review of the final file format as needed.</p>
+<p>“Find approved department guides in Drive. Draft a first-week checklist with links to access instructions. Review headings, links and reading order.”</p>
+<p><strong>Review.</strong> Verify each step with the department and check accessibility before sharing.</p>
 </article>
-</details>
 
-<details class="build-fold">
-<summary>Find information across connected sources</summary>
 <article class="harness-worked-example" id="practice-discovery" aria-labelledby="practice-discovery-heading">
 <h3 id="practice-discovery-heading">Find information across connected sources</h3>
-<p><strong>Uses:</strong> Microsoft 365 mail search and Google Workspace file search. Start with whatever you remember: a topic, person, phrase, or approximate date.</p>
-<ol>
-<li><strong>Describe the clues.</strong> Ask: “I’m looking for the latest instructions for requesting department software. I remember a discussion earlier this summer, but I’m not sure whether the instructions were emailed or saved in Google Drive. Search my Outlook email and Google Drive.”</li>
-<li><strong>Compare the matches.</strong> Continue: “Show the most relevant matches with their source, author or owner, and date when available. Explain which appears current, include source references, and flag conflicting versions.”</li>
-<li><strong>Narrow the search.</strong> If the matches miss the mark, add a colleague’s name, an alternate term, or a shorter date range. Ask: “Which sources did you search, what could you not access, and what should we try next?”</li>
-</ol>
-<p><strong>Expected result:</strong> A shortlist of messages and documents, with enough context to choose the source you need.</p>
-<p><strong>Verify the answer:</strong> Open the original material and check whether it is an approved instruction, a draft, or a discussion. A newer date alone does not establish authority. An empty result means the search found no match within the sources and limits it used.</p>
+<p>“Search Outlook and Google Drive for department software request instructions. List likely matches with dates, owners and links.”</p>
+<p><strong>Review.</strong> Open the originals. Confirm which instructions are approved. Narrow the dates or search terms if needed.</p>
 </article>
-</details>
+</div>
 
-<h3>Keep a prompt that works</h3>
+<h3>Reuse a prompt</h3>
 <p>Once you have checked a result, ask the Harness to save the instructions in your project folder with the meeting name, dates, or source files marked as details to change next time. Include the output format and review steps. You can rerun the task yourself, or use the <a href="#first-project-heading">project-planning questions</a> below when you want to turn it into a recurring team workflow.</p>
 <p class="hub-section-action"><a class="btn btn-default" href="/developer-apis/harness.html#harness-example-heading">Back to the Harness examples</a></p>
 </div>
@@ -148,89 +107,49 @@ bannerMode: abstract
 <div class="container"><div class="hub-heading"><p class="home-kicker">Practice with skills</p><h2 id="starter-heading">Try a skill on a campus task</h2><p>Choose an exercise below and work through it in your Harness project folder. Each one connects a skill to a result you can inspect. Use the sample details provided or substitute your own approved material.</p></div>
 <p><strong>Before you begin:</strong> Choose <strong>Supervised</strong> in the message composer and check that the relevant skills are installed and enabled in your workspace. The Harness can select them from your request and conversation context; you usually do not need to name them. If it misses the intended skill, ask which skill it used or name the one linked in the exercise.</p>
 
-<details class="build-fold">
-<summary>Improve a workshop handout</summary>
+<div class="exercise-grid">
 <article class="harness-worked-example" id="practice-accessibility" aria-labelledby="practice-accessibility-heading">
 <h3 id="practice-accessibility-heading">Improve a workshop handout</h3>
-<p><strong>Skill:</strong> <a href="/skills/index.html#skill-ucsd-accessibility-compliance">Check content for accessibility</a>. Start with a handout you can share with the Harness.</p>
-<ol>
-<li><strong>Ask for a review.</strong> “Review this workshop handout for accessibility. Check the headings, links, and image descriptions. Point to each issue and explain how it affects someone reading the handout.”</li>
-<li><strong>Improve the draft.</strong> “Create a revised copy with clearer headings and descriptive link text. Suggest image descriptions for me to verify. Keep the workshop instructions and facts intact.”</li>
-<li><strong>Check the result.</strong> “Summarize what changed and which checks still need a person or a different tool.” Compare the files and check the final reading order.</li>
-</ol>
-<p><strong>What you’ll get:</strong> A revised handout and a list of remaining checks. Review any image descriptions for accuracy; the exercise does not certify accessibility compliance.</p>
+<p><a href="/skills/index.html#skill-ucsd-accessibility-compliance">Check content for accessibility</a></p>
+<p>“Check this workshop handout for unclear links, headings and missing image descriptions. Draft a revised copy and list what changed.”</p>
+<p><strong>Review.</strong> Verify image descriptions, facts and reading order. The draft still needs human review.</p>
 </article>
-</details>
 
-<details class="build-fold">
-<summary>Review a signup form before collecting data</summary>
 <article class="harness-worked-example" id="practice-data-handling" aria-labelledby="practice-data-handling-heading">
 <h3 id="practice-data-handling-heading">Review a signup form before collecting data</h3>
-<p><strong>Skill:</strong> <a href="/skills/index.html#skill-ucsd-data-classification">Understand how to handle your data</a>. Use field names for this exercise; no completed forms are needed.</p>
-<ol>
-<li><strong>Describe the plan.</strong> “We are planning a workshop signup form with these fields: name, campus email, department, and accommodation request. Explain the likely UC Protection Levels and what additional context you need.”</li>
-<li><strong>Refine the questions.</strong> “Which fields need closer review? Suggest questions for the responsible campus owner about what we collect, who can see it, and how long we keep it.”</li>
-<li><strong>Prepare for review.</strong> “Turn this into a short checklist with the proposed fields, classification reasoning, and unresolved decisions. Include the guidance you used.”</li>
-</ol>
-<p><strong>What you’ll get:</strong> An initial data-handling review to discuss with the campus owner. Confirm the classification and the approved collection and storage approach before using the form.</p>
+<p><a href="/skills/index.html#skill-ucsd-data-classification">Understand how to handle your data</a></p>
+<p>“Review these field names for a workshop form. Which need extra care? Draft a checklist for the data owner.”</p>
+<p><strong>Review.</strong> Use field names only, such as name, campus email or accommodations. Confirm classification, approved collection and retention with the owner.</p>
 </article>
-</details>
 
-<details class="build-fold">
-<summary>Save and find project decisions</summary>
 <article class="harness-worked-example" id="practice-project-memory" aria-labelledby="practice-project-memory-heading">
 <h3 id="practice-project-memory-heading">Save and find project decisions</h3>
-<p><strong>Skills:</strong> <a href="/skills/index.html#skill-ucsd-memory-create">Set up project memory</a> and <a href="/skills/index.html#skill-ucsd-memory">Find and reuse saved project notes</a>. Choose a local folder for a workshop-planning exercise.</p>
-<ol>
-<li><strong>Prepare the folder.</strong> “Check whether this project already has memory. If it does not, set up a local memory folder. Show me where the notes will live and ask before enabling background updates or importing connected sources.”</li>
-<li><strong>Save a decision.</strong> “Save these sample decisions for this exercise: registration closes one week before the workshop, and the department coordinator reviews the handout. Label them as practice notes.”</li>
-<li><strong>Retrieve it later.</strong> Start a new conversation in the same project: “Find our saved workshop-planning decisions. When does registration close, and who reviews the handout? Cite the notes and flag anything that is missing.”</li>
-</ol>
-<p><strong>What you’ll get:</strong> Saved notes and a source-linked answer you can compare with them. Confirm that the new conversation can access the same memory folder.</p>
+<p><a href="/skills/index.html#skill-ucsd-memory-create">Set up project memory</a> · <a href="/skills/index.html#skill-ucsd-memory">Find and reuse saved project notes</a></p>
+<p>“Check for an existing project memory folder. Save a sample decision that registration closes one week before the workshop.”</p>
+<p><strong>Review.</strong> In a new chat with the same folder, ask when registration closes. Compare the cited note with the original decision.</p>
 </article>
-</details>
 
-<details class="build-fold">
-<summary>Understand your Harness setup</summary>
 <article class="harness-worked-example" id="practice-harness-setup" aria-labelledby="practice-harness-setup-heading">
 <h3 id="practice-harness-setup-heading">Understand your Harness setup</h3>
-<p><strong>Skill:</strong> <a href="/skills/index.html#skill-tritonai-harness-config">Understand your Harness setup</a>. Work in the Harness environment you want checked.</p>
-<ol>
-<li><strong>Ask what is active.</strong> “Check which model this Harness session is using and which skills are available. Explain what you can confirm and what you cannot inspect.”</li>
-<li><strong>Clarify the evidence.</strong> “Which findings describe this running session, and which come from saved settings? Explain any difference in plain language.”</li>
-<li><strong>Choose a next step.</strong> “If something needed for the accessibility exercise is missing, explain how I can check or enable it. Leave the settings unchanged.”</li>
-</ol>
-<p><strong>What you’ll get:</strong> An explanation of the setup the agent can inspect, with missing information identified. Compare it with Harness Settings; a project folder alone may not reveal the running app’s configuration.</p>
+<p><a href="/skills/index.html#skill-tritonai-harness-config">Understand your Harness setup</a></p>
+<p>“Which model and skills are active? Distinguish what you can see in this session from saved defaults. Explain how to enable any missing skill.”</p>
+<p><strong>Review.</strong> Compare the answer with Harness Settings. Flag anything the agent could not inspect.</p>
 </article>
-</details>
 
-<details class="build-fold">
-<summary>Draft a useful problem report</summary>
 <article class="harness-worked-example" id="practice-support-feedback" aria-labelledby="practice-support-feedback-heading">
 <h3 id="practice-support-feedback-heading">Draft a useful problem report</h3>
-<p><strong>Skill:</strong> <a href="/skills/index.html#skill-tritonai-feedback">Report a problem or suggest an improvement</a>. Use the sample scenario below, or describe an issue you encountered.</p>
-<ol>
-<li><strong>Explain the problem.</strong> “Help me draft feedback for the TritonAI team. This is a practice scenario: I asked for a meeting brief, but the task stopped before saving the file. Ask for the details needed to explain the problem. Do not send anything.”</li>
-<li><strong>Make it useful.</strong> “Include what I asked for, what I expected, what happened, and steps to reproduce it. Mark information I have not provided as unknown.”</li>
-<li><strong>Review the draft.</strong> “Show the subject and message. Keep it concise and identify any details I should check before sharing.”</li>
-</ol>
-<p><strong>What you’ll get:</strong> An email draft you can review. For a real report, confirm the facts and remove sensitive details before choosing whether to send it.</p>
+<p><a href="/skills/index.html#skill-tritonai-feedback">Report a problem or suggest an improvement</a></p>
+<p>“Draft a problem report about a missing meeting brief. Include expected and actual results and steps to reproduce it. Leave gaps for unknown facts.”</p>
+<p><strong>Review.</strong> Review the unsent draft and remove sensitive details before deciding whether to share it.</p>
 </article>
-</details>
 
-<details class="build-fold">
-<summary>Check a spreadsheet-cleanup script</summary>
 <article class="harness-worked-example" id="practice-code-review" aria-labelledby="practice-code-review-heading">
 <h3 id="practice-code-review-heading">Check a spreadsheet-cleanup script</h3>
-<p><strong>Skill:</strong> <a href="/skills/index.html#skill-tritonai-autoreview">Review code changes</a>. This exercise is for someone who already has a script or software project. Use a copy of the project with sample spreadsheet data.</p>
-<ol>
-<li><strong>Request a review.</strong> “Review the spreadsheet-cleanup script in this project. Check how it handles missing columns, blank cells, and duplicate rows. Run relevant tests with sample data and explain any problems.”</li>
-<li><strong>Inspect a finding.</strong> “Show a small input that demonstrates each confirmed problem, along with the expected and actual result. Separate confirmed failures from questions that need more information.”</li>
-<li><strong>Try a correction.</strong> “Suggest the smallest fix for the confirmed problem. After I choose a fix, apply it and repeat the relevant checks.”</li>
-</ol>
-<p><strong>What you’ll get:</strong> A review tied to examples and test results, with fixes or remaining issues identified. Compare the output with a manually checked sample before using the script on real work.</p>
+<p><a href="/skills/index.html#skill-tritonai-autoreview">Review code changes</a></p>
+<p>“Test my spreadsheet cleanup script with missing columns and blank cells. Show the input, expected outcome and actual result. Propose a small fix.”</p>
+<p><strong>Review.</strong> Use sample data. Approve any change before applying it, rerun the tests and compare with a manual check.</p>
 </article>
-</details>
+</div>
 
 <p class="hub-section-action"><a class="btn btn-default" href="/skills/index.html">Explore the Skills Library</a> <a class="btn btn-default" href="#harness-practice">Try exercises with connected tools</a></p>
 </div>
@@ -242,49 +161,33 @@ bannerMode: abstract
 
 <aside class="hub-note-card citizen-note-card"><strong>Software for a fixed period needs an exit plan</strong><span>Some builds only need to exist for one event or quarter. When you start, write down when it ends, who owns it, what happens to its data, and how it will be retired.</span></aside>
 
-<details class="build-fold">
-<summary>Find another project idea</summary>
-<section class="hub-section hub-section-sand hub-full-bleed" aria-labelledby="patterns-heading">
-<div class="container"><div class="hub-heading"><p class="home-kicker">Work pattern</p><h2 id="patterns-heading">How the work changes</h2><p>First decide how software should change your work. Any of the three patterns below can use regular code, an AI model, an AI agent, or a mix of these.</p></div>
-<div class="row hub-action-grid">
-<div class="col-md-4"><article class="panel panel-default hub-action-card"><span class="glyphicon glyphicon-repeat" aria-hidden="true"></span><h3>Automate</h3><p>Software repeats the steps you already do, and the finished result stays the same. Start here if you know exactly what a correct result looks like and can go back to doing the task by hand if something goes wrong.</p><p><strong>Example:</strong> Turn a monthly spreadsheet cleanup into a pipeline that shows you every change before you accept it.</p></article></div>
-<div class="col-md-4"><article class="panel panel-default hub-action-card"><span class="glyphicon glyphicon-stats" aria-hidden="true"></span><h3>Upgrade</h3><p>The task keeps its purpose, but people get a better result than before. The result might be interactive, always current, searchable, or available without waiting for the next meeting.</p><p><strong>Example:</strong> Replace a status deck you rebuild every week with a web page that always shows the latest numbers and when they were last refreshed.</p></article></div>
-<div class="col-md-4"><article class="panel panel-default hub-action-card"><span class="glyphicon glyphicon-flash" aria-hidden="true"></span><h3>Invent</h3><p>Build something new that was never possible by hand. Because there is no existing process to copy, treat usefulness as a question to test before making the build permanent.</p><p><strong>Example:</strong> Watch approved public websites for changes that matter to your unit and send the relevant ones to a person for review.</p></article></div>
-</div></div>
+<section class="project-choices" aria-labelledby="patterns-heading">
+<h3 id="patterns-heading">How the work changes</h3>
+<ul class="workflow-lines">
+<li><strong>Automate</strong><span>Monthly export</span><span>Clean the sheet</span><span>Check edits</span></li>
+<li><strong>Improve</strong><span>Weekly slides</span><span>Build a status page</span><span>Verify dates</span></li>
+<li><strong>Explore</strong><span>Public sites</span><span>Detect changes</span><span>Review alerts</span></li>
+</ul>
 </section>
-<section class="hub-section" aria-labelledby="opportunities-heading">
-<div class="hub-heading"><p class="home-kicker">Opportunity scan</p><h2 id="opportunities-heading">Where to look in your day-to-day work</h2><p>Look for tasks you repeat, explain, check, or review. These examples are starting points for a conversation with your service owner. Each project still needs the appropriate review before work begins.</p></div>
-<div class="row hub-action-grid">
-<div class="col-sm-6 col-md-4"><article class="panel panel-default hub-action-card"><span class="glyphicon glyphicon-blackboard" aria-hidden="true"></span><h3>Presentation work</h3><p>Turn an explanation you give over and over into a walkthrough, comparison, calculator, status page, or interactive explainer.</p></article></div>
-<div class="col-sm-6 col-md-4"><article class="panel panel-default hub-action-card"><span class="glyphicon glyphicon-pencil" aria-hidden="true"></span><h3>Content work</h3><p>Turn approved source material into a draft summary, update, or brief that a person reviews before it is used.</p></article></div>
-<div class="col-sm-6 col-md-4"><article class="panel panel-default hub-action-card"><span class="glyphicon glyphicon-signal" aria-hidden="true"></span><h3>Data work</h3><p>Reconcile exports, repeat an analysis you run often, flag exceptions, or replace a recurring snapshot with a dashboard that cites its sources.</p></article></div>
-<div class="col-sm-6 col-md-4"><article class="panel panel-default hub-action-card"><span class="glyphicon glyphicon-file" aria-hidden="true"></span><h3>Document work</h3><p>Pull approved fields out of documents, fill in a template, convert files between formats, or link each finding to the exact passage a reviewer needs to check.</p></article></div>
-<div class="col-sm-6 col-md-4"><article class="panel panel-default hub-action-card"><span class="glyphicon glyphicon-inbox" aria-hidden="true"></span><h3>Inbox and intake work</h3><p>Organize submissions, spot missing information, route a request to the right team, or prepare a draft response for a person to check and send.</p></article></div>
-<div class="col-sm-6 col-md-4"><article class="panel panel-default hub-action-card"><span class="glyphicon glyphicon-list-alt" aria-hidden="true"></span><h3>Administrative work</h3><p>Assemble a briefing, track a deadline, update a checklist, or coordinate repeatable steps across approved systems.</p></article></div>
-</div>
+<section aria-labelledby="opportunities-heading">
+<h3 id="opportunities-heading">Other project ideas</h3>
+<p>Turn a presentation into a walkthrough or draft a brief from approved sources. Reconcile two exports, fill a template from PDFs or flag incomplete requests. For administrative work, start with a deadline checklist.</p>
 </section>
-</details>
 
-<details class="build-fold">
-<summary>Choose a tool for your project</summary>
 <section class="hub-section hub-section-sand hub-full-bleed" aria-labelledby="campus-path-heading">
-<div class="container"><div class="hub-heading"><p class="home-kicker">TritonAI ecosystem</p><h2 id="campus-path-heading">Choose a path that fits the work</h2><p>Start with the simplest supported option that meets the need. You can move a workflow to a different path later as its audience, data, or support needs change.</p></div>
+<div class="container"><div class="hub-heading"><p class="home-kicker">TritonAI ecosystem</p><h2 id="campus-path-heading">Choose a tool</h2><p>Start with the simplest supported option that meets the need. You can move a workflow to a different path later as its audience, data, or support needs change.</p></div>
 <div class="build-tool-grid">
-<article class="build-tool-preferred"><span class="glyphicon glyphicon-console" aria-hidden="true"></span><p class="build-tool-label">Interactive agent work</p><h3><a href="/developer-apis/harness.html">TritonAI Harness</a></h3><p>Work on a small task that can span files, browser work, and approved connections. The task approval mode controls when the Harness asks. Choose Supervised while learning; Full access permits enabled actions without approval prompts.</p></article>
-<article><span class="glyphicon glyphicon-random" aria-hidden="true"></span><p class="build-tool-label">Repeatable workflow</p><h3>n8n</h3><p>Run a process you already understand. n8n starts the steps on a schedule, when a message or file arrives, or when another system sends a request. It fits best once you know the process and how it should handle exceptions.</p></article>
-<article><span class="glyphicon glyphicon-transfer" aria-hidden="true"></span><p class="build-tool-label">Application or shared capability</p><h3>APIs and skills</h3><p>Add approved AI models to software you already run, or package instructions and reference material into a skill that others can review and reuse.</p></article>
+<article class="build-tool-preferred"><span class="glyphicon glyphicon-console" aria-hidden="true"></span><p class="build-tool-label">Interactive agent work</p><h3><a href="/developer-apis/harness.html">TritonAI Harness</a></h3><p>Use approved tools and files to draft a result you can check.</p></article>
+<article><span class="glyphicon glyphicon-random" aria-hidden="true"></span><p class="build-tool-label">Repeatable workflow</p><h3>n8n</h3><p>Run known steps on a schedule or in response to a file or request.</p></article>
+<article><span class="glyphicon glyphicon-transfer" aria-hidden="true"></span><p class="build-tool-label">Application or shared capability</p><h3>APIs and skills</h3><p>Connect your application to the Gateway or share reusable instructions as a skill.</p></article>
 </div>
 <p class="hub-section-action"><a class="btn btn-primary" href="/developer-apis/harness.html">Get TritonAI Harness</a> <a class="btn btn-default" href="/developer-apis/harness-release-notes.html">Harness release notes</a> <a class="btn btn-default" href="/developer-apis/index.html">Compare build paths</a> <a class="btn btn-default" href="/skills/index.html">Browse the Skills Library</a></p>
 </div>
 </section>
-</details>
 
-<details class="build-fold">
-<summary>Example from Passport Services</summary>
 <section class="hub-section" id="campus-example" aria-labelledby="campus-example-heading">
 <div class="row hub-split hub-split-align-center"><div class="col-md-7 hub-split-copy"><p class="home-kicker">A campus example</p><h2 id="campus-example-heading">Passport Visitor Management</h2><p>Passport Services needed a waiting-room tool that matched its check-in process at two locations. The department's technology team built a public check-in flow, a staff dashboard for each location, and operational reporting, and published the source code. Staff still manage the queue and make every service decision.</p><p>It follows the pattern on this page: a recurring need, a named owner, a bounded set of data, a person reviewing each step, and a result the team can measure.</p><p class="hub-section-action"><a class="btn btn-primary" href="/use-cases/passport-app.html">Read the use case</a> <a class="btn btn-default" href="/use-cases/index.html">See all use cases</a></p></div><div class="col-md-5 hub-split-media"><aside class="shared-compute-mini" aria-labelledby="campus-example-facts-heading"><p id="campus-example-facts-heading">What made it work</p><ol><li><span class="glyphicon glyphicon-user" aria-hidden="true"></span><div><strong>A department owner</strong><small>Passport Services and its technology team own the service and its support.</small></div></li><li><span class="glyphicon glyphicon-eye-open" aria-hidden="true"></span><div><strong>People in the loop</strong><small>Readiness questions flag missing materials, and staff decide what happens next.</small></div></li><li><span class="glyphicon glyphicon-stats" aria-hidden="true"></span><div><strong>A measurable result</strong><small>Check-in completion, wait-time visibility, and queue accuracy.</small></div></li></ol></aside></div></div>
 </section>
-</details>
 
 </section>
 
