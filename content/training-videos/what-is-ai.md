@@ -22,7 +22,7 @@ quiz:
       - It can find patterns in large amounts of information.
       - It can guarantee truthful answers.
       - It can replace the need to plan a workflow
-      - It can replace human judgement which saves time
+      - It can replace human judgment, which saves time
     answer: 0
     explanation: >-
       AI is useful for identifying relationships and trends across large data sets that would be difficult to review

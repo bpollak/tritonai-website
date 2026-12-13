@@ -16,7 +16,7 @@ relatedSlides: []
   <h2 id="upcoming-events-heading">Upcoming events</h2>
   <article class="panel panel-default event-archive-card" data-event-until="2026-12-15T00:00:00-08:00">
     <div class="panel-body">
-      <p class="event-date">Dec. 14, 2026, 10:30 a.m. Pacific</p>
+      <p class="event-date">Monday, Dec. 14, 2026, 10:30 a.m. Pacific</p>
       <h3>AI Town Hall</h3>
       <p>Campus staff demonstrate how they use AI in everyday work and share steps you can try.</p>
       <p><a class="btn btn-primary" href="https://ucsd.zoom.us/webinar/register/WN_Xm4nPvW1R2KB1iUm4GTonQ#/registration">Register for AI Town Hall</a></p>
@@ -47,7 +47,7 @@ relatedSlides: []
     <div class="panel-body">
       <p class="event-date">Nov. 12, 2026</p>
       <h3>Campus AI Town Hall</h3>
-      <p>Building on last spring’s Faculty AI Symposium which showcased faculty innovations that enhance teaching and ease instructional administrative demands, this town hall turns to the administrative side of the university. Staff from across campus will demonstrate the tools and systems they have built with AI for their everyday work and share practical guidance on how you can do the same. You will also leave with resources to help you and your team build AI knowledge with confidence.</p>
+      <p>A campus conversation on where AI stands and where UC San Diego is headed with it. The session covered how the AI industry got to this point, what supported tools such as TritonGPT and TritonAI Harness do today, and what comes next.</p>
       <p><a class="btn btn-primary" href="https://mediaspace.ucsd.edu/media/Campus+AI+Town+Hall+-+November+12%2C+2026/1_3tieaopp">Watch the Campus AI Town Hall recording</a></p>
     </div>
   </article>

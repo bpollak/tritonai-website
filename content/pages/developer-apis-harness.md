@@ -94,7 +94,7 @@ Your browser does not support embedded video.
 <p>Start with Essentials, then try the exercises using downloadable fictional files. Knowledge checks help you review what you’ve learned.</p>
 <dl class="harness-training-duration">
 <div><dt>Essentials</dt><dd>About 8 minutes</dd></div>
-<div><dt>Full presentation</dt><dd>About 24 minutes</dd></div>
+<div><dt>Full presentation</dt><dd>About 29 minutes</dd></div>
 </dl>
 <p class="small">Allow additional time for practice.</p>
 <p class="hub-section-action"><a class="btn btn-primary harness-training-link" href="/training/harness/">Start the full training <span aria-hidden="true">→</span></a></p>
@@ -214,8 +214,6 @@ Your browser does not support embedded video.
 <p>Sign in to read Outlook mail and calendars. Drafts, mail organization, calendar changes and Teams access are opt-in. Sending to existing Teams chats requires separate permission. The plugin cannot send email.</p>
 </article>
 </div>
-</div>
-<div class="row hub-action-grid">
 <div class="col-sm-6 col-md-4" data-harness-plugin="kuali-build">
 <article class="panel panel-default hub-action-card">
 <!-- Official vendor artwork: https://www.kuali.co/ -->
@@ -239,8 +237,6 @@ Your browser does not support embedded video.
 <p>Read issues, comments and worklogs within your Jira permissions. Changes require a separate opt-in.</p>
 </article>
 </div>
-</div>
-<div class="row hub-action-grid">
 <div class="col-sm-6 col-md-4" data-harness-plugin="lucid">
 <article class="panel panel-default hub-action-card">
 <span class="glyphicon glyphicon-th" aria-hidden="true"></span>
@@ -304,7 +300,7 @@ Your browser does not support embedded video.
 </div>
 <p class="hub-section-action">
 <a class="btn btn-primary" href="/skills/index.html">Browse the full Skills Library</a>
-<a class="btn btn-default" href="https://github.com/UCSD/UCSD-Skills-Library" target="_blank" rel="noopener noreferrer">View repository on GitHub</a>
+<a class="btn btn-default" href="https://github.com/dbalders/UCSD-Skills-Library" target="_blank" rel="noopener noreferrer">View repository on GitHub</a>
 </p>
 </div>
 </section>
@@ -418,7 +414,7 @@ Your browser does not support embedded video.
 <span class="comparison-mobile-label" aria-hidden="true">TritonAI Harness</span>
 <div class="comparison-table-val">
 <strong>Campus service plugins</strong>
-<small>Connect the included plugins listed below. Access follows your account permissions and enabled abilities.</small>
+<small>Connect the <a href="#integrations-heading">included plugins</a>. Access follows your account permissions and enabled abilities.</small>
 </div>
 </td>
 </tr>

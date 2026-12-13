@@ -3,7 +3,7 @@ title: TritonAI Dictation Terms of Use
 path: /developer-apis/dictation-terms.html
 description: Who may use the TritonAI Dictation pilot, what it may be used for, and what to expect from pilot software.
 eyebrow: Build with TritonAI
-lastReviewed: 2026-12-12
+lastReviewed: 2026-12-13
 audiences: [staff, faculty, researchers]
 owner: TritonAI
 source: "TritonAI Dictation pilot source code and public setup instructions reviewed December 12, 2026; TritonGPT Terms of Use; UC San Diego Policy and Procedure Manual sections 135-5 and 135-9"
@@ -27,7 +27,7 @@ bannerMode: abstract
 <p>Only employees and students of UC San Diego campus and health sciences who hold a TritonAI Gateway key issued to them are authorized to use Dictation. By agreeing to these terms, you represent that you are an authorized user. Use your own key and keep it private. Your use of Dictation is also subject to the approval, usage limits and any charges that apply to that key.</p>
 
 <h2 id="dictation-terms-pilot-heading">Pilot software</h2>
-<p>Dictation is an early pilot. Features may change or be removed, and the pilot may end. The Mac build is ad hoc signed and not notarized, and the Windows build is unsigned. Install it only where your device policy allows, and leave your computer's security protections in place. For help, use the pilot instructions and the contact below.</p>
+<p>Dictation is an early pilot. Features may change or be removed, and the pilot may end. The Mac app is signed with Developer ID and notarized by Apple. The Windows build is unsigned. Install it only where your device policy allows, and leave your computer's security protections in place. For help, use the pilot instructions and the contact below.</p>
 
 <h2 id="dictation-terms-use-heading">Appropriate use</h2>
 <p>Dictation is designed to help the UC San Diego community with university work. You are not allowed to use it for any purpose that is unlawful, prohibited, or otherwise restricted by UC policy or these Terms of Use.</p>
@@ -63,6 +63,6 @@ bannerMode: abstract
 
 <h2 id="dictation-terms-contact-heading">Contact us</h2>
 <p>If you have any questions, concerns, or feedback regarding TritonAI Dictation, please contact us at <a href="mailto:tritonai@ucsd.edu?subject=TritonAI%20Dictation">tritonai@ucsd.edu</a>.</p>
-<p><strong>Effective date:</strong> December 12, 2026</p>
+<p><strong>Effective date:</strong> December 13, 2026</p>
 <p>By using TritonAI Dictation, users acknowledge that they have read, understood, and agree to abide by these terms of use.</p>
 </section>

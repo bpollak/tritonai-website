@@ -3,7 +3,7 @@
   "title": "Gateway usage at a glance",
   "summary": "Aggregate TritonAI LLM Gateway activity shows the scale of shared model access across UC San Diego.",
   "owner": "TritonAI platform team",
-  "source": "TritonAI Statistics runs 20260810T112319-0700-27a039 (January-July) and 20260902T152700-0700-e87f94 (August), raw gateway usage exports and reviewed route classification with the September 2 hosting-audit correction; Dominic Feliton September export brett-sep-26.zip, recharge-september-final-2026-v4, shared in TritonAI Brain Trust on October 5, 2026; full raw gateway activity and reviewed Stage 1 hosting classification; Dominic Feliton October export raw_data_oct.zip (complete-usage-october-2026-complete-capture-v3), shared with Brett Pollak in Teams on November 2, 2026; full raw gateway activity and Stage 1 hosting classification; Dominic Feliton’s November gateway export (December 2, 2026), normalized usage and Stage 1 hosting reconciliation",
+  "source": "TritonAI Statistics runs for January through August 2026 and TritonAI platform team gateway exports for September, October and November 2026: full raw gateway activity with reviewed route classification, the September 2 hosting-audit correction and Stage 1 hosting classification",
   "measurementPeriod": {
     "start": "2026-01-01",
     "end": "2026-11-30",
@@ -126,7 +126,7 @@
     }
   ],
   "notes": [
-    "January through July retains the reviewed V3 model-route classification. August uses the reviewed classification with the September 2 hosting-audit correction, moving 8,340,260 tokens from self-hosted to cloud. Self-hosted and internal includes all remaining recorded tokens, including internal TritonAI routes. September and October use the export’s Stage 1 hosting classification. Its 143 unclassified tokens, and October's 366, remain in the non-cloud remainder under this series’ existing definition of self-hosted and internal.",
+    "January through July retains the reviewed V3 model-route classification. August uses the reviewed classification with the September 2 hosting-audit correction, moving 8,340,260 tokens from self-hosted to cloud. Self-hosted and internal includes all remaining recorded tokens, including internal TritonAI routes. September, October and November use the export’s Stage 1 hosting classification. September’s 143 unclassified tokens and October’s 366 remain in the non-cloud remainder under this series’ existing definition of self-hosted and internal.",
     "The monthly series reconciles to 751,519,231,742 tokens and 173,227,645 request records for January through November 2026.",
     "Token totals use the gateway's recorded input plus output tokens. August through November cache-read and cache-creation fields are not added separately. The earlier January-July export did not expose those fields, so an upstream token-definition change cannot be completely ruled out.",
     "August includes all 31 days and 18,971,745 request records. Daily token and request totals reconcile exactly between the supplied normalized export and raw gateway response.",

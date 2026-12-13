@@ -4,7 +4,7 @@
   "description": "Changes across TritonGPT, campus AI services, developer tools, models, and shared infrastructure.",
   "owner": "TritonAI program",
   "source": "Published TritonGPT release notes, public TritonAI builder pages, and approved TritonAI service updates",
-  "lastReviewed": "2026-11-17",
+  "lastReviewed": "2026-12-13",
   "streams": [
     {
       "id": "program",
@@ -58,6 +58,51 @@
   ],
   "updates": [
     {
+      "id": "2026-12-12-tritonai-dictation-pilot",
+      "stream": "program",
+      "date": "2026-12-12",
+      "displayDate": "December 12, 2026",
+      "area": "developer",
+      "title": "TritonAI Dictation pilot available",
+      "details": "<p>TritonAI Dictation is an early pilot for Apple silicon Macs and Windows x64 computers. Hold a key, speak, and your words appear at the cursor. A UC-hosted model transcribes the speech through the TritonAI Gateway, with cloud fallback turned off.</p><p>You need TritonAI Harness and your own Gateway key to install it. <a href=\"/use-cases/tritonai-dictation.html\">Read about the Dictation pilot</a>.</p>"
+    },
+    {
+      "id": "2026-12-10-harness-0-4-3",
+      "stream": "program",
+      "date": "2026-12-10",
+      "displayDate": "December 10, 2026",
+      "area": "developer",
+      "title": "TritonAI Harness 0.4.3 stable release",
+      "details": "<p>TritonAI Harness 0.4.3 is the stable release for Mac and Windows. For UC-hosted models, choose Default (Work / Tasks) or Heavy (Build / Code). Microsoft 365 connects through a browser sign-in without a device code, and the microphone in the message box dictates through TritonAI. Help checks for common setup and connection problems.</p><p>To update an existing installation, open Settings, choose About and select Check for Updates. <a href=\"/developer-apis/harness-release-notes.html\">Read the Harness release notes</a> or <a href=\"/training/harness/\">start the Harness training</a>.</p>"
+    },
+    {
+      "id": "2026-11-25-harness-chat-iphone-beta",
+      "stream": "program",
+      "date": "2026-11-25",
+      "displayDate": "November 25, 2026",
+      "area": "developer",
+      "title": "TritonAI Harness Chat for iPhone in early beta",
+      "details": "<p>TritonAI Harness Chat is the phone side of TritonAI Harness. Start a chat at your desk and keep going on your phone, or ask from your phone and pick it up at your desk. Your computer does the work, with the plugins and skills you already set up.</p><p>A small group of UC San Diego staff is testing the app, and parts of it will change. <a href=\"/developer-apis/harness.html#harness-iphone-app\">See the iPhone early beta</a>.</p>"
+    },
+    {
+      "id": "2026-11-19-student-gateway-access-rain",
+      "stream": "program",
+      "date": "2026-11-19",
+      "displayDate": "November 19, 2026",
+      "area": "developer",
+      "title": "Students request Gateway access through RAIN",
+      "details": "<p>Students who want campus-hosted models for a project apply through <a href=\"https://rain.ucsd.edu/\">RAIN (Real World AI Network)</a>. RAIN reviews student eligibility and the project, then issues approved keys through its portal. Access depends on pilot availability and the limits assigned to each key. <a href=\"/developer-apis/start.html#student-access\">Read the student access guidance</a>.</p>"
+    },
+    {
+      "id": "2026-11-19-uc-chatgpt-edu-agreement",
+      "stream": "program",
+      "date": "2026-11-19",
+      "displayDate": "November 19, 2026",
+      "area": "services",
+      "title": "UC announces a systemwide ChatGPT Edu agreement",
+      "details": "<p>The University of California announced a systemwide agreement with OpenAI for ChatGPT Edu. Each campus manages its own rollout, and UC San Diego has not announced a launch date for campus access. No sign-up is needed.</p><p>Before buying or renewing a departmental subscription, <a href=\"mailto:tritonai@ucsd.edu\">contact the TritonAI team</a>. <a href=\"/tools/chatgpt-edu.html\">Read the ChatGPT Edu update</a>.</p>"
+    },
+    {
       "id": "2026-11-17-knowline-gateway",
       "stream": "program",
       "date": "2026-11-17",
@@ -73,7 +118,7 @@
       "displayDate": "October 4, 2026",
       "area": "developer",
       "title": "Learning videos and certificate resources available",
-      "details": "<p>The <a href=\"/training-resources/videos/index.html\">TritonAI Discovery Series</a> introduces campus AI tools, data privacy, and responsible use through short videos and discussion prompts. The first lessons are available, and the remaining tool and builder lessons are listed for October 15.</p><p>Faculty and staff can explore <a href=\"/connect/index.html\">TritonAI Connect</a> communities. The <a href=\"/training-resources/certificate.html\">Certificate in AI for Higher Education</a> offers staff and leadership streams. The <a href=\"/training/harness/\">Harness training</a> provides exercises with fictional practice files.</p>"
+      "details": "<p>The <a href=\"/training-resources/videos/index.html\">TritonAI Discovery Series</a> introduces campus AI tools, data privacy, and responsible use through short videos and discussion prompts. The first lessons were available at launch, and the full series is now published.</p><p>Faculty and staff can explore <a href=\"/connect/index.html\">TritonAI Connect</a> communities. The <a href=\"/training-resources/certificate.html\">Certificate in AI for Higher Education</a> offers staff and leadership streams. The <a href=\"/training/harness/\">Harness training</a> provides exercises with fictional practice files.</p>"
     },
     {
       "id": "2026-09-18-scout-public-launch",
@@ -118,7 +163,7 @@
       "displayDate": "August 30, 2026",
       "area": "developer",
       "title": "Citizen developer and data-protection guidance expands",
-      "details": "<p>The new <a href=\"/developer-apis/citizen-developer.html\">Citizen Developer Guide</a> helps staff, faculty, researchers, and developers identify recurring work, choose a supported delivery path, and set data and human-review boundaries before building.</p><p>Updated <a href=\"/about/trust-architecture.html#protection-levels\">data-protection guidance</a> explains that TritonGPT and TritonAI Harness may be used with information up to P3 only within an approved service or setup. P4 data is not approved.</p>"
+      "details": "<p>The new <a href=\"/developer-apis/citizen-developer.html\">Citizen Developer Guide</a> helps staff, faculty, researchers, and developers identify recurring work, choose a supported delivery path, and set data and human-review boundaries before building.</p><p>Updated <a href=\"/about/trust-architecture.html#protection-levels\">data-protection guidance</a> explains that TritonGPT and TritonAI Harness may be used with information up to P3 only within an approved service or setup. P4 data needs specific approval.</p>"
     },
     {
       "id": "2026-08-21-harness-builder-resources",

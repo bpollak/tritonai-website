@@ -6845,7 +6845,7 @@ main#main-content.build-guide .harness-example-steps li { padding: 10px; }
   main#main-content.build-guide .gateway-usage-trend { padding: 14px; }
   main#main-content.build-guide .gateway-usage-month { font-size: 14px; gap: 6px; }
   main#main-content.build-guide .gateway-usage-legend { flex-wrap: wrap; }
-  main#main-content.build-guide .hub-number-grid article { display: grid; grid-template-columns: 36px 1fr; gap: 4px; padding: 12px; }
+  main#main-content.build-guide .hub-number-grid article { display: grid; grid-template-columns: 44px 1fr; gap: 4px 12px; padding: 12px; }
   main#main-content.build-guide .hub-number-grid h3 { margin: 2px 0; }
   main#main-content.build-guide .hub-number-grid article > span { grid-row: 1 / span 2; }
   main#main-content.build-guide .hub-number-grid p { grid-column: 2; }
@@ -7525,4 +7525,27 @@ main#main-content .home-training-grid {
   main#main-content .campus-link-card { padding: 12px; }
   main#main-content .first-task-actions .btn,
   main#main-content .home-training-actions .btn { width: 100%; }
+}
+
+/* Pre-event polish: spacing and wrapping fixes found in the December 13 review. */
+main#main-content .start-step-actions { margin-top: 18px; }
+@media (max-width: 991px) {
+  /* When a split section stacks, keep the second column off the first. */
+  main#main-content .hub-split > [class*="col-"] + [class*="col-"]:not(.hub-split-media) { margin-top: 28px; }
+}
+@media (max-width: 767px) {
+  /* Let the responsibility table wrap so each column stays readable on phones. */
+  main#main-content .table-responsive[aria-label="TritonAI responsibility model"] > .table > thead > tr > th,
+  main#main-content .table-responsive[aria-label="TritonAI responsibility model"] > .table > tbody > tr > td,
+  main#main-content .table-responsive[aria-label="TritonAI responsibility model"] > .table > tbody > tr > th {
+    min-width: 170px;
+    white-space: normal;
+  }
+}
+
+/* Homepage: the weekly updates band and the campus news band are both sand.
+   Without this the 60px default gap shows as a white stripe between them. */
+main#main-content .home-updates + .home-news {
+  margin-top: 0;
+  border-top: 1px solid rgba(24, 43, 73, 0.12);
 }

@@ -65,7 +65,7 @@
       "lastModified": "2026-07-29"
     },
     "/developer-apis/faq.html": {
-      "title": "Developer APIs and Resources FAQ",
+      "title": "TritonAI Gateway and Harness FAQ",
       "description": "Find answers about TritonAI access, use-case and funding intake, cloud requirements, data boundaries, security, and support.",
       "lastModified": "2026-08-21"
     },
@@ -108,6 +108,24 @@
       "description": "Search TritonAI tools, training, use cases, developer resources, and program information.",
       "robots": "noindex,follow",
       "lastModified": "2026-07-29"
+    },
+    "/training-resources/videos/example-ai-review-gates.html": {
+      "robots": "noindex,follow"
+    },
+    "/training-resources/videos/example-editing-with-harness.html": {
+      "robots": "noindex,follow"
+    },
+    "/training-resources/videos/example-prompting-basics.html": {
+      "robots": "noindex,follow"
+    },
+    "/training-resources/videos/microsoft-copilot-overview.html": {
+      "robots": "noindex,follow"
+    },
+    "/training-resources/videos/ai-for-daily-tasks.html": {
+      "robots": "noindex,follow"
+    },
+    "/training-resources/videos/ai-for-data-decisions-communications.html": {
+      "robots": "noindex,follow"
     },
     "/training-resources/faq.html": {
       "title": "TritonAI Frequently Asked Questions",

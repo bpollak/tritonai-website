@@ -21,7 +21,7 @@ bannerMode: abstract
 <h2 id="chatgpt-edu-intro-heading">Campus access is still being planned</h2>
 <p class="hub-lede">No sign-up is needed. UC San Diego has not announced a launch date for campus access under the new UC agreement.</p>
 <p>Before buying or renewing a departmental subscription, <a href="mailto:tritonai@ucsd.edu">contact the TritonAI team</a>. For tools you can use now, <a href="/tools/index.html">see campus AI services</a>.</p>
-<p>On November 19, the University of California announced a systemwide agreement with OpenAI for ChatGPT Edu. Each campus manages its own rollout.</p>
+<p>On November 19, 2026, the University of California announced a systemwide agreement with OpenAI for ChatGPT Edu. Each campus manages its own rollout.</p>
 <p><a href="https://www.universityofcalifornia.edu/press-room/uc-expands-collaboration-openai-offering-free-access-students-faculty-and-staff-secure">Read the UC Office of the President announcement <span aria-hidden="true">→</span></a></p>
 </div>
 </div>

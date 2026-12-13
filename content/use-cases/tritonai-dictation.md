@@ -5,11 +5,11 @@ summary: Hold a key, speak, and your words appear at the cursor on a Mac or Wind
 buildPath: TritonAI program pilot
 status: Pilot
 owner: TritonAI program
-lastReviewed: 2026-12-12
+lastReviewed: 2026-12-13
 audiences: [staff, faculty, researchers]
-source: TritonAI Dictation 0.3.7 public pilot release and setup instructions, reviewed December 12, 2026
-measurementPeriod: Public pilot release 0.3.7, December 2026
-dataClassification: Public description; the app sends dictated audio and text only to the TritonAI Gateway and requests UC-hosted models with cloud fallback turned off. Use follows the data limits of your Gateway approval
+source: TritonAI Dictation public pilot releases through 0.3.12 and setup instructions, reviewed December 13, 2026
+measurementPeriod: Public pilot releases, December 2026
+dataClassification: Public description; the app sends dictated audio and text only to the TritonAI Gateway and requests UC-hosted models with cloud fallback turned off. Use follows the data limits of your Gateway approval.
 canonicalUrl: /use-cases/tritonai-dictation.html
 relatedSlides: []
 humanOversight: You review the text in the field or in the app. Dictation never submits the field for you, and a result it cannot confirm is held for your review.
@@ -36,7 +36,7 @@ resourceLinks:
     description: Dictation connects with your own TritonAI Gateway key. The installer contains no key.
   - label: Explore TritonAI Harness
     href: /developer-apis/harness.html
-    description: Harness installs and updates Dictation from a prompt. Dictation then runs on its own.
+    description: Harness installs Dictation from a prompt. Dictation then runs on its own and installs its own updates.
   - label: Privacy Statement
     href: /developer-apis/dictation-privacy.html
     description: What the app records, what it sends to the Gateway, what stays on your computer and the permissions it uses.
@@ -75,8 +75,8 @@ Use Dictation only for information your Gateway approval covers. See the [data r
 Dictation is an early pilot, and parts of it will change.
 
 - It runs on Apple silicon Macs with macOS 13 or newer and on Windows x64 computers with WebView2.
-- The Mac build is ad hoc signed and not notarized, and the Windows build is unsigned. Device policy may block installation. If it does, leave those protections in place.
+- The Mac app is signed with Developer ID and notarized by Apple. The Windows build is unsigned. Device policy may block installation. If it does, leave those protections in place.
 - On Windows, live microphone capture and key entry have not yet been tested on a physical device. Dictation has not been tested on a managed device.
 - Dictation works in English. Some managed or custom editors may not accept inserted text.
 
-To try it, you need TritonAI Harness and your own Gateway key. Follow the pilot instructions to add the installer skill, then ask Harness to “Install TritonAI Dictation.” Harness downloads the verified installer and opens the app. After that, Dictation runs on its own, so you can quit Harness and keep dictating.
+To try it, you need TritonAI Harness and your own Gateway key. Follow the pilot instructions to add the installer skill, then ask Harness to “Install TritonAI Dictation.” Harness downloads the verified installer and opens the app. After that, Dictation runs on its own, so you can quit Harness and keep dictating. When a new version is available, choose Download and Install in the app.

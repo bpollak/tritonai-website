@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc">
   <title id="title">TritonGPT request architecture</title>
-  <desc id="desc">A user signs in to TritonGPT with a UC San Diego account. TritonGPT sends the request through the TritonAI LLM Gateway. When the task calls for them and access allows, the request can include the user's files, approved campus sources, or bounded assistant tools. The gateway sends the prepared request to an approved enterprise cloud or SDSC-hosted model. The response returns to TritonGPT for the user to review.</desc>
+  <desc id="desc">A user signs in to TritonGPT with a UC San Diego account. TritonGPT sends the request through the TritonAI LLM Gateway. When the task calls for them and access allows, the request can include the user's files, approved campus sources, or bounded assistant tools. The gateway sends the prepared request to an approved enterprise cloud or UC-hosted model. The response returns to TritonGPT for the user to review.</desc>
   <defs>
     <linearGradient id="gateway" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#00629b"/>
@@ -61,7 +61,7 @@
     <text x="807" y="256" fill="#182b49" font-size="21" font-weight="700">Approved model</text>
     <text x="807" y="279" fill="#182b49" font-size="21" font-weight="700">route</text>
     <text x="807" y="307" fill="#46535f" font-size="16">Enterprise cloud</text>
-    <text x="807" y="330" fill="#46535f" font-size="16">or SDSC-hosted</text>
+    <text x="807" y="330" fill="#46535f" font-size="16">or UC-hosted</text>
 
     <circle cx="1055" cy="204" r="28" fill="#00c6d7"/>
     <path d="m1041 204 10 10 20-24" fill="none" stroke="#182b49" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>

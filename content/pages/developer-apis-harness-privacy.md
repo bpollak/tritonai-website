@@ -151,7 +151,7 @@ bannerMode: abstract
 <article class="panel panel-default hub-action-card">
 <span class="glyphicon glyphicon-ok-sign" aria-hidden="true"></span>
 <h3>Approved for P1 through P3</h3>
-<p>TritonAI Harness is approved for UC information classified as Protection Level 1 (Public), Protection Level 2 (Internal), and Protection Level 3 (Sensitive) within approved campus setups.</p>
+<p>TritonAI Harness is approved for UC information classified as Protection Level 1 (Minimal), Protection Level 2 (Low), and Protection Level 3 (Moderate) within approved campus setups.</p>
 <p>Because project files and transcripts reside on your local computer, your workstation must meet UC San Diego minimum security standards, including active disk encryption (FileVault on macOS, BitLocker on Windows).</p>
 </article>
 </div>

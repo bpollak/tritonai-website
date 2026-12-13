@@ -51,7 +51,7 @@ discussionPoints:
 durationMinutes: null
 discoverySeries: true
 presenters:
-  - name: Chancellor Khosla
+  - name: Pradeep K. Khosla
     title: Chancellor
     cardImage: /_images/training-resources/videos/chancellor-khosla-presenter-card.png
 ---

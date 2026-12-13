@@ -43,7 +43,7 @@ quiz:
       - Through campus support, including Operational Strategic Initiatives (OSI)
       - From the vendor that sold the software
       - Only from online forums
-      - Process improvement is not needed as is an outdated concept
+      - Process improvement is not needed as it is an outdated concept
     answer: 0
     explanation: OSI and related campus support can help teams assess and improve processes before implementing AI.
 discussionPoints:

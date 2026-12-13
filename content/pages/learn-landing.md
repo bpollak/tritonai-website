@@ -20,8 +20,9 @@ bannerMode: abstract
 <article class="tritongpt-capability-card"><span class="glyphicon glyphicon-facetime-video" aria-hidden="true"></span><div><h3><a href="/training-resources/videos/index.html">TritonAI Discovery Series</a></h3><p>See how people use AI tools at UC San Diego.</p></div></article>
 <article class="tritongpt-capability-card"><span class="glyphicon glyphicon-education" aria-hidden="true"></span><div><h3><a href="/training-resources/certificate.html">Certificate in AI for Higher Education</a></h3><p>Go further with the Digital Education Council certificate.</p></div></article>
 <article class="tritongpt-capability-card"><span class="glyphicon glyphicon-tasks" aria-hidden="true"></span><div><h3><a href="/training/harness/">Hands-on trainings</a></h3><p>Build skills you can put to work now.</p></div></article>
-<article class="tritongpt-capability-card"><span class="glyphicon glyphicon-film" aria-hidden="true"></span><div><h3><a href="/training-resources/events.html">Webinars</a></h3><p>See what is possible across campus.</p></div></article>
+<article class="tritongpt-capability-card"><span class="glyphicon glyphicon-film" aria-hidden="true"></span><div><h3><a href="/training-resources/events.html">Events and webinars</a></h3><p>Join upcoming sessions and watch past recordings.</p></div></article>
 <article class="tritongpt-capability-card"><span class="glyphicon glyphicon-user" aria-hidden="true"></span><div><h3><a href="/connect/index.html">TritonAI Connect</a></h3><p>Stay connected through communities and channels.</p></div></article>
+<article class="tritongpt-capability-card"><span class="glyphicon glyphicon-pencil" aria-hidden="true"></span><div><h3><a href="/training-resources/prompting/index.html">Prompting guides</a></h3><p>Write clearer requests and reuse prompts that work.</p></div></article>
 </div></div>
 </section>
 <!-- AGENT_SECTION: harness-training -->
@@ -42,7 +43,7 @@ bannerMode: abstract
 <li><strong><a href="/training-resources/prompting/index.html">Prompting Guides</a></strong><span>Write clearer prompts and get better results with frameworks and examples.</span></li>
 <li><strong><a href="https://youtube.com/playlist?list=PLZoL-14Q0aIkY5gnibNuZZh3X0ikY6VGA&si=Ij44uFTU1rS4YwVH">Everyday AI</a></strong><span>Short videos of everyday AI use cases.</span></li>
 <li><strong><a href="/training-resources/events.html">Events and webinars</a></strong><span>Find upcoming sessions, review past events, and watch recorded webinars from across campus.</span></li>
-<li><strong><a href="https://ai.universityofcalifornia.edu/tools-and-resources/">UC wide resources</a></strong><span>Training and AI guidance shared by the University of California system.</span></li>
+<li><strong><a href="https://ai.universityofcalifornia.edu/tools-and-resources/">UC-wide resources</a></strong><span>Training and AI guidance shared by the University of California system.</span></li>
 </ul>
 <p class="hub-body">Looking for something tailored to your team or unit? Request a customizable AI training or workshop designed around your goals.</p>
 <p class="hub-section-action"><a class="btn btn-default" href="https://osi.ucsd.edu/contact-us/index.html">Request a training</a></p></div>

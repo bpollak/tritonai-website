@@ -38,7 +38,7 @@ featured: false
 
 ## Problem
 
-Some of PDF accessibility work is mechanical and checkable. The rest depends on visual and semantic judgments software cannot safely make on its own.
+Some PDF accessibility work is mechanical and checkable. The rest depends on visual and semantic judgments software cannot safely make on its own.
 
 ## Solution
 

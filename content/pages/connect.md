@@ -68,7 +68,7 @@ bannerMode: abstract
     <div class="col-md-6 hub-split-copy">
       <p class="home-kicker">FOR POWER USERS</p>
       <h2 id="connect-tools-heading">TritonAI Tools Working Group</h2>
-      <p class="hub-body">Bringing together our most active and engaged TritonAI users monthly who help us spot issues early, inform the roadmap, and share what's working across the UCSD community.</p>
+      <p class="hub-body">Our most active TritonAI users meet monthly to help us spot issues early, inform the roadmap, and share what's working across the UC San Diego community.</p>
       <p><a class="btn btn-primary" href="mailto:tritonai@ucsd.edu?subject=Join%20TritonAI%20Tools%20Working%20Group">Join TritonAI Tools Working Group</a></p>
     </div>
   </div>
@@ -117,7 +117,7 @@ bannerMode: abstract
     <p>Beyond the campus-wide group, several departments and cross-functional teams have started their own AI use-case groups, tackling challenges specific to their area of work. These groups are a chance to connect with colleagues doing similar work, see what's already being tried in your corner of campus, and avoid reinventing the wheel.</p>
     <div class="hub-link-panel">
       <p><a href="https://stevenjswanson.github.io/JSOE-AI-Show-and-Tell/">Jacobs School of Engineering AI Show and Tell</a> — An informal venue for sharing ideas about harnessing AI — and addressing the issues it raises — in teaching, research, and administration within the Jacobs School.</p>
-      <p>If you currently run a departmental level use case group and would like to promote on TritonAI, reach out to <a href="mailto:TritonAI@ucsd.edu">TritonAI@ucsd.edu</a>.</p>
+      <p>If you run a departmental use-case group and would like it listed here, reach out to <a href="mailto:TritonAI@ucsd.edu">TritonAI@ucsd.edu</a>.</p>
     </div>
   </div>
 </section>

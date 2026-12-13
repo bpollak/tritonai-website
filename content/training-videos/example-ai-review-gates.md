@@ -30,7 +30,7 @@ quiz:
     answer: 1
     explanation: "Campus AI work keeps a person accountable for reviewing output before it matters."
 discussionPoints:
-  - "Where does review gates already show up in your team's work, and where could it help next?"
+  - "Where do review gates already show up in your team's work, and where could it help next?"
   - "What would need to be true before your team relied on AI for this, and who would review the results?"
   - "Pick one workflow from this discussion to try within two weeks, and name who owns the follow-up."
 durationMinutes: 2
