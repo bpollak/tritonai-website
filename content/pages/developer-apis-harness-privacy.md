@@ -34,7 +34,7 @@ bannerMode: abstract
 <div class="col-md-4">
 <aside class="hub-note-card">
 <strong>Approved data levels</strong>
-<span>Approved for UC Protection Levels 1 through 3 (P1 through P3) within approved campus setups. Protection Level 4 (P4) data is prohibited.</span>
+<span>Approved for UC Protection Levels 1 through 3 (P1 through P3) within approved campus setups. Protection Level 4 (P4) data is not covered unless specifically approved.</span>
 </aside>
 </div>
 </div>
@@ -157,9 +157,9 @@ bannerMode: abstract
 </div>
 <div class="col-md-6">
 <article class="panel panel-default hub-action-card">
-<span class="glyphicon glyphicon-remove-sign" aria-hidden="true"></span>
-<h3>Prohibited for P4 data</h3>
-<p>Protection Level 4 (P4) data is strictly prohibited in TritonAI Harness. This includes electronic protected health information subject to HIPAA, credit card numbers subject to PCI DSS, and high-consequence regulatory data.</p>
+<span class="glyphicon glyphicon-exclamation-sign" aria-hidden="true"></span>
+<h3>P4 data needs specific approval</h3>
+<p>Protection Level 4 (P4) data is not covered by standard use of TritonAI Harness. Some workflows may use P4 data with <a href="/about/trust-architecture.html#protection-levels">specific approval</a>. Electronic protected health information subject to HIPAA, credit card numbers subject to PCI DSS, and other data regulated by law or contract are handled differently. They need a separate service path approved for that data.</p>
 <p>For health system patient-care workflows, consult the approved clinical AI services available through the UC San Diego Health Pulse portal.</p>
 </article>
 </div>

@@ -139,7 +139,7 @@ bannerMode: abstract
 <article class="panel panel-default hub-action-card">
 <span class="glyphicon glyphicon-lock" aria-hidden="true"></span>
 <h3>Follow your Gateway approval</h3>
-<p>Dictate only information your Gateway approval covers. Standard Gateway access covers UC Protection Levels 1 through 3. Do not dictate Protection Level 4 data. See the <a href="/about/trust-architecture.html#protection-levels">data requirements</a>.</p>
+<p>Dictate only information your Gateway approval covers. Standard Gateway access covers UC Protection Levels 1 through 3. Do not dictate Protection Level 4 data unless your approval specifically covers it. See the <a href="/about/trust-architecture.html#protection-levels">data requirements</a>.</p>
 </article>
 </div>
 <div class="col-md-6">

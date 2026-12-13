@@ -32,7 +32,7 @@ bannerMode: abstract
 <h2 id="dictation-terms-use-heading">Appropriate use</h2>
 <p>Dictation is designed to help the UC San Diego community with university work. You are not allowed to use it for any purpose that is unlawful, prohibited, or otherwise restricted by UC policy or these Terms of Use.</p>
 <ul>
-<li>Dictate only information your Gateway approval covers. Standard Gateway access covers UC Protection Levels 1 through 3. Do not dictate Protection Level 4 data. See the <a href="/about/trust-architecture.html#protection-levels">data requirements</a>.</li>
+<li>Dictate only information your Gateway approval covers. Standard Gateway access covers UC Protection Levels 1 through 3. Do not dictate Protection Level 4 data unless your approval specifically covers it. See the <a href="/about/trust-architecture.html#protection-levels">data requirements</a>.</li>
 <li>Dictate your own speech. Do not use Dictation to record meetings, calls or other people.</li>
 </ul>
 

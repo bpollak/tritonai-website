@@ -451,14 +451,14 @@ Data classification
 <span class="comparison-mobile-label" aria-hidden="true">TritonGPT</span>
 <div class="comparison-table-val">
 <strong><span class="glyphicon glyphicon-ok-circle" style="color:#00853E;margin-right:4px;" aria-hidden="true"></span> P1 through P3 Approved</strong>
-<small>Approved for institutional campus records. Protection Level 4 (P4) is prohibited.</small>
+<small>Approved for institutional campus records. Protection Level 4 (P4) data is not approved.</small>
 </div>
 </td>
 <td role="cell">
 <span class="comparison-mobile-label" aria-hidden="true">TritonAI Harness</span>
 <div class="comparison-table-val">
 <strong><span class="glyphicon glyphicon-ok-circle" style="color:#00853E;margin-right:4px;" aria-hidden="true"></span> P1 through P3 Approved</strong>
-<small>Approved for administrative and research work in approved setups. P4 prohibited.</small>
+<small>Approved for administrative and research work in approved setups. P4 data is not covered unless specifically approved.</small>
 </div>
 </td>
 </tr>
@@ -581,7 +581,7 @@ Data classification
 <div class="col-md-8">
 <p class="home-kicker">Data governance</p>
 <h2 id="privacy-callout-heading">Privacy and data protection</h2>
-<p>TritonAI Harness is approved for UC Protection Levels 1 through 3 (P1 through P3) within approved campus setups. Protection Level 4 (P4) data is prohibited. Because your workspace files and transcripts reside on your local workstation, endpoint encryption and device security standards apply.</p>
+<p>TritonAI Harness is approved for UC Protection Levels 1 through 3 (P1 through P3) within approved campus setups. Protection Level 4 (P4) data is not covered by standard use. Some workflows may use P4 data with <a href="/about/trust-architecture.html#protection-levels">specific approval</a>. Because your workspace files and transcripts reside on your local workstation, endpoint encryption and device security standards apply.</p>
 </div>
 <div class="col-md-4 hub-subscribe-action">
 <a class="btn btn-primary btn-lg" href="/developer-apis/harness-privacy.html">Read Privacy Statement</a>
