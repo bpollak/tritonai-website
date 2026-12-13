@@ -31,8 +31,8 @@ resourceLinks:
   - label: Read the pilot instructions
     href: https://github.com/bpollak/tritonai-dictation
     description: Setup prompt, first-use steps, supported platforms and upgrade notes for the current pilot release.
-  - label: See the latest release
-    href: https://github.com/bpollak/tritonai-dictation/releases/latest
+  - label: Read Dictation release notes
+    href: /developer-apis/dictation-release-notes.html
     description: Read what changed and how to update on Mac or Windows.
   - label: Get a Gateway key
     href: /developer-apis/start.html#request-access
@@ -98,4 +98,4 @@ Dictation is an early pilot, and parts of it will change.
 - On Windows, live microphone capture and key entry have not yet been tested on a physical device. Dictation has not been tested on a managed device.
 - Dictation works in English. Some managed or custom editors may not accept inserted text.
 
-To try it, you need TritonAI Harness and your own Gateway key. Follow the pilot instructions to add the installer skill, then ask Harness to “Install TritonAI Dictation.” Harness downloads the verified installer and opens the app. After that, Dictation runs on its own, so you can quit Harness and keep dictating. When **Update available** appears, choose **Download and Install**. You can also choose **Check for updates** in Settings.
+To try it, you need TritonAI Harness and your own Gateway key. Follow the pilot instructions to add the installer skill, then ask Harness to “Install TritonAI Dictation.” Harness downloads the verified installer and opens the app. After that, Dictation runs on its own, so you can quit Harness and keep dictating. Read the [Dictation release notes](/developer-apis/dictation-release-notes.html) to see what changed. When **Update available** appears, choose **Download and Install**. You can also choose **Check for updates** in Settings.

@@ -1,0 +1,70 @@
+---
+title: TritonAI Dictation Release Notes
+path: /developer-apis/dictation-release-notes.html
+description: See what changed in TritonAI Dictation for Mac and Windows and learn how to update the pilot app.
+eyebrow: Build with TritonAI
+lastReviewed: 2026-12-13
+audiences: [staff, faculty, researchers]
+owner: TritonAI
+source: https://github.com/bpollak/tritonai-dictation/releases
+canonicalUrl: /developer-apis/dictation-release-notes.html
+relatedSlides: [platform-architecture]
+landingHub: true
+bannerImage: /_images/hero-abstract/build.webp
+bannerPosition: center
+bannerMode: abstract
+---
+
+<section class="hub-section hub-section-intro legal-text" aria-labelledby="dictation-update">
+<p class="home-kicker">Pilot desktop app · Mac and Windows</p>
+<h2 id="dictation-update">How to update Dictation</h2>
+<p class="hub-lede">Save your work, open <strong>Settings</strong> and choose <strong>Check for updates</strong>. When an update is available, choose <strong>Download and Install</strong>. Dictation backs up the current version and reopens with your saved settings.</p>
+<p>If you use version 0.3.7 or earlier, ask TritonAI Harness to “Update TritonAI Dictation.”</p>
+<nav class="build-links" aria-label="Dictation resources">
+<a href="/use-cases/tritonai-dictation.html">Setup and dictation guide</a>
+<a href="https://github.com/bpollak/tritonai-dictation/releases">Downloads and full release history</a>
+</nav>
+</section>
+
+<!-- DICTATION_RELEASES -->
+<section class="hub-section legal-text legal-text-body" aria-labelledby="dictation-0-3-18">
+<p class="home-kicker">Version 0.3.18 · December 13, 2026</p>
+<h2 id="dictation-0-3-18">Clean up speech and choose a writing style</h2>
+<ul>
+<li>Choose Style on the main screen or in Settings. Turn on Remove filler words to skip sounds such as “um” and “uh.” Turn on Remove false starts to shorten repeated openings such as “we should, we should go.” Both switches start off.</li>
+<li>Choose Email to put a blank line after a greeting, Chat to drop the final period from a short message, or Document to capitalize and punctuate simple sentences.</li>
+<li>Automatic by app uses the shortcut’s destination, such as Outlook, Teams or Word. Turn on cursor insertion to use it. Choose a style manually for browser tabs. Use Copy text if the destination turns line breaks into spaces.</li>
+<li>Choose Save style, then Try sample to compare the result with Original without using the microphone. These edits run on your device, even with AI cleanup off.</li>
+<li>Open Release notes in Settings or from the update prompt to see what changed before installing an update.</li>
+</ul>
+</section>
+
+<section class="hub-section legal-text legal-text-body" aria-labelledby="dictation-0-3-17">
+<p class="home-kicker">Version 0.3.17 · December 13, 2026</p>
+<h2 id="dictation-0-3-17">Speak punctuation and line breaks</h2>
+<ul>
+<li>Choose Commands, turn on Use commands and choose Save commands. Say “dictation” before each instruction. For example, “Ready dictation question mark” becomes “Ready?”</li>
+<li>Say “dictation new paragraph” to leave a blank line or “dictation bullet” before each list item. Choose Original to compare the result with your spoken words.</li>
+</ul>
+</section>
+
+<section class="hub-section legal-text legal-text-body" aria-labelledby="dictation-0-3-16">
+<p class="home-kicker">Version 0.3.16 · December 13, 2026</p>
+<h2 id="dictation-0-3-16">Save spellings and skip unnecessary cleanup</h2>
+<ul>
+<li>Choose Vocabulary to save up to 50 spellings on this device. For example, turn “triton ai” into “TritonAI.”</li>
+<li>Dictation skips the extra AI request for text with punctuation or numbers. For simple sentences, the model can approve an initial capital and a final period.</li>
+</ul>
+</section>
+
+<section class="hub-section legal-text legal-text-body" aria-labelledby="dictation-0-3-15">
+<p class="home-kicker">Version 0.3.15 · December 13, 2026</p>
+<h2 id="dictation-0-3-15">Check where your text went</h2>
+<p>Dictation checks the insertion point in more chat and web editors. If it cannot confirm an insertion, check the destination before pasting to avoid a duplicate.</p>
+</section>
+
+<section class="hub-section legal-text legal-text-body" aria-labelledby="dictation-0-3-14">
+<p class="home-kicker">Version 0.3.14 · December 13, 2026</p>
+<h2 id="dictation-0-3-14">Check your setup</h2>
+<p>Setup stays responsive while Dictation checks the microphone list. Choose Setup &amp; diagnostics to check your connection, microphone, shortcut and text insertion.</p>
+</section>
