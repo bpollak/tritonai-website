@@ -7,7 +7,7 @@ status: Pilot
 owner: TritonAI program
 lastReviewed: 2026-12-13
 audiences: [staff, faculty, researchers]
-source: TritonAI Dictation public pilot releases through 0.3.12 and setup instructions, reviewed December 13, 2026
+source: TritonAI Dictation public pilot release notes and setup instructions, reviewed December 13, 2026
 measurementPeriod: Public pilot releases, December 2026
 dataClassification: Public description; the app sends dictated audio and text only to the TritonAI Gateway and requests UC-hosted models with cloud fallback turned off. Use follows the data limits of your Gateway approval.
 canonicalUrl: /use-cases/tritonai-dictation.html
@@ -21,16 +21,19 @@ stats:
   - { value: "2 min", label: "Result kept for review", sub: "No transcript history" }
 toolHighlights: ["Dictation at the cursor", "In-app review", "Optional AI cleanup", "Install from a Harness prompt"]
 screenshots:
-  - src: /_images/use-cases/tritonai-dictation-recording.webp
-    alt: TritonAI Dictation window showing a four-second recording in progress with Stop and Cancel buttons and a Connected status
-    caption: While you speak, the app shows the elapsed time and a level meter. Audio stays in memory until you stop.
-  - src: /_images/use-cases/tritonai-dictation-transcript.webp
+  - src: /_images/use-cases/tritonai-dictation-setup.webp
+    alt: Setup and diagnostics on Mac showing a connected Gateway, microphone selector, keyboard shortcut check and Test insertion button
+    caption: Check your connection and microphone in Setup & diagnostics. You can also test your shortcut without recording.
+  - src: /_images/use-cases/tritonai-dictation-review.webp
     alt: TritonAI Dictation window showing a finished transcript of a sample sentence with Cleaned and Original views, a Copy text button and a two-minute countdown
     caption: A sample sentence in the review view. You can compare the cleaned and original text before copying it.
 resourceLinks:
   - label: Read the pilot instructions
     href: https://github.com/bpollak/tritonai-dictation
     description: Setup prompt, first-use steps, supported platforms and upgrade notes for the current pilot release.
+  - label: See the latest release
+    href: https://github.com/bpollak/tritonai-dictation/releases/latest
+    description: Read what changed and how to update on Mac or Windows.
   - label: Get a Gateway key
     href: /developer-apis/start.html#request-access
     description: Dictation connects with your own TritonAI Gateway key. The installer contains no key.
@@ -51,19 +54,30 @@ A lot of everyday writing starts as something you could say out loud: notes afte
 
 ## How it works
 
+**Check your setup**
+
+Open **Setup & diagnostics** at the top of the app. In a smaller window, choose **Setup**.
+
+1. Choose **Check connection** to verify that your Gateway key has access to speech recognition and AI cleanup. If you do not have a saved connection, choose **Connect**.
+2. Choose a microphone or keep the system default. Your choice lasts until you quit. **Check mic** shows the input level for up to ten seconds without saving or sending audio.
+3. Try the shortcut shown in the window. Look for **Detected**. The shortcut will not record while Setup is open.
+4. To try a sample sentence, choose **Test insertion**. Click in a blank text field in another app and use your shortcut within 30 seconds. Check the field, then choose **Done** in Dictation.
+
+**How to dictate**
+
 1. Click in a text field in the application where you are working.
 2. Hold the shortcut. It is Right Option on a Mac and F8 on Windows unless you change it. A small indicator shows that Dictation is listening.
 3. Speak in English and release the key. The text appears at the cursor.
 
-Before the shortcut works, allow microphone access and turn on **Insert at the cursor in other apps** in Settings. On a Mac, also allow TritonAI Dictation under Privacy & Security, Accessibility.
+Allow microphone access when prompted. To insert text in another app, turn on **Insert at the cursor in other apps** in Settings. On a Mac, allow Dictation in **System Settings → Privacy & Security → Accessibility**. Setup includes links to the permission settings.
 
 Dictation never submits the field for you. If it cannot confirm that the text reached the field, it holds the result for you to review in the app and does not insert it a second time. Check the field before you copy the result, because the text may already be there. Dictation leaves password fields, read-only fields and selected text alone. You can also open the app, choose **Start dictation**, and review the transcript there before you copy it.
 
-Here is what happens to your words.
+**What happens to your words**
 
 - Audio is held in memory while you speak. Recording is capped at 60 seconds. A recording that reaches the cap asks for confirmation before it is sent.
 - Speech goes to a UC-hosted speech-to-text model through the TritonAI Gateway. Cloud fallback is turned off.
-- AI cleanup is on by default and uses a second UC-hosted model. You can turn it off. For ordinary prose it can only capitalize the start of a sentence and add a final period. If cleanup would change anything else, you get the original text.
+- By default, **Start dictation** uses a second UC-hosted model for AI cleanup. The keyboard shortcut skips cleanup for speed. You can change both settings. For ordinary prose it can only capitalize the start of a sentence and add a final period. If cleanup would change anything else, you get the original text.
 - The app keeps no transcript history. A finished result clears after two minutes.
 - A Gateway key you enter in the app is stored in the macOS Keychain or Windows Credential Manager.
 - The app checks GitHub for a newer version at launch and once a day. Those requests carry no key, audio or text.
@@ -79,4 +93,4 @@ Dictation is an early pilot, and parts of it will change.
 - On Windows, live microphone capture and key entry have not yet been tested on a physical device. Dictation has not been tested on a managed device.
 - Dictation works in English. Some managed or custom editors may not accept inserted text.
 
-To try it, you need TritonAI Harness and your own Gateway key. Follow the pilot instructions to add the installer skill, then ask Harness to “Install TritonAI Dictation.” Harness downloads the verified installer and opens the app. After that, Dictation runs on its own, so you can quit Harness and keep dictating. When a new version is available, choose Download and Install in the app.
+To try it, you need TritonAI Harness and your own Gateway key. Follow the pilot instructions to add the installer skill, then ask Harness to “Install TritonAI Dictation.” Harness downloads the verified installer and opens the app. After that, Dictation runs on its own, so you can quit Harness and keep dictating. When **Update available** appears, choose **Download and Install**. You can also choose **Check for updates** in Settings.
