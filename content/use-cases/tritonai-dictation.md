@@ -37,6 +37,12 @@ resourceLinks:
   - label: Explore TritonAI Harness
     href: /developer-apis/harness.html
     description: Harness installs and updates Dictation from a prompt. Dictation then runs on its own.
+  - label: Privacy Statement
+    href: /developer-apis/dictation-privacy.html
+    description: What the app records, what it sends to the Gateway, what stays on your computer and the permissions it uses.
+  - label: Terms of Use
+    href: /developer-apis/dictation-terms.html
+    description: Who may use the pilot, appropriate use and what to expect from pilot software.
 ---
 
 ## Why it was built

@@ -1,0 +1,192 @@
+---
+title: TritonAI Dictation Privacy Statement
+path: /developer-apis/dictation-privacy.html
+description: What TritonAI Dictation records, what it sends to the TritonAI Gateway, what it keeps on your computer, and the permissions it uses.
+eyebrow: Build with TritonAI
+lastReviewed: 2026-12-12
+audiences: [staff, faculty, researchers]
+owner: TritonAI
+source: "TritonAI Dictation pilot source code and public setup instructions reviewed December 12, 2026; TritonAI Harness Privacy Statement for Gateway handling"
+canonicalUrl: /developer-apis/dictation-privacy.html
+relatedSlides: [platform-architecture]
+landingHub: true
+bannerImage: /_images/hero-abstract/build.webp
+bannerPosition: center
+bannerMode: abstract
+---
+
+<section class="hub-section hub-section-intro" aria-labelledby="dictation-privacy-intro-heading">
+<div class="row hub-split hub-split-align-center">
+<div class="col-md-8 hub-split-copy">
+<p class="home-kicker">Pilot desktop app · Mac and Windows</p>
+<h2 id="dictation-privacy-intro-heading">Privacy in TritonAI Dictation</h2>
+<nav class="build-links" aria-label="Privacy topics">
+<a href="#dictation-sent-heading">What is sent</a>
+<a href="#dictation-local-heading">What stays local</a>
+<a href="#dictation-access-heading">Permissions</a>
+<a href="#dictation-data-heading">Data limits</a>
+<a href="#dictation-choices-heading">Your choices</a>
+</nav>
+<p class="hub-lede">TritonAI Dictation turns your speech into text. It records only while you dictate, sends the recording to the TritonAI Gateway for a UC-hosted model to transcribe, and keeps no history of what you said.</p>
+<p>This statement describes how the pilot app works today. It will be updated when the app changes. See the <a href="/developer-apis/dictation-terms.html">Terms of Use</a> for the conditions of the pilot.</p>
+</div>
+<div class="col-md-4">
+<aside class="hub-note-card">
+<strong>In short</strong>
+<span>No transcript history. No analytics or advertising. Audio goes only to the TritonAI Gateway, and only after you stop a dictation.</span>
+</aside>
+</div>
+</div>
+</section>
+
+<section class="hub-section hub-section-sand hub-full-bleed" aria-labelledby="dictation-sent-heading">
+<div class="container">
+<div class="hub-heading">
+<p class="home-kicker">Network</p>
+<h2 id="dictation-sent-heading">What the app sends</h2>
+<p>Dictation connects to the TritonAI Gateway at <code>tritonai-api.ucsd.edu</code> and, for update checks and downloads, to GitHub. The app's own code contains no analytics, advertising or crash-reporting services.</p>
+</div>
+<div class="row hub-action-grid">
+<div class="col-md-4">
+<article class="panel panel-default hub-action-card">
+<span class="glyphicon glyphicon-volume-up" aria-hidden="true"></span>
+<h3>Your recording</h3>
+<p>When you stop a dictation, the app sends the audio clip to a UC-hosted speech-to-text model through the Gateway. Recording is capped at 60 seconds, and a clip that reaches the cap asks you to confirm first. Canceling before you stop sends no audio. Canceling after you stop cannot recall a clip that was already sent.</p>
+</article>
+</div>
+<div class="col-md-4">
+<article class="panel panel-default hub-action-card">
+<span class="glyphicon glyphicon-pencil" aria-hidden="true"></span>
+<h3>The transcript, for cleanup</h3>
+<p>AI cleanup is on by default for dictation you start in the app window. Dictation started with the keyboard shortcut skips cleanup unless you turn off Skip AI cleanup when using the shortcut in Settings. When cleanup runs, the app sends the transcript text with a fixed instruction to a second UC-hosted model to add capitalization and punctuation. Turn AI cleanup off and the text is not sent again.</p>
+</article>
+</div>
+<div class="col-md-4">
+<article class="panel panel-default hub-action-card">
+<span class="glyphicon glyphicon-refresh" aria-hidden="true"></span>
+<h3>Update checks</h3>
+<p>The app reads a public release file on GitHub when it starts, once a day while it runs, and when you choose Check for updates. The request carries no key, audio, text, settings or device identifier. If you choose Download and Install (version 0.3.8 and later), the app downloads the new version from GitHub and verifies it before installing. That download carries none of those either. As with any web request, GitHub receives your network address.</p>
+</article>
+</div>
+</div>
+<p>Before it sends anything, the app checks its connection and the UC-hosted routes: when it starts, when you connect, and each time you begin recording. These checks carry your Gateway key but no audio or text. One of them reads the Gateway's public model list without a key. Requests that carry your recording or transcript include your key so the Gateway can check your access.</p>
+<p>Requests use encrypted HTTPS. Redirects and automatic fallback to other models are turned off. If the app cannot verify the UC-hosted speech route, it does not send your recording. If it cannot verify the cleanup route, it keeps the original transcript and skips cleanup.</p>
+<h3 id="dictation-gateway-heading">After the Gateway receives a request</h3>
+<p>The app cannot see how a request is handled after the Gateway receives it. Gateway handling is described in the <a href="/developer-apis/harness-privacy.html#transit-heading">TritonAI Harness Privacy Statement</a>. That statement says UC-hosted models on campus infrastructure process requests with zero data retention and no model training, and that the Gateway logs request timestamps, model identifiers, token counts and account identifiers to monitor availability, manage quotas and apply recharge billing where applicable.</p>
+</div>
+</section>
+
+<section class="hub-section" aria-labelledby="dictation-local-heading">
+<div class="hub-heading">
+<p class="home-kicker">Local storage</p>
+<h2 id="dictation-local-heading">What stays on your computer</h2>
+</div>
+<div class="row hub-number-grid hub-number-grid-light">
+<div class="col-sm-6 col-md-3"><article><span>01</span><h3>Recordings</h3><p>Audio is held in memory while you dictate and while it is transcribed. The app does not save recordings to disk. If a clip reaches the one-minute cap or a send fails, the app holds it for up to 60 seconds while you decide, then discards it. Retry sends the clip again. A microphone check measures the level on your computer and is not kept or sent.</p></article></div>
+<div class="col-sm-6 col-md-3"><article><span>02</span><h3>Transcripts</h3><p>The app keeps no transcript history. A finished result stays in the app for up to two minutes and is cleared when you choose Clear or close the window.</p></article></div>
+<div class="col-sm-6 col-md-3"><article><span>03</span><h3>Settings</h3><p>Your shortcut, option choices and connection choice are saved in the app's settings folder. These files hold no audio, transcript text or microphone names.</p></article></div>
+<div class="col-sm-6 col-md-3"><article><span>04</span><h3>Gateway key</h3><p>A key you enter is stored in the macOS Keychain or Windows Credential Manager. On a Mac the app can instead read an existing campus key file that only your account can open. On a new Mac installation, if that file exists, Dictation uses it automatically the first time it opens. It does not copy or change that file.</p></article></div>
+</div>
+<p>Text that Dictation inserts into another application, or that you copy, becomes part of that application or your clipboard. From then on it is covered by that application's own storage and sharing, not by Dictation.</p>
+<p>Two other things are written to your computer. The system web view that draws the app window keeps its own working files. The app does not store audio or transcript text in them. When the app is updated, the installer keeps a copy of the previous version in a backup folder beside the app. It is not removed automatically.</p>
+</section>
+
+<section class="hub-section hub-section-cool" aria-labelledby="dictation-access-heading">
+<div class="hub-heading">
+<p class="home-kicker">Permissions</p>
+<h2 id="dictation-access-heading">What the app can access</h2>
+<p>Dictation asks for the system permissions it needs and uses each one for a single purpose.</p>
+</div>
+<div class="row hub-action-grid">
+<div class="col-sm-6 col-md-3">
+<article class="panel panel-default hub-action-card">
+<span class="glyphicon glyphicon-record" aria-hidden="true"></span>
+<h3>Microphone</h3>
+<p>Used only while you dictate or run a microphone check. The app follows your system's default input and does not listen at other times.</p>
+</article>
+</div>
+<div class="col-sm-6 col-md-3">
+<article class="panel panel-default hub-action-card">
+<span class="glyphicon glyphicon-edit" aria-hidden="true"></span>
+<h3>Text fields</h3>
+<p>Insertion at the cursor is on by default. On a Mac it works only after you allow Accessibility access. When it is on, the app uses macOS Accessibility or Windows UI Automation to find the field you are in, check that it can be edited, and insert your text. It reads where the cursor is and whether text is selected, not the text already in the field. It skips password and read-only fields.</p>
+</article>
+</div>
+<div class="col-sm-6 col-md-3">
+<article class="panel panel-default hub-action-card">
+<span class="glyphicon glyphicon-hand-up" aria-hidden="true"></span>
+<h3>Keyboard shortcut</h3>
+<p>The app watches for the shortcut you chose and, while you dictate from another app, for Escape so you can cancel. On a Mac it also checks which modifier keys (Option, Command, Control, Shift, Fn) are held and counts key presses, so it can cancel when you start typing. On Windows it checks whether a modifier key or mouse button is held, and when the last keyboard or mouse input happened, to avoid inserting into the wrong place. It does not see or record which other keys you type. The one exception is the key you press in Settings when you choose a new shortcut.</p>
+</article>
+</div>
+<div class="col-sm-6 col-md-3">
+<article class="panel panel-default hub-action-card">
+<span class="glyphicon glyphicon-duplicate" aria-hidden="true"></span>
+<h3>Clipboard</h3>
+<p>Copy text puts the transcript on your clipboard when you ask. On a Mac, some applications receive text through a brief paste. To do that the app holds a copy of your current clipboard in memory, pastes the transcript, and puts your clipboard back within about half a second unless something else has changed it. It does not paste when the clipboard holds an item marked confidential. On Windows, insertion does not use the clipboard.</p>
+</article>
+</div>
+</div>
+</section>
+
+<section class="hub-section" aria-labelledby="dictation-data-heading">
+<div class="hub-heading">
+<p class="home-kicker">Data limits</p>
+<h2 id="dictation-data-heading">What you may dictate</h2>
+</div>
+<div class="row hub-action-grid">
+<div class="col-md-6">
+<article class="panel panel-default hub-action-card">
+<span class="glyphicon glyphicon-lock" aria-hidden="true"></span>
+<h3>Follow your Gateway approval</h3>
+<p>Dictate only information your Gateway approval covers. Standard Gateway access covers UC Protection Levels 1 through 3. Do not dictate Protection Level 4 data. See the <a href="/about/trust-architecture.html#protection-levels">data requirements</a>.</p>
+</article>
+</div>
+<div class="col-md-6">
+<article class="panel panel-default hub-action-card">
+<span class="glyphicon glyphicon-user" aria-hidden="true"></span>
+<h3>Other people's voices</h3>
+<p>The microphone picks up anyone speaking nearby while you hold the shortcut. Dictate your own words, and do not use Dictation to record meetings, calls or other people.</p>
+</article>
+</div>
+</div>
+</section>
+
+<section class="hub-section hub-section-slate hub-full-bleed" aria-labelledby="dictation-choices-heading">
+<div class="container">
+<div class="row hub-split hub-split-align-center">
+<div class="col-md-8 hub-split-copy">
+<p class="home-kicker">User control</p>
+<h2 id="dictation-choices-heading">Your choices</h2>
+<ul>
+<li>Press Escape to cancel a recording before any audio is sent.</li>
+<li>Choose Clear to remove a transcript from the app right away.</li>
+<li>Turn off AI cleanup to keep every transcript from going to the second model.</li>
+<li>Turn off insertion at the cursor or the shortcut in Settings.</li>
+<li>Choose Disconnect in Settings to remove the key Dictation is using, if you entered it, from the Keychain or Credential Manager. Do this before removing the app. A campus key file is left as it is.</li>
+<li>Remove microphone or Accessibility access for TritonAI Dictation in your system settings at any time.</li>
+</ul>
+</div>
+<div class="col-md-4">
+<aside class="hub-quote-card deletion-quote-card">
+<span class="glyphicon glyphicon-time" aria-hidden="true"></span>
+<h3>Last updated</h3>
+<p>December 12, 2026. This statement changes when the app does. The date here shows the latest revision.</p>
+</aside>
+</div>
+</div>
+</div>
+</section>
+
+<section class="hub-section hub-subscribe" aria-labelledby="dictation-privacy-contact-heading">
+<div class="row hub-split hub-split-align-center">
+<div class="col-md-8">
+<p class="home-kicker">Contact</p>
+<h2 id="dictation-privacy-contact-heading">Questions about privacy and data use</h2>
+<p>For questions about how TritonAI Dictation handles data, contact the TritonAI team. UC San Diego's <a href="https://adminrecords.ucsd.edu/ppm/docs/135-5.HTML">Electronic Communications Privacy and Confidentiality Policy</a> also applies.</p>
+</div>
+<div class="col-md-4 hub-subscribe-action">
+<a class="btn btn-primary btn-lg" href="mailto:tritonai@ucsd.edu?subject=TritonAI%20Dictation%20privacy">Email TritonAI team</a>
+</div>
+</div>
+</section>

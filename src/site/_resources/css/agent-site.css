@@ -7395,3 +7395,11 @@ main#main-content .home-visual-gateway li .glyphicon { top: 2px; margin-right: 7
   main#main-content .home-visual-app { margin-top: 8px; }
   main#main-content .home-visual-app::after { height: 13px; }
 }
+
+/* Terms and other long-form policy text keep a readable line length. */
+main#main-content.build-guide .legal-text > h2,
+main#main-content.build-guide .legal-text > p,
+main#main-content.build-guide .legal-text > ul { max-width: 78ch; }
+main#main-content.build-guide .legal-text-body > h2 { margin-top: 28px; font-size: 28px; }
+main#main-content.build-guide .legal-text-body > h2:first-child { margin-top: 0; }
+main#main-content.build-guide .legal-text > .hub-lede { max-width: 72ch; }
