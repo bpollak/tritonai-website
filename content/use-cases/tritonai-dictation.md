@@ -79,6 +79,7 @@ Open **Settings**. Choose a section on the left, or use the menu at the top if y
 
 - **Dictation** lets you choose a key and decide whether to hold it down or press it twice. Turn on **Insert at the cursor in other apps** to put text where you are typing. Turn it off to review your words in Dictation and copy them yourself.
 - **Writing style** shows a sample sentence as you change each option. **Remove filler words** drops sounds like “um.” **Remove false starts** changes “we should, we should go” to “we should go.” The preview uses an example on your device and leaves your microphone off.
+- **App formatting** lets you choose a different writing style for each supported app.
 - **Vocabulary** lets you teach Dictation how to spell names and phrases.
 - **Text shortcuts** lets you save a message and insert it by saying a few words.
 - **Voice commands** lets you speak punctuation and line breaks. Turn on **Use commands** and say “Ready dictation question mark” to write “Ready?”
@@ -88,6 +89,16 @@ Open **Settings**. Choose a section on the left, or use the menu at the top if y
 In **Writing style**, choose **Email** for a blank line after a greeting, **Chat** to drop the last period in a short message or **Document** to add a capital letter and a final period to a simple sentence. **Automatic by app** matches the app where you use the shortcut, such as Outlook, Teams or Word. For webmail, choose **Email** yourself.
 
 Choose **Save settings** once to keep your changes across sections. **Cancel** discards them.
+
+**Start Dictation when you sign in**
+
+Open **Settings → Setup**, turn on **Launch at login** and choose **Save settings**. The next time you sign in, look for Dictation in the Mac menu bar or Windows system tray. It checks for updates and checks your saved connection if you have one. It leaves the microphone off. Turn the switch off and save again to stop automatic startup.
+
+**Choose a format for one app**
+
+In **Settings → App formatting**, choose an app, then a format. For example, choose **Chat** for Teams and **Email** for Outlook. Check the example and choose **Save settings**. Use your dictation shortcut with **Insert at the cursor in other apps** turned on. A browser choice applies to every tab.
+
+Choose **No extra formatting** to skip formatting in one app. Choose **Use writing style** and save to remove the exception. Apps without an exception follow the choice in **Writing style**.
 
 **Use a saved message**
 
@@ -114,6 +125,7 @@ Choose **Vocabulary** on the main screen or in **Settings**. Under **When you se
 - Audio is held in memory while you speak. The limit is one minute unless you choose five minutes. A recording that reaches the cap asks for confirmation before it is sent.
 - Speech goes to a UC-hosted speech-to-text model through the TritonAI Gateway. Cloud fallback is turned off.
 - **Start dictation** has AI cleanup on by default. The shortcut skips it by default. Dictation skips a second request for text with punctuation or numbers. For plain, unpunctuated speech, a second UC-hosted model can approve an initial capital and a final period. Dictation applies those changes on your device.
+- **App formatting** lets you choose a different writing style for each supported app.
 - **Vocabulary** lets you save up to 50 phrases on this device. Dictation applies your spellings after transcription and any cleanup, even when you use the shortcut. It never sends the list to the Gateway.
 - Dictation saves text shortcuts in plain text on this device. It applies shortcuts and spoken corrections locally. It does not send your list of shortcuts or saved messages to the Gateway.
 - The app keeps no transcript history. A finished result clears after two minutes.

@@ -89,7 +89,9 @@ bannerMode: abstract
 </div>
 <p>After transcription and any AI cleanup, Dictation applies spellings, spoken corrections and text shortcuts on this device. It never sends your vocabulary list, shortcut list or saved messages to the Gateway. Words you speak can still be part of the audio and transcript sent for processing. Avoid saving sensitive information in your vocabulary or text shortcuts.</p>
 <p>Text that Dictation inserts into another application, or that you copy, becomes part of that application or your clipboard. From then on it is covered by that application's own storage and sharing, not by Dictation.</p>
-<p>Two other things are written to your computer. The system web view that draws the app window keeps its own working files. The app does not store audio or transcript text in them. When the app is updated, the installer keeps a copy of the previous version in a backup folder beside the app. It is not removed automatically.</p>
+<p>Launch at login is off by default. If you turn it on, Dictation adds a startup entry to your computer account. When you sign in, Dictation checks for updates and checks your saved Gateway connection if you have one. Starting the app does not start recording.</p>
+<p>With cursor insertion on, automatic formatting and custom app formats use the identity of the app where you start the shortcut. Dictation matches it on this device without reading the document, window title or website address for formatting. It saves only the app and format choices you make. It does not keep a history of the apps you use or send their names or your formatting choices to the Gateway.</p>
+<p>The system web view that draws the app window keeps its own working files. The app does not store audio or transcript text in them. When the app is updated, the installer keeps a copy of the previous version in a backup folder beside the app. It is not removed automatically.</p>
 </section>
 
 <section class="hub-section hub-section-cool" aria-labelledby="dictation-access-heading">
@@ -164,6 +166,8 @@ bannerMode: abstract
 <li>Choose Clear to remove a transcript from the app right away.</li>
 <li>Turn off AI cleanup to keep every transcript from going to the second model.</li>
 <li>To delete a saved spelling, open Vocabulary, choose Remove next to the phrase, then choose Save settings.</li>
+<li>To remove a custom format, open Settings, choose App formatting, select the app, choose Use writing style and select Save settings.</li>
+<li>To remove the startup entry, open Settings, choose Setup, turn off Launch at login and select Save settings. Do this before removing the app.</li>
 <li>To delete a saved message, open Settings, choose Text shortcuts, select Remove next to the message and choose Save settings.</li>
 <li>Turn off insertion at the cursor or the shortcut in Settings.</li>
 <li>Open Settings, choose Setup and select Disconnect to remove the key Dictation is using, if you entered it, from the Keychain or Credential Manager. Do this before removing the app. A campus key file is left as it is.</li>

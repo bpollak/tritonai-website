@@ -27,6 +27,16 @@ bannerMode: abstract
 </section>
 
 <!-- DICTATION_RELEASES -->
+<section class="hub-section legal-text legal-text-body" aria-labelledby="dictation-0-3-21">
+<p class="home-kicker">Version 0.3.21 · December 13, 2026</p>
+<h2 id="dictation-0-3-21">Launch at login and formatting for each app</h2>
+<ul>
+<li>In Settings, choose Setup and turn on Launch at login to have Dictation ready when you sign in. It starts in the menu bar on Mac or the system tray on Windows. Your microphone stays off until you start dictating or test it.</li>
+<li>In Settings, choose App formatting to give an app its own style. For example, use Email in Outlook and Chat in Teams. Preview the result, then choose Save settings. A browser choice applies to every tab.</li>
+<li>Choose Use writing style to remove an app’s custom format. Your existing settings stay the same until you change them.</li>
+</ul>
+</section>
+
 <section class="hub-section legal-text legal-text-body" aria-labelledby="dictation-0-3-20">
 <p class="home-kicker">Version 0.3.20 · December 13, 2026</p>
 <h2 id="dictation-0-3-20">Text shortcuts, spoken corrections and longer recordings</h2>
