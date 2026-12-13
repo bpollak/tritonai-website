@@ -29,33 +29,21 @@ bannerMode: abstract
 <a href="/about/trust-architecture.html#protection-levels">Data requirements</a>
 </nav>
 </div>
-<ol class="task-flow" aria-label="How a request reaches a model">
-<li><svg viewBox="0 0 64 64" width="60" height="60" fill="none" stroke="#182b49" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M5 14h20l6 6h28v32H5z" fill="#8bd7ed"/><path d="M16 10h30l6 6v25H16z" fill="white"/><path d="M24 18h14m-14 6h20"/><path d="M5 29h54l-5 23H10z" fill="#ffcd00"/></svg><strong>Harness or app</strong></li>
-<li><svg viewBox="0 0 64 64" width="60" height="60" fill="none" stroke="#182b49" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true" focusable="false"><circle cx="23" cy="28" r="15" fill="#ffcd00"/><path fill="#ffcd00" d="M34 32l21 20h6V41L40 21"/><circle cx="19" cy="24" r="5" fill="#182b49"/><path d="M47 39l4-4m2 10l4-4"/></svg><strong>Gateway</strong></li>
-<li><svg viewBox="0 0 64 64" width="60" height="60" fill="none" stroke="#182b49" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M7 43l25 13 25-13-25-13z" fill="#007399"/><path d="M7 32l25 13 25-13-25-13z" fill="#8bd7ed"/><path d="M7 21l25 13 25-13L32 8z" fill="white"/><circle cx="32" cy="21" r="4" fill="#ffcd00"/></svg><strong>Approved model</strong></li>
+<figure class="panel panel-primary process-panel" aria-labelledby="build-flow-title">
+<figcaption class="panel-heading" id="build-flow-title">How a request reaches a model</figcaption>
+<ol class="list-group process-steps">
+<li class="list-group-item"><span class="process-step-icon"><span class="glyphicon glyphicon-folder-open" aria-hidden="true"></span></span><div class="process-step-copy"><strong>Harness or app</strong><span>Send a request from TritonAI Harness or your own code.</span></div></li>
+<li class="list-group-item"><span class="process-step-icon"><span class="glyphicon glyphicon-lock" aria-hidden="true"></span></span><div class="process-step-copy"><strong>Gateway</strong><span>Your key controls model access and limits.</span></div></li>
+<li class="list-group-item"><span class="process-step-icon"><span class="glyphicon glyphicon-ok" aria-hidden="true"></span></span><div class="process-step-copy"><strong>Approved model</strong><span>A UC-hosted or enterprise cloud model returns the result.</span></div></li>
 </ol>
+</figure>
 </section>
 <section class="hub-section hub-section-cool" id="builder-entry-points" aria-labelledby="builder-routes-heading">
 <h2 id="builder-routes-heading">Choose a starting point</h2>
-<div class="build-paths">
-<article class="builder-track-card">
-<span class="glyphicon glyphicon-folder-open" aria-hidden="true"></span>
-<h3>Compare files in Harness</h3>
-<p>Review the changes between drafts and decide which edits to keep.</p>
-<a href="/developer-apis/harness.html">Explore TritonAI Harness</a>
-</article>
-<article class="builder-track-card">
-<span class="glyphicon glyphicon-console" aria-hidden="true"></span>
-<h3>Connect an application</h3>
-<p>Call an approved model from your code or another client.</p>
-<a href="/developer-apis/start.html#other-clients">See API setup</a>
-</article>
-<article class="builder-track-card">
-<span class="glyphicon glyphicon-transfer" aria-hidden="true"></span>
-<h3>Automate a process</h3>
-<p>Schedule a report in n8n. Request separate access for the workflow.</p>
-<a href="/developer-apis/start.html#n8n">Request n8n access</a>
-</article>
+<div class="row build-paths">
+<div class="col-md-4"><article class="panel panel-default build-path-card builder-track-card"><div class="panel-body"><span class="build-path-icon"><span class="glyphicon glyphicon-folder-open" aria-hidden="true"></span></span><h3>Compare files in Harness</h3><p>Review the changes between drafts and decide which edits to keep.</p></div><div class="panel-footer"><a href="/developer-apis/harness.html">Explore TritonAI Harness<span class="glyphicon glyphicon-chevron-right" aria-hidden="true"></span></a></div></article></div>
+<div class="col-md-4"><article class="panel panel-default build-path-card builder-track-card"><div class="panel-body"><span class="build-path-icon"><span class="glyphicon glyphicon-console" aria-hidden="true"></span></span><h3>Connect an application</h3><p>Call an approved model from your code or another client.</p></div><div class="panel-footer"><a href="/developer-apis/start.html#other-clients">See API setup<span class="glyphicon glyphicon-chevron-right" aria-hidden="true"></span></a></div></article></div>
+<div class="col-md-4"><article class="panel panel-default build-path-card builder-track-card"><div class="panel-body"><span class="build-path-icon"><span class="glyphicon glyphicon-transfer" aria-hidden="true"></span></span><h3>Automate a process</h3><p>Schedule a report in n8n. Request separate access for the workflow.</p></div><div class="panel-footer"><a href="/developer-apis/start.html#n8n">Request n8n access<span class="glyphicon glyphicon-chevron-right" aria-hidden="true"></span></a></div></article></div>
 </div>
 <nav class="build-links" aria-label="Getting started">
 <a href="/developer-apis/start.html">Setup guide</a>
@@ -170,11 +158,17 @@ bannerMode: abstract
 <h2 id="workflow-automation-heading">Automate repeatable work with n8n</h2>
 <p>Use a schedule, webhook, email or file event to start a workflow. Model calls use your Gateway key. Start in Harness if the steps change each time.</p>
 <h3 id="n8n-fits-heading">Example workflows</h3>
-<ul class="workflow-lines">
-<li><strong>Weekly report</strong><span>Load an export</span><span>Format the report</span><span>Send on schedule</span></li>
-<li><strong>Intake routing</strong><span>Read a request</span><span>Check for gaps</span><span>Route to a team</span></li>
-<li><strong>PDF extraction</strong><span>Read approved fields</span><span>Update a tracker</span><span>Flag exceptions</span></li>
-</ul>
+<div class="table-responsive workflow-table-wrap">
+<table class="table table-striped workflow-table">
+<caption class="sr-only">Example n8n workflows and the three steps in each</caption>
+<thead><tr><th scope="col">Workflow</th><th scope="col">Step 1</th><th scope="col">Step 2</th><th scope="col">Step 3</th></tr></thead>
+<tbody>
+<tr><th scope="row">Weekly report</th><td>Load an export</td><td>Format the report</td><td>Send on schedule</td></tr>
+<tr><th scope="row">Intake routing</th><td>Read a request</td><td>Check for gaps</td><td>Route to a team</td></tr>
+<tr><th scope="row">PDF extraction</th><td>Read approved fields</td><td>Update a tracker</td><td>Flag exceptions</td></tr>
+</tbody>
+</table>
+</div>
 </section>
 
 <section class="hub-section hub-section-sand hub-full-bleed" id="built-on-tritonai" aria-labelledby="built-on-heading">

@@ -32,11 +32,14 @@ bannerMode: abstract
 <a href="#privacy-callout-heading">Data requirements</a>
 </nav>
 </div>
-<ol class="task-flow" aria-label="A task in Harness">
-<li><svg viewBox="0 0 64 64" width="60" height="60" fill="none" stroke="#182b49" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M5 14h20l6 6h28v32H5z" fill="#8bd7ed"/><path d="M16 10h30l6 6v25H16z" fill="white"/><path d="M24 18h14m-14 6h20"/><path d="M5 29h54l-5 23H10z" fill="#ffcd00"/></svg><strong>Your files</strong></li>
-<li><svg viewBox="0 0 64 64" width="60" height="60" fill="none" stroke="#182b49" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M13 5h26l13 13v41H13z" fill="white"/><path d="M39 5v13h13M22 27h21M22 35h21M22 43h13"/></svg><strong>Harness draft</strong></li>
-<li><svg viewBox="0 0 64 64" width="60" height="60" fill="none" stroke="#182b49" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true" focusable="false"><circle cx="32" cy="32" r="24" fill="#8bd7ed"/><path d="M19 33l9 9 17-20" stroke-width="5"/></svg><strong>Your review</strong></li>
+<figure class="panel panel-primary process-panel" aria-labelledby="harness-flow-title">
+<figcaption class="panel-heading" id="harness-flow-title">How a task works in Harness</figcaption>
+<ol class="list-group process-steps">
+<li class="list-group-item"><span class="process-step-icon"><span class="glyphicon glyphicon-folder-open" aria-hidden="true"></span></span><div class="process-step-copy"><strong>Your files</strong><span>Choose a project folder on your computer.</span></div></li>
+<li class="list-group-item"><span class="process-step-icon"><span class="glyphicon glyphicon-file" aria-hidden="true"></span></span><div class="process-step-copy"><strong>Harness draft</strong><span>A campus model drafts the result.</span></div></li>
+<li class="list-group-item"><span class="process-step-icon"><span class="glyphicon glyphicon-ok" aria-hidden="true"></span></span><div class="process-step-copy"><strong>Your review</strong><span>Review each change before you keep it.</span></div></li>
 </ol>
+</figure>
 </section>
 
 <section class="hub-section hub-section-cool build-demo" id="harness-in-action" aria-labelledby="harness-in-action-heading">
@@ -70,10 +73,10 @@ Your browser does not support embedded video.
 
 <section class="hub-section" aria-labelledby="audiences-heading">
 <h2 id="audiences-heading">Try a task in Harness</h2>
-<div class="build-paths">
-<article><h3>Prepare for a meeting</h3><p>Turn an agenda and notes into a brief with decisions and open questions.</p><a href="/developer-apis/citizen-developer.html#practice-meeting">Draft a brief</a></article>
-<article><h3>Summarize feedback</h3><p>Find common themes in a spreadsheet and verify the totals against the source.</p><a href="/developer-apis/citizen-developer.html#practice-feedback">Analyze a workshop</a></article>
-<article><h3>Review code</h3><p>Ask for a specific finding and check it with a test before accepting a fix.</p><a href="/developer-apis/citizen-developer.html#practice-code-review">Try a code review</a></article>
+<div class="row build-paths">
+<div class="col-md-4"><article class="panel panel-default build-path-card"><div class="panel-body"><span class="build-path-icon"><span class="glyphicon glyphicon-calendar" aria-hidden="true"></span></span><h3>Prepare for a meeting</h3><p>Turn an agenda and notes into a brief with decisions and open questions.</p></div><div class="panel-footer"><a href="/developer-apis/citizen-developer.html#practice-meeting">Draft a brief<span class="glyphicon glyphicon-chevron-right" aria-hidden="true"></span></a></div></article></div>
+<div class="col-md-4"><article class="panel panel-default build-path-card"><div class="panel-body"><span class="build-path-icon"><span class="glyphicon glyphicon-stats" aria-hidden="true"></span></span><h3>Summarize feedback</h3><p>Find common themes in a spreadsheet and verify the totals against the source.</p></div><div class="panel-footer"><a href="/developer-apis/citizen-developer.html#practice-feedback">Analyze a workshop<span class="glyphicon glyphicon-chevron-right" aria-hidden="true"></span></a></div></article></div>
+<div class="col-md-4"><article class="panel panel-default build-path-card"><div class="panel-body"><span class="build-path-icon"><span class="glyphicon glyphicon-console" aria-hidden="true"></span></span><h3>Review code</h3><p>Ask for a specific finding and check it with a test before accepting a fix.</p></div><div class="panel-footer"><a href="/developer-apis/citizen-developer.html#practice-code-review">Try a code review<span class="glyphicon glyphicon-chevron-right" aria-hidden="true"></span></a></div></article></div>
 </div>
 <div class="build-links"><a href="/developer-apis/index.html#tritonai-harness">Compare Gateway clients</a><a href="/developer-apis/citizen-developer.html">Plan your first project</a></div>
 </section>
@@ -475,6 +478,7 @@ Data classification
 </section>
 </section>
 
+<div class="hub-section harness-task-runs">
 <figure class="build-architecture" aria-describedby="harness-architecture-caption">
 <p class="build-architecture-label">How a task runs</p>
 <ol class="build-architecture-flow">
@@ -484,6 +488,7 @@ Data classification
 </ol>
 <figcaption id="harness-architecture-caption">TritonAI Harness isolates credentials and runs within your local workspace under your supervision.</figcaption>
 </figure>
+</div>
 <section class="hub-section harness-explainer" id="how-the-harness-works" aria-labelledby="harness-components-heading">
 <div class="harness-components-heading"><div class="hub-heading"><h2 id="harness-components-heading">How the Harness works</h2><p>These capabilities connect your request to the work in your workspace.</p><p><strong>Diagram key:</strong> The circled <strong>M</strong> represents the AI model.</p></div></div>
 <div class="harness-component-grid">

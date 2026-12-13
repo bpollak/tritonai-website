@@ -58,7 +58,7 @@ relatedSlides: [uc-san-diego-ai-strategy-2026, citizen-developer-ecosystem, plat
 <section class="hub-section hub-section-dark hub-full-bleed" aria-labelledby="ecosystem-heading">
 <div class="container"><div class="row hub-split hub-split-align-center">
 <div class="col-md-6 hub-split-copy"><p class="home-kicker">TritonAI LLM Gateway</p><h2 id="ecosystem-heading">Connect an application to campus models</h2><p>Use the Gateway to send a request from your code or a workflow. Your key determines which models you can use. Check access and costs before you begin.</p><div class="home-feature-actions"><a class="btn btn-primary" href="/developer-apis/start.html#other-clients">Set up API access</a><a class="btn btn-default" href="/developer-apis/index.html#what-it-costs">Check costs</a></div></div>
-<div class="col-md-6"><ol class="hub-path-list"><li><strong>Choose a model</strong><span>Match the task to an approved model and hosting option.</span></li><li><strong>Test a request</strong><span>Use sample data and check the result against a known answer.</span></li><li><strong>Plan for use</strong><span>Identify who reviews the output and who supports the workflow.</span></li></ol></div>
+<div class="col-md-6"><ol class="hub-path-list hub-path-list-steps"><li><strong>Choose a model</strong><span>Match the task to an approved model and hosting option.</span></li><li><strong>Test a request</strong><span>Use sample data and check the result against a known answer.</span></li><li><strong>Plan for use</strong><span>Identify who reviews the output and who supports the workflow.</span></li></ol></div>
 </div></div>
 </section>
 <!-- END_AGENT_SECTION -->

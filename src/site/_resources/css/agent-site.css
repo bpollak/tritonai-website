@@ -6655,33 +6655,20 @@ main#main-content.build-guide .build-actions .btn {
   padding: 12px 18px;
   font-size: 16px;
 }
-main#main-content.build-guide .build-links a,
-main#main-content.build-guide .build-paths a {
+main#main-content.build-guide .build-links a {
   display: inline-flex;
   align-items: center;
+  justify-content: center;
+  min-width: 44px;
   min-height: 44px;
-  font-weight: bold;
+  font-size: 15px;
+  font-weight: 500;
   text-decoration: underline;
-  text-underline-offset: 3px;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 4px;
 }
-main#main-content.build-guide .build-paths {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 18px;
-  margin-block: 20px 6px;
-}
-main#main-content.build-guide .build-paths article {
-  display: flex;
-  flex-direction: column;
-  border: 1px solid #c6d8e1;
-  border-top: 5px solid #007b79;
-  background: white;
-  padding: 22px 22px 10px;
-}
-main#main-content.build-guide .build-paths article:first-child { border-top-color: #ffcd00; }
-main#main-content.build-guide .build-paths .glyphicon { color: #00629b; font-size: 24px; }
-main#main-content.build-guide .build-paths h3 { font-size: 24px; margin: 12px 0; }
-main#main-content.build-guide .build-paths a { margin-top: auto; }
+main#main-content.build-guide .build-links a:hover,
+main#main-content.build-guide .build-links a:focus { text-decoration-thickness: 2px; }
 main#main-content.build-guide .gateway-usage-details .table-responsive:focus-visible {
   outline: 3px solid #00629b;
   outline-offset: 3px;
@@ -6691,12 +6678,6 @@ main#main-content.build-guide .build-demo .hub-heading { margin-bottom: 18px; }
 main#main-content.build-guide [id] { scroll-margin-top: 18px; }
 main#main-content.build-guide .skills-entry { padding: 16px; gap: 12px; }
 main#main-content.build-guide .skills-entry-meta { margin-top: 4px; }
-@media (max-width: 991px) {
-  main#main-content.build-guide .build-paths { grid-template-columns: 1fr; gap: 12px; }
-  main#main-content.build-guide .build-paths article { padding: 14px 16px 6px; }
-  main#main-content.build-guide .build-paths h3 { margin: 4px 0 8px; }
-  main#main-content.build-guide .build-paths .glyphicon { display: none; }
-}
 @media (max-width: 767px) {
   main#main-content.build-subpage .intro-banner .landing-hub-title,
   main#main-content.build-subpage .intro-banner .cr-item-container { padding-block: 18px; }
@@ -6707,59 +6688,18 @@ main#main-content.build-guide .skills-entry-meta { margin-top: 4px; }
   main#main-content.build-guide .build-links { column-gap: 18px; }
 }
 
-/* Inline Build guides. The illustration reads in document order at every width. */
+/* Inline Build guides. The process panel reads in document order at every width. */
 main#main-content.build-guide .illustrated-intro {
   display: grid;
   gap: 24px;
   align-items: center;
 }
 main#main-content.build-guide .intro-copy h2 { margin-top: 0; }
-main#main-content.build-guide .task-flow {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  list-style: none;
-  background: #142e50;
-  border-bottom: 5px solid #ffcd00;
-  color: white;
-  margin: 0;
-  padding: 30px 10px;
-}
-main#main-content.build-guide .task-flow li {
-  color: white;
-  text-align: center;
-  position: relative;
-  padding: 0 4px;
-  margin: 0;
-  font-size: 16px;
-  line-height: 1.3;
-}
-main#main-content.build-guide .task-flow svg { display: block; margin: 0 auto 14px; }
-main#main-content.build-guide .task-flow li + li::before {
-  content: "";
-  position: absolute;
-  top: 30px;
-  left: -17%;
-  width: 34%;
-  border-top: 2px solid #84d7eb;
-}
-main#main-content.build-guide .task-flow li + li::after {
-  content: "";
-  position: absolute;
-  left: calc(17% - 9px);
-  top: 26px;
-  width: 10px;
-  height: 10px;
-  border: solid #84d7eb;
-  border-width: 2px 2px 0 0;
-  transform: rotate(45deg);
-}
-main#main-content.build-guide .workflow-lines,
 main#main-content.build-guide .hosting-steps {
   padding: 0;
   margin: 12px 0;
   list-style: none;
 }
-main#main-content.build-guide .workflow-lines li,
 main#main-content.build-guide .hosting-steps .hosting-lane {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
@@ -6772,18 +6712,6 @@ main#main-content.build-guide .hosting-steps .hosting-lane {
   border-left: 5px solid #007a86;
   box-shadow: none;
   min-height: 0;
-}
-main#main-content.build-guide .workflow-lines span + span { position: relative; padding-left: 22px; }
-main#main-content.build-guide .workflow-lines span + span::before {
-  content: "";
-  position: absolute;
-  border: solid #00629b;
-  border-width: 2px 2px 0 0;
-  transform: rotate(45deg);
-  width: 9px;
-  height: 9px;
-  left: -4px;
-  top: .48em;
 }
 main#main-content.build-guide .hosting-steps { counter-reset: stage; }
 main#main-content.build-guide .hosting-steps .hosting-lane {
@@ -6844,14 +6772,6 @@ main#main-content.build-guide .exercise-grid p:last-child { margin-bottom: 0; }
 }
 @media (max-width: 767px) {
   main#main-content.build-guide .illustrated-intro { gap: 12px; }
-  main#main-content.build-guide .task-flow { padding: 16px 2px; }
-  main#main-content.build-guide .task-flow li { font-size: 14px; }
-  main#main-content.build-guide .task-flow svg { width: 44px; height: 44px; margin-bottom: 8px; }
-  main#main-content.build-guide .task-flow li + li::before { top: 22px; }
-  main#main-content.build-guide .task-flow li + li::after { top: 18px; }
-  main#main-content.build-guide .workflow-lines li { grid-template-columns: 1fr; gap: 6px; }
-  main#main-content.build-guide .workflow-lines span { padding-left: 22px; }
-  main#main-content.build-guide .workflow-lines span + span::before { left: 1px; transform: rotate(135deg); }
   main#main-content.build-guide .hosting-steps .hosting-lane { grid-template-columns: auto 1fr; gap: 6px 14px; }
   main#main-content.build-guide .hosting-steps .hosting-lane span { grid-column: 2; }
   main#main-content.build-guide .build-architecture { padding: 12px; }
@@ -6882,7 +6802,7 @@ main#main-content.build-guide .hub-number-grid article > span { font-size: 30px;
 main#main-content.build-guide .hub-number-grid h3 { margin: 8px 0; font-size: 21px; }
 main#main-content.build-guide .hub-number-grid p { margin-bottom: 0; }
 main#main-content.build-guide .gateway-usage-trend-heading { flex-wrap: wrap; gap: 10px; }
-main#main-content.build-guide .hub-section .hub-action-grid article:has(.plugin-logo) {
+main#main-content.build-guide .hub-section .hub-action-grid [data-harness-plugin] article {
   display: grid;
   align-content: start;
   align-items: center;
@@ -6893,6 +6813,13 @@ main#main-content.build-guide .hub-action-grid [data-harness-plugin] h3 { margin
 main#main-content.build-guide .hub-action-grid [data-harness-plugin] p { grid-column: 1 / -1; margin-bottom: 0; }
 main#main-content.build-guide .hub-action-card .plugin-logo { margin: 0; width: 30px; height: 30px; object-fit: contain; }
 main#main-content.build-guide .hub-action-card .plugin-logo-wordmark { width: 58px; }
+main#main-content.build-guide .hub-action-grid [data-harness-plugin] article > .glyphicon {
+  width: 30px;
+  margin: 0;
+  font-size: 26px;
+  line-height: 30px;
+  text-align: center;
+}
 main#main-content.build-guide .harness-component { padding: 16px; }
 main#main-content.build-guide .harness-component-visual { max-width: 230px; }
 main#main-content.build-guide .harness-example-steps li { padding: 10px; }
@@ -6951,4 +6878,306 @@ main#main-content.build-guide .harness-example-steps li { padding: 10px; }
   main#main-content #heroslider .herotextbg-dark-opaque { padding: 12px 16px; min-width: 344px; }
   main#main-content #heroslider .herotextbg-dark-opaque p { font-size: 15px; line-height: 1.3; margin-bottom: 8px; width: 100%; }
   main#main-content #heroslider [data-module="hero-homepage"] { padding: 9px 14px; font-size: 15px; line-height: 22px; min-height: 44px; }
+}
+
+/* Build guide visuals use Decorator components: a primary panel with a list
+   group for the process steps, default panels for the entry cards, and a
+   striped table for example workflows. */
+main#main-content.build-guide .process-panel {
+  margin: 0;
+  border: 1px solid #c6d8e1;
+  border-radius: 0;
+  background: #fff;
+  box-shadow: 0 10px 26px rgba(24, 43, 73, .1);
+}
+main#main-content.build-guide .process-panel > .panel-heading {
+  border: 0;
+  border-bottom: 4px solid #ffcd00;
+  border-radius: 0;
+  background: #182b49;
+  color: #fff;
+  padding: 13px 22px 11px;
+  font: 700 13px/1.4 Roboto, sans-serif;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+}
+main#main-content.build-guide .process-steps {
+  list-style: none;
+  margin: 0;
+  padding: 10px 0;
+}
+main#main-content.build-guide .process-steps > .list-group-item {
+  position: relative;
+  display: grid;
+  grid-template-columns: 44px minmax(0, 1fr);
+  gap: 16px;
+  align-items: start;
+  margin: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  padding: 12px 22px;
+}
+main#main-content.build-guide .process-steps > .list-group-item:not(:last-child)::after {
+  content: "";
+  position: absolute;
+  left: 43px;
+  top: 56px;
+  bottom: -12px;
+  width: 2px;
+  background: #b7cfdb;
+}
+main#main-content.build-guide .process-step-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: #00629b;
+  color: #fff;
+  font-size: 18px;
+}
+main#main-content.build-guide .process-step-icon .glyphicon { top: 0; }
+main#main-content.build-guide .process-steps > .list-group-item:last-child .process-step-icon {
+  background: #ffcd00;
+  color: #182b49;
+}
+main#main-content.build-guide .process-step-copy { padding-top: 1px; }
+main#main-content.build-guide .process-step-copy strong {
+  display: block;
+  color: #182b49;
+  font-size: 18px;
+  line-height: 1.3;
+}
+main#main-content.build-guide .process-step-copy span {
+  display: block;
+  color: #3d4f5c;
+  font-size: 15px;
+  line-height: 1.45;
+}
+
+main#main-content.build-guide .build-paths {
+  display: flex;
+  flex-wrap: wrap;
+  margin-top: 20px;
+}
+main#main-content.build-guide .build-paths > [class*="col-"] {
+  display: flex;
+  margin-bottom: 16px;
+}
+main#main-content.build-guide .build-path-card {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  height: auto;
+  margin: 0;
+  padding: 0;
+  border: 1px solid #c6d8e1;
+  border-top: 4px solid #00629b;
+  border-radius: 0;
+  background: #fff;
+  box-shadow: 0 6px 18px rgba(24, 43, 73, .07);
+}
+main#main-content.build-guide .build-path-card > .panel-body {
+  flex: 1 1 auto;
+  padding: 22px 22px 18px;
+}
+main#main-content.build-guide .build-path-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  margin-bottom: 16px;
+  border-radius: 50%;
+  background: #e4f0f6;
+  color: #00629b;
+  font-size: 20px;
+}
+main#main-content.build-guide .build-path-icon .glyphicon { top: 0; }
+main#main-content.build-guide .build-path-card h3 {
+  min-height: 0;
+  margin: 0 0 8px;
+  color: #182b49;
+  font: 500 22px/1.25 Roboto, sans-serif;
+}
+main#main-content.build-guide .build-path-card p {
+  margin: 0;
+  color: #344c5a;
+}
+main#main-content.build-guide .build-path-card > .panel-footer {
+  border-top: 1px solid #dbe6ec;
+  border-radius: 0;
+  background: #f4f8fa;
+  padding: 0 22px;
+}
+main#main-content.build-guide .build-path-card > .panel-footer a {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  min-height: 48px;
+  font-weight: 700;
+  text-decoration: none;
+}
+main#main-content.build-guide .build-path-card > .panel-footer a:hover,
+main#main-content.build-guide .build-path-card > .panel-footer a:focus { text-decoration: underline; }
+main#main-content.build-guide .build-path-card > .panel-footer .glyphicon { top: 0; font-size: 12px; }
+
+main#main-content.build-guide .workflow-table-wrap {
+  margin: 14px 0 0;
+  border: 1px solid #c6d8e1;
+  background: #fff;
+}
+main#main-content.build-guide .workflow-table { margin: 0; }
+main#main-content.build-guide .workflow-table > thead > tr > th {
+  border-bottom: 3px solid #ffcd00;
+  background: #182b49;
+  color: #fff;
+  padding: 11px 16px;
+  font-size: 13px;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+}
+main#main-content.build-guide .workflow-table > tbody > tr > th,
+main#main-content.build-guide .workflow-table > tbody > tr > td {
+  border-top: 1px solid #dbe6ec;
+  padding: 14px 16px;
+  vertical-align: middle;
+}
+main#main-content.build-guide .workflow-table > tbody > tr > th {
+  width: 22%;
+  color: #182b49;
+}
+main#main-content.build-guide .workflow-table > tbody > tr:nth-of-type(odd) { background: #f4f8fa; }
+main#main-content.build-guide .workflow-table > thead > tr > th:nth-child(n+3) { padding-left: 36px; }
+main#main-content.build-guide .workflow-table > tbody > tr > td + td {
+  position: relative;
+  padding-left: 36px;
+}
+main#main-content.build-guide .workflow-table > tbody > tr > td + td::before {
+  content: "";
+  position: absolute;
+  left: 10px;
+  top: 50%;
+  width: 9px;
+  height: 9px;
+  margin-top: -5px;
+  border: solid #00629b;
+  border-width: 2px 2px 0 0;
+  transform: rotate(45deg);
+}
+
+/* A visible caption sits below the numbered steps with room to read. */
+main#main-content.build-guide .build-architecture > figcaption:not(.sr-only) {
+  margin-top: 16px;
+  color: #dbe7ee;
+  font-size: 15px;
+  line-height: 1.5;
+}
+main#main-content.build-guide .landing-hub-content > .harness-task-runs { padding-block: 8px 32px; }
+
+/* The six planning questions keep the icon beside the heading and text. */
+main#main-content.build-guide .hub-principle-grid { margin-top: 28px; }
+main#main-content.build-guide .hub-principle-grid article {
+  display: grid;
+  grid-template-columns: 34px minmax(0, 1fr);
+  gap: 4px 16px;
+  align-items: start;
+  align-content: start;
+  padding: 18px 16px 18px 0;
+}
+main#main-content.build-guide .hub-principle-grid article > .glyphicon { grid-row: 1; align-self: center; line-height: 1; }
+main#main-content.build-guide .hub-principle-grid article > h3,
+main#main-content.build-guide .hub-principle-grid article > p { grid-column: 2; margin: 0; }
+main#main-content.build-guide .hub-principle-grid article > h3 { font-size: 24px; }
+
+/* Step labels on the dark homepage band stay on one line. */
+main#main-content .hub-path-list-steps li { grid-template-columns: minmax(190px, 32%) 1fr; }
+main#main-content .hub-path-list-steps strong { line-height: 1.05; }
+
+@media (max-width: 991px) {
+  main#main-content.build-guide .build-path-card > .panel-body {
+    display: grid;
+    grid-template-columns: 40px minmax(0, 1fr);
+    gap: 4px 14px;
+    padding: 16px 16px 14px;
+  }
+  main#main-content.build-guide .build-path-icon {
+    grid-row: 1 / span 2;
+    width: 40px;
+    height: 40px;
+    margin: 0;
+    font-size: 17px;
+  }
+  main#main-content.build-guide .build-path-card h3 { align-self: center; margin: 0; font-size: 20px; }
+  main#main-content.build-guide .build-path-card p { grid-column: 2; }
+  main#main-content.build-guide .build-path-card > .panel-footer { padding: 0 16px; }
+  main#main-content.build-guide .build-paths > [class*="col-"] { width: 100%; margin-bottom: 12px; }
+}
+@media (max-width: 767px) {
+  main#main-content.build-guide .process-panel > .panel-heading { padding: 11px 16px 9px; }
+  main#main-content.build-guide .process-steps > .list-group-item { gap: 14px; padding: 10px 16px; }
+  main#main-content.build-guide .process-steps > .list-group-item:not(:last-child)::after { left: 37px; top: 54px; bottom: -10px; }
+  main#main-content.build-guide .process-step-copy strong { font-size: 17px; }
+  /* On phones each workflow becomes a card with its steps numbered in order. */
+  main#main-content.build-guide .workflow-table-wrap { border: 0; background: transparent; }
+  main#main-content.build-guide .workflow-table,
+  main#main-content.build-guide .workflow-table > tbody { display: block; width: 100%; }
+  main#main-content.build-guide .workflow-table > thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+  }
+  main#main-content.build-guide .workflow-table > tbody > tr:nth-of-type(n) {
+    display: block;
+    counter-reset: workflow-step;
+    margin-bottom: 10px;
+    border: 1px solid #c6d8e1;
+    border-left: 4px solid #00629b;
+    background: #fff;
+    padding: 12px 14px;
+  }
+  main#main-content.build-guide .workflow-table > tbody > tr > th {
+    display: block;
+    width: auto;
+    border: 0;
+    padding: 0 0 6px;
+    font-size: 17px;
+    white-space: normal;
+  }
+  main#main-content.build-guide .workflow-table > tbody > tr > td,
+  main#main-content.build-guide .workflow-table > tbody > tr > td + td {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    counter-increment: workflow-step;
+    border: 0;
+    padding: 4px 0;
+    font-size: 15px;
+    white-space: normal;
+  }
+  main#main-content.build-guide .workflow-table > tbody > tr > td::before,
+  main#main-content.build-guide .workflow-table > tbody > tr > td + td::before {
+    content: counter(workflow-step);
+    position: static;
+    display: inline-flex;
+    flex: none;
+    align-items: center;
+    justify-content: center;
+    width: 24px;
+    height: 24px;
+    margin: 0;
+    border: 0;
+    border-radius: 50%;
+    background: #e4f0f6;
+    color: #005581;
+    font-size: 12px;
+    font-weight: 700;
+    transform: none;
+  }
+  main#main-content .hub-path-list-steps li { grid-template-columns: 1fr; }
 }

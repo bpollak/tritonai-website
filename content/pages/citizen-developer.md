@@ -36,7 +36,7 @@ bannerMode: abstract
 <li><span>02</span><div><strong>Who depends on it</strong><small>Who will use it, and what happens if it fails?</small></div></li>
 <li><span>03</span><div><strong>Where to build it</strong><small>Choose the TritonAI path that fits the work.</small></div></li>
 </ol>
-<figcaption id="citizen-decision-caption">Decide these three things before you build: how the work changes, who depends on the result, and which TritonAI path fits.</figcaption>
+<figcaption class="sr-only" id="citizen-decision-caption">Decide these three things before you build: how the work changes, who depends on the result, and which TritonAI path fits.</figcaption>
 </figure>
 
 </section>
@@ -163,11 +163,17 @@ bannerMode: abstract
 
 <section class="project-choices" aria-labelledby="patterns-heading">
 <h3 id="patterns-heading">How the work changes</h3>
-<ul class="workflow-lines">
-<li><strong>Automate</strong><span>Monthly export</span><span>Clean the sheet</span><span>Check edits</span></li>
-<li><strong>Improve</strong><span>Weekly slides</span><span>Build a status page</span><span>Verify dates</span></li>
-<li><strong>Explore</strong><span>Public sites</span><span>Detect changes</span><span>Review alerts</span></li>
-</ul>
+<div class="table-responsive workflow-table-wrap">
+<table class="table table-striped workflow-table">
+<caption class="sr-only">Three ways the work can change, with an example of each</caption>
+<thead><tr><th scope="col">Change</th><th scope="col">Source</th><th scope="col">Task</th><th scope="col">Check</th></tr></thead>
+<tbody>
+<tr><th scope="row">Automate</th><td>Monthly export</td><td>Clean the sheet</td><td>Check edits</td></tr>
+<tr><th scope="row">Improve</th><td>Weekly slides</td><td>Build a status page</td><td>Verify dates</td></tr>
+<tr><th scope="row">Explore</th><td>Public sites</td><td>Detect changes</td><td>Review alerts</td></tr>
+</tbody>
+</table>
+</div>
 </section>
 <section aria-labelledby="opportunities-heading">
 <h3 id="opportunities-heading">Other project ideas</h3>
