@@ -51,28 +51,45 @@ relatedSlides: [uc-san-diego-ai-strategy-2026, citizen-developer-ecosystem, plat
 <figcaption class="sr-only" id="home-visual-caption">Illustration with sample content. In TritonAI Harness, a request to compare two drafts returns a list of changes, each with its source file, and flags one item that needs a decision. Harness and your own application connect through the TritonAI Gateway to UC-hosted and enterprise cloud models.</figcaption>
 </figure>
 </section>
-<div class="campus-links">
-<a href="https://tritongpt.ucsd.edu/">Open TritonGPT</a>
-<a href="/tools/index.html">Choose an AI tool</a>
-<a href="/training-resources/index.html">Learn the basics</a>
-<a href="/about/trust-architecture.html#protection-levels">Check data requirements</a>
+<nav class="hub-section hub-section-sand home-band campus-links" aria-label="More from TritonAI">
+<div class="campus-link-grid">
+<a class="campus-link-card" href="https://tritongpt.ucsd.edu/"><span class="campus-link-icon"><span class="glyphicon glyphicon-comment" aria-hidden="true"></span></span><span class="campus-link-copy"><strong>Open TritonGPT</strong><span>Chat with approved models, work with documents and open campus assistants.</span></span></a>
+<a class="campus-link-card" href="/tools/index.html"><span class="campus-link-icon"><span class="glyphicon glyphicon-th-large" aria-hidden="true"></span></span><span class="campus-link-copy"><strong>Choose an AI tool</strong><span>Compare supported tools, what each is for and how to get access.</span></span></a>
+<a class="campus-link-card" href="/training-resources/index.html"><span class="campus-link-icon"><span class="glyphicon glyphicon-education" aria-hidden="true"></span></span><span class="campus-link-copy"><strong>Learn the basics</strong><span>Training, prompting guides, webinars and role-based learning paths.</span></span></a>
+<a class="campus-link-card" href="/about/trust-architecture.html#protection-levels"><span class="campus-link-icon"><span class="glyphicon glyphicon-lock" aria-hidden="true"></span></span><span class="campus-link-copy"><strong>Check data requirements</strong><span>See the UC Protection Levels and what TritonGPT and the Harness are approved to handle.</span></span></a>
 </div>
+</nav>
 <!-- END_AGENT_SECTION -->
 
 <!-- AGENT_SECTION: ux-home-starting-points -->
 <section class="hub-section first-task" aria-labelledby="starting-point-heading">
-<div class="first-task-copy">
+<div class="hub-heading">
 <p class="home-kicker">A first task in the Harness</p>
 <h2 id="starting-point-heading">Compare two drafts</h2>
-<p>Open a folder with two sample documents. Ask the Harness to list what changed, point to the source of each change and flag anything that needs a decision. Check its list against the originals.</p>
-<p><a href="/developer-apis/citizen-developer.html#harness-practice">Try a guided exercise</a> · <a href="/skills/index.html">Find a reusable skill</a></p>
 </div>
+<ol class="hub-number-grid-light first-task-steps" role="list">
+<li><article><span aria-hidden="true">01</span><h3>Open a folder</h3><p>Put two sample documents in a folder and open it in the Harness.</p></article></li>
+<li><article><span aria-hidden="true">02</span><h3>Ask what changed</h3><p>Ask the Harness to list what changed, point to the source of each change and flag anything that needs a decision.</p></article></li>
+<li><article><span aria-hidden="true">03</span><h3>Check the list</h3><p>Check its list against the originals before you rely on it.</p></article></li>
+</ol>
+<p class="first-task-actions"><a class="btn btn-default" href="/developer-apis/citizen-developer.html#harness-practice">Try a guided exercise</a> <a href="/skills/index.html">Find a reusable skill</a></p>
 </section>
 <!-- END_AGENT_SECTION -->
 
 <!-- AGENT_SECTION: harness-training -->
-<section class="hub-section hub-section-cool" id="harness-training" aria-labelledby="harness-training-heading">
-<div class="row hub-split hub-split-align-center"><div class="col-md-8 hub-split-copy"><p class="home-kicker">Self-paced training</p><h2 id="harness-training-heading">Learn to use TritonAI Harness</h2><p>Start with Essentials, then try a task with the fictional practice files. Narrated chapters, captions, a transcript, and knowledge checks help you learn the workspace and check your results.</p></div><div class="col-md-4 hub-subscribe-action"><p><a class="btn btn-primary" href="/training/harness/">Start TritonAI Harness training</a></p><p><a href="/developer-apis/start.html">Need the Harness? Download and set up</a></p></div></div>
+<section class="hub-section hub-section-cool home-band home-training" id="harness-training" aria-labelledby="harness-training-heading">
+<div class="home-training-grid">
+<a class="harness-training-preview" href="/training/harness/" aria-label="Open the course: TritonAI Harness training">
+<img src="/_images/harness/training-preview.svg" width="1180" height="664" alt="" loading="lazy" decoding="async">
+<span class="harness-training-preview-label">Open the course <span aria-hidden="true">→</span></span>
+</a>
+<div class="harness-training-copy">
+<p class="home-kicker">Self-paced training</p>
+<h2 id="harness-training-heading">Learn to use TritonAI Harness</h2>
+<p>Start with Essentials, then try a task with the fictional practice files. Narrated chapters, captions, a transcript, and knowledge checks help you learn the workspace and check your results.</p>
+<p class="home-training-actions"><a class="btn btn-primary harness-training-link" href="/training/harness/">Start TritonAI Harness training</a> <a href="/developer-apis/start.html">Need the Harness? Download and set up</a></p>
+</div>
+</div>
 </section>
 <!-- END_AGENT_SECTION -->
 
