@@ -27,6 +27,16 @@ bannerMode: abstract
 </section>
 
 <!-- DICTATION_RELEASES -->
+<section class="hub-section legal-text legal-text-body" aria-labelledby="dictation-0-3-22">
+<p class="home-kicker">Version 0.3.22 · December 13, 2026</p>
+<h2 id="dictation-0-3-22">Voice editing, three spoken languages and AI prompts</h2>
+<ul>
+<li>Turn on Voice editing in Settings under Speech &amp; editing. Highlight text in a supported editor and press Control + Shift + 9. Say “Make this shorter” and press the keys again. The Gateway receives your recording, selected text and instruction. Review the suggestion before you accept it.</li>
+<li>Choose English, Spanish or French in Speech &amp; editing. This sets the language you speak for dictation and editing requests. English remains the default.</li>
+<li>Choose AI prompt in Writing style or App formatting. Dictation can organize a task, context and requirements on your device. Try saying “Draft an email. Context: orientation starts Friday. Keep it brief.”</li>
+</ul>
+</section>
+
 <section class="hub-section legal-text legal-text-body" aria-labelledby="dictation-0-3-21">
 <p class="home-kicker">Version 0.3.21 · December 13, 2026</p>
 <h2 id="dictation-0-3-21">Launch at login and formatting for each app</h2>
