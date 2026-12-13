@@ -27,6 +27,15 @@ bannerMode: abstract
 </section>
 
 <!-- DICTATION_RELEASES -->
+<section class="hub-section legal-text legal-text-body" aria-labelledby="dictation-0-3-24">
+<p class="home-kicker">Version 0.3.24 · December 13, 2026</p>
+<h2 id="dictation-0-3-24">Edit text by voice across apps</h2>
+<ul>
+<li>When voice editing is on, the ready screen shows which key to tap. Select text in any app that lets Dictation read and replace your selection.</li>
+<li>If you haven’t saved an editing key, use Right Command on Mac or F9 on Windows. If you already use that key for dictation, the app picks F10. To change your key, go to Settings, then Speech &amp; editing.</li>
+</ul>
+</section>
+
 <section class="hub-section legal-text legal-text-body" aria-labelledby="dictation-0-3-23">
 <p class="home-kicker">Version 0.3.23 · December 13, 2026</p>
 <h2 id="dictation-0-3-23">A simpler shortcut for voice editing</h2>

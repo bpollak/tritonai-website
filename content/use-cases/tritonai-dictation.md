@@ -93,8 +93,8 @@ Choose **Save settings** once to keep your changes across sections. **Cancel** d
 
 **Edit selected text by voice**
 
-1. In **Settings → Speech & editing**, turn on **Voice editing** and choose **Save settings**. Voice editing starts off. You can change the **Editing key** here. Choose a different key from the one you use for dictation. If you enabled voice editing in 0.3.22, your shortcut stays Control + Shift + 9 until you change it. On a Mac, allow Accessibility access.
-2. Highlight a short passage in an editable field in another app. Tap your editing key once. The default is **Right Command** on Mac (the ⌘ key just to the right of the space bar) or **F9** on Windows. Wait for the timer.
+1. In **Settings → Speech & editing**, turn on **Voice editing** and choose **Save settings**. Voice editing starts off. You can change the **Editing key** here. Choose a different key from the one you use for dictation. If you saved an editing key, Dictation keeps it. On a Mac, allow Accessibility access.
+2. Select text in any app that lets Dictation read and replace your selection. Tap your editing key once. The default is **Right Command** on Mac (the ⌘ key just to the right of the space bar) or **F9** on Windows. If you already use that key for dictation, check **Editing key** in Settings. Wait for the timer.
 3. Say “Make this shorter” or “Translate this into Spanish.” Tap the same key again to stop. The TritonAI Gateway receives your recording, selected text and spoken instruction even if AI cleanup is off. Use only text you are allowed to send.
 4. Compare the suggestion with the original. Check names, numbers and meaning. Choose **Accept** to replace the selection, **Try again** to record a new request for the same passage or **Cancel** to discard the edit.
 
