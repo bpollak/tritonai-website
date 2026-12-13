@@ -530,12 +530,60 @@
     
 
 <div class="developer-start-intro">
-<p class="home-kicker">Build with TritonAI</p>
-<h2>Set up TritonAI Harness</h2>
-<p class="lead">Request a Gateway key, install TritonAI Harness and try a first task with sample files.</p>
-<div class="task-links"><a href="#request-access">Request a Gateway key</a><a href="#harness">Already have a key? Download the installer</a><a href="#student-access">Student projects through RAIN</a><a href="#other-clients">Other clients and API setup</a></div><p><a href="#n8n">n8n access</a> is a separate request.</p>
+<h2>Get a Gateway key or set up TritonAI Harness</h2>
+<p>Start with a key for approved campus models. Install the desktop app only if you plan to use TritonAI Harness.</p>
+<div class="build-actions"><a class="btn btn-primary" href="#request-access">Request a Gateway key</a><a class="btn btn-default" href="#harness">Install TritonAI Harness</a></div>
+<nav class="build-links" aria-label="Other setup options">
+<a href="#student-access">Student projects through RAIN</a>
+<a href="#other-clients">Direct API setup</a>
+<a href="#n8n">n8n access</a>
+<a href="#setup-video">Setup video</a>
+</nav>
+</div>
+<div class="developer-start-flow">
+<section aria-labelledby="developer-start-step-one" class="developer-start-step" id="request-access">
+<header class="developer-start-step-header">
+<span aria-hidden="true">01</span>
+<div>
+<h2 id="developer-start-step-one">Get your access key</h2>
+</div>
+</header>
+<p>Already have a key? <a href="#harness">Download the installer</a> or <a href="#other-clients">connect your application</a>.</p>
+<!-- AGENT_SECTION: student-gateway-access -->
+<p class="small" id="student-access"><strong>Student projects:</strong> Apply for the campus-hosted model pilot through <a href="https://rain.ucsd.edu/raindrop/ai/new">RAIN's Raindrop portal</a>. RAIN reviews requests and issues approved keys. For application questions, contact <a href="mailto:apershad@ucsd.edu">Aryan Pershad</a>.</p>
+<!-- END_AGENT_SECTION -->
+<h3>Faculty, staff, and research requests</h3>
+<p>Use the Kuali Build form for faculty, staff, and research requests. Your approval confirms the access, limits, and billing assigned to your key.</p>
+
+<ol class="developer-start-actions">
+<li><span>1</span><div><strong>Submit the access form</strong><p>Describe your intended use and choose the access you need. Default Allocation requests, which use the models hosted at UC San Diego, are approved automatically, and the email with your key link is sent without a review. Requests that involve UC Health data are reviewed first.</p><p><a class="btn btn-primary" href="https://ucsd.kualibuild.com/app/6979392e4f46f40289d22645/run">Request Gateway access (Kuali Build) <span aria-hidden="true">→</span></a></p></div></li>
+<li><span>2</span><div><strong>Retrieve your key</strong><p>The email contains a one-time link to view and copy your key. The key itself is not in the email. Keep the key private and save it securely before leaving that page.</p></div></li>
+<li><span>3</span><div><strong>Connect your tool</strong><p>Continue with TritonAI Harness below or <a href="#other-clients">use the key in your application</a>.</p></div></li>
+</ol>
+<div class="row" style="margin-top: 16px;">
+<div class="col-sm-7">
+<p>UC-hosted models carry <strong>no recharge</strong> for campus administrative work. Cloud models and sponsored research require a departmental or project chartstring. Recharge is the campus term for internal billing to a chartstring.</p>
+</div>
+<div class="col-sm-5">
+<aside class="hub-note-card" style="margin-top:0;">
+<strong>Approved data levels</strong>
+<span>Approved for UC Protection Levels 1 through 3 (P1 through P3). Protection Level 4 (P4) is prohibited.</span>
+</aside>
+</div>
 </div>
 
+<details class="build-fold">
+<summary>Eligibility, Health System guidance and billing</summary>
+<ul style="margin:12px 0 0;padding-left:18px;font-size:14px;color:#334155;line-height:1.6;">
+<li><strong>Faculty and staff:</strong> Campus and Health Sciences personnel may use UC-hosted models for administrative work under monthly caps.</li>
+<li><strong>Research projects:</strong> Sponsored research charges model usage to an approved grant or project chartstring.</li>
+<li><strong>Other UC campuses:</strong> Intercampus recharge agreements are arranged via <a href="mailto:tritonai@ucsd.edu">tritonai@ucsd.edu</a>.</li>
+<li><strong>Health System patient care:</strong> Clinical operations must use <a href="https://pulse.ucsd.edu/departments/is/AI/Pages/default.aspx" target="_blank" rel="noopener noreferrer">approved Medical Center AI platforms on Pulse</a>.</li>
+</ul>
+</details>
+</section>
+<details class="build-fold">
+<summary>Watch the captioned setup walkthrough</summary>
 <section class="developer-start-video" id="setup-video" aria-labelledby="developer-start-video-heading">
 <h2 id="developer-start-video-heading">Watch the setup walkthrough</h2>
 <p>This narrated video runs three minutes. It follows the steps on this page: the access request form, the email with your key link, the installer, and a first prompt in Supervised mode.</p>
@@ -573,51 +621,7 @@ Your browser does not support embedded video.
 <p>To keep going, try the TritonAI Harness Essentials course on the TritonAI website.</p>
 </section>
 </section>
-
-<div class="developer-start-flow">
-<section aria-labelledby="developer-start-step-one" class="developer-start-step" id="request-access">
-<header class="developer-start-step-header">
-<span aria-hidden="true">01</span>
-<div>
-<h2 id="developer-start-step-one">Get your access key</h2>
-</div>
-</header>
-<p>Already have a TritonAI key? Continue to <a href="#harness">download and open the installer</a>. Select <strong>Don’t have a key?</strong> in the installer to open the access guidance. If the installer sent you to this page, you are in the right place.</p>
-
-<h3>Faculty, staff, and research requests</h3>
-<p>Use the Kuali Build form for faculty, staff, and research requests. Your approval confirms the access, limits, and billing assigned to your key.</p>
-
-<ol class="developer-start-actions">
-<li><span>1</span><div><strong>Submit the access form</strong><p>Describe your intended use and choose the access you need. Default Allocation requests, which use the models hosted at UC San Diego, are approved automatically, and the email with your key link is sent without a review. Requests that involve UC Health data are reviewed first.</p><p><a class="btn btn-primary" href="https://ucsd.kualibuild.com/app/6979392e4f46f40289d22645/run">Request Gateway access (Kuali Build) <span aria-hidden="true">→</span></a></p></div></li>
-<li><span>2</span><div><strong>Retrieve your key</strong><p>The email contains a one-time link to view and copy your key. The key itself is not in the email. Keep the key private and save it securely before leaving that page.</p></div></li>
-<li><span>3</span><div><strong>Continue to the installer</strong><p>With your key saved securely, continue to the next step to download and open TritonAI Installer.</p></div></li>
-</ol>
-<div class="row" style="margin-top: 16px;">
-<div class="col-sm-7">
-<p>UC-hosted models carry <strong>no recharge</strong> for campus administrative work. Cloud models and sponsored research require a departmental or project chartstring. Recharge is the campus term for internal billing to a chartstring.</p>
-</div>
-<div class="col-sm-5">
-<aside class="hub-note-card" style="margin-top:0;">
-<strong>Approved data levels</strong>
-<span>Approved for UC Protection Levels 1 through 3 (P1 through P3). Protection Level 4 (P4) is prohibited.</span>
-</aside>
-</div>
-</div>
-
-<div class="workbench-policy-box" style="background:#f8fafc;border:1px solid #e2e8f0;border-left:4px solid var(--triton-navy,#182b49);border-radius:4px;padding:16px 20px;margin-top:20px;">
-<h3 style="font-size:16px;font-weight:700;margin:0;color:var(--triton-navy,#182b49);">Eligibility and recharge details</h3>
-<ul style="margin:12px 0 0;padding-left:18px;font-size:14px;color:#334155;line-height:1.6;">
-<li><strong>Faculty and staff:</strong> Campus and Health Sciences personnel may use UC-hosted models for administrative work under monthly caps.</li>
-<li><strong>Research projects:</strong> Sponsored research charges model usage to an approved grant or project chartstring.</li>
-<li><strong>Other UC campuses:</strong> Intercampus recharge agreements are arranged via <a href="mailto:tritonai@ucsd.edu">tritonai@ucsd.edu</a>.</li>
-<li><strong>Health System patient care:</strong> Clinical operations must use <a href="https://pulse.ucsd.edu/departments/is/AI/Pages/default.aspx" target="_blank" rel="noopener noreferrer">approved Medical Center AI platforms on Pulse</a>.</li>
-</ul>
-</div>
-<!-- AGENT_SECTION: student-gateway-access -->
-<p class="small" id="student-access"><strong>Student projects:</strong> Apply for the campus-hosted model pilot through <a href="https://rain.ucsd.edu/raindrop/ai/new">RAIN's Raindrop portal</a>. RAIN reviews requests and issues approved keys. For application questions, contact <a href="mailto:apershad@ucsd.edu">Aryan Pershad</a>.</p>
-<!-- END_AGENT_SECTION -->
-</section>
-
+</details>
 <section aria-labelledby="developer-start-step-two" class="developer-start-step" id="harness">
 <header class="developer-start-step-header">
 <span aria-hidden="true">02</span>
@@ -680,12 +684,16 @@ Your browser does not support embedded video.
 </div>
 </section>
 
+<details class="build-fold">
+<summary>Updates and optional computer use</summary>
 <section class="developer-start-step" id="harness-options" aria-labelledby="harness-options-heading">
 <h2 id="harness-options-heading">Updates and optional computer use</h2>
 <p>For an existing TritonAI Harness installation, open <strong>Settings &gt; About &gt; Check for Updates</strong>. Version <strong data-harness-version></strong> is the current stable release. Stable and nightly installations use separate update tracks. The guided installer above is the first-time setup and runtime repair path.</p>
 <p>Computer use starts off. To enable it, open <strong>Settings &gt; General</strong> and follow the readiness instructions. On macOS, grant Accessibility and Screen Recording permissions, then restart the TritonAI Harness when prompted. In this stable release, computer use requires the Codex provider on a local desktop backend. Screenshots may be included in model requests; use approved data and review the <a href="/developer-apis/harness-privacy.html">TritonAI Harness privacy statement</a>.</p>
 </section>
-
+</details>
+<details class="build-fold">
+<summary>Set up the API or another client</summary>
 <section class="developer-start-step" id="other-clients" aria-labelledby="developer-start-other-clients"><h2 id="developer-start-other-clients">Other clients and direct API use</h2><p>Using another client or your own code? <a href="#request-access">Request a Gateway key</a>, then configure your chosen client. You do not need TritonAI Installer for this path.</p>
 <div class="row">
 <div class="col-sm-6">
@@ -719,7 +727,9 @@ resp = client.chat.completions.create(
 </div>
 </div>
 </section>
-
+</details>
+<details class="build-fold">
+<summary>Request access to n8n</summary>
 <section aria-labelledby="developer-start-step-n8n" class="developer-start-step" id="n8n">
 <h2 id="developer-start-step-n8n">Optional n8n access</h2>
 <p>n8n is the campus-hosted workflow platform. Access is granted separately from a Gateway key, and workflows that call a model use your key through the Gateway.</p>
@@ -740,6 +750,7 @@ resp = client.chat.completions.create(
 </div>
 </div>
 </section>
+</details>
 </div>
                     </section>
 				    

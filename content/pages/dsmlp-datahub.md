@@ -16,11 +16,16 @@ bannerPosition: center 44%
 <section class="hub-section hub-section-intro dsmlp-intro" aria-labelledby="dsmlp-intro-heading">
 <div class="row hub-split hub-split-align-center">
 <div class="col-md-6 hub-split-copy">
-<p class="home-kicker">One shared computing foundation</p>
+
+<p class="home-kicker">Course computing</p>
+
 <h2 id="dsmlp-intro-heading">Access PARASOL through DataHub</h2>
 <p class="hub-lede">PARASOL (formerly DSMLP) is UC San Diego’s shared computing platform for coursework, student projects, and research. DataHub is its browser interface. Current DSMLP, DataHub, and Research Cluster users keep their existing accounts.</p>
-<p>PARASOL combines managed containers, CPU and GPU resources, storage, and reusable software environments. DataHub provides Jupyter and RStudio in the browser, while command-line tools support advanced machine-learning work.</p>
+
 <p class="dsmlp-intro-actions"><a class="btn btn-primary" href="https://datahub.ucsd.edu/hub/login?next=%2Fhub%2F">Open DataHub</a> <a class="btn btn-default" href="https://parasol.ucsd.edu/">Explore PARASOL</a></p>
+
+<nav class="build-links" aria-label="Computing access"><a href="#dsmlp-access-pathway-heading">Course and project access</a><a href="/developer-apis/start.html#student-access">Student Gateway requests</a></nav>
+
 </div>
 <div class="col-md-6 hub-split-media">
 <figure class="dsmlp-platform-map" aria-describedby="dsmlp-platform-caption">
@@ -37,7 +42,36 @@ bannerPosition: center 44%
 </figure>
 </div>
 </div>
+
 </section>
+
+<section class="hub-section dsmlp-access-section" aria-labelledby="dsmlp-access-heading">
+<div class="hub-heading"><p class="home-kicker">Getting in</p><h2 id="dsmlp-access-heading">Web or command line</h2><p>Both connect to PARASOL. Use DataHub for a browser workspace or the command line for batch jobs and custom containers.</p></div>
+
+<div class="dsmlp-access-pathway" aria-labelledby="dsmlp-access-pathway-heading">
+<div class="dsmlp-access-pathway-heading"><p class="home-kicker">Eligibility and access</p><h3 id="dsmlp-access-pathway-heading">How students and instructors get access</h3></div>
+<ol>
+<li><span aria-hidden="true">1</span><div><strong>Enrolled courses</strong><p>Students in courses assigned to PARASOL receive access through the course setup process.</p></div></li>
+<li><span aria-hidden="true">2</span><div><strong>Independent study and eligible projects</strong><p>Students submit the <a href="https://go.ucsd.edu/2wc5gH0">student access request</a> with the project scope and computational needs.</p></div></li>
+<li><span aria-hidden="true">3</span><div><strong>Instructional course setup</strong><p>Instructors request PARASOL and DataHub through the <a href="https://support.ucsd.edu/services?id=sc_cat_item_guide&amp;sys_id=dc1afcd51b152910484f968f034bcb8b&amp;sysparm_category=90e152651b19a910484f968f034bcbf0">Specialized Instructional Computing form</a>.</p></div></li>
+</ol>
+<p class="dsmlp-access-pathway-note"><span class="glyphicon glyphicon-envelope" aria-hidden="true"></span> For help with coursework and student access, contact <a href="mailto:datahub@ucsd.edu">datahub@ucsd.edu</a>.</p>
+</div>
+
+<details class="build-fold">
+<summary>Compare browser and command-line access</summary>
+<div class="row dsmlp-access-grid">
+<div class="col-md-6"><article class="dsmlp-access-card dsmlp-access-card-web"><header><span class="glyphicon glyphicon-new-window" aria-hidden="true"></span><div><p>Browser-based</p><h3>DataHub</h3></div></header><ul><li>Launch a course or independent-study environment from the web.</li><li>Work in Jupyter notebooks, terminals, and supported graphical tools.</li><li>Use curated software images and shared course resources.</li></ul><p><a href="https://datahub.ucsd.edu/hub/login?next=%2Fhub%2F">Go to DataHub <span aria-hidden="true">→</span></a></p></article></div>
+<div class="col-md-6"><article class="dsmlp-access-card dsmlp-access-card-cli"><header><span class="glyphicon glyphicon-console" aria-hidden="true"></span><div><p>Command-line</p><h3>PARASOL launch tools</h3></div></header><ul><li>Start interactive, batch, or custom-container workloads with <code>launch.sh</code>.</li><li>Request CPU, memory, and GPU resources for the container.</li><li>Use advanced workflows without running jobs on the shared login host.</li></ul><p><a href="https://support.ucsd.edu/services?id=kb_article_view&amp;sysparm_article=KB0032269">Read the container launch guide <span aria-hidden="true">→</span></a></p></article></div>
+</div>
+</details>
+
+</section>
+
+<div class="hub-section build-references">
+
+<details class="build-fold">
+<summary>Course environments and teaching support</summary>
 <section class="hub-section hub-section-sand hub-full-bleed dsmlp-learning-value" aria-labelledby="dsmlp-learning-value-heading">
 <div class="container">
 <div class="hub-heading"><p class="home-kicker">Why shared infrastructure matters</p><h2 id="dsmlp-learning-value-heading">Start supported, grow into advanced work</h2><p>Eligible students and instructors get an environment that already works for computational coursework, and can move to custom tooling when they outgrow it.</p></div>
@@ -48,6 +82,10 @@ bannerPosition: center 44%
 </div>
 </div>
 </section>
+</details>
+
+<details class="build-fold">
+<summary>Computing resources and software</summary>
 <section class="hub-section hub-section-dark hub-full-bleed dsmlp-capabilities" aria-labelledby="dsmlp-capabilities-heading">
 <div class="container">
 <div class="hub-heading"><p class="home-kicker">Platform capabilities</p><h2 id="dsmlp-capabilities-heading">Start in a notebook or build a custom ML workflow</h2><p>PARASOL turns a notebook or command-line request into an isolated workspace with the computing resources it needs.</p></div>
@@ -59,23 +97,9 @@ bannerPosition: center 44%
 </div>
 </div>
 </section>
+</details>
 
-<section class="hub-section dsmlp-access-section" aria-labelledby="dsmlp-access-heading">
-<div class="hub-heading"><p class="home-kicker">Getting in</p><h2 id="dsmlp-access-heading">Web or command line</h2><p>Both connect to PARASOL. Use DataHub for a browser workspace or the command line for batch jobs and custom containers.</p></div>
-<div class="row dsmlp-access-grid">
-<div class="col-md-6"><article class="dsmlp-access-card dsmlp-access-card-web"><header><span class="glyphicon glyphicon-new-window" aria-hidden="true"></span><div><p>Browser-based</p><h3>DataHub</h3></div></header><ul><li>Launch a course or independent-study environment from the web.</li><li>Work in Jupyter notebooks, terminals, and supported graphical tools.</li><li>Use curated software images and shared course resources.</li></ul><p><a href="https://datahub.ucsd.edu/hub/login?next=%2Fhub%2F">Go to DataHub <span aria-hidden="true">→</span></a></p></article></div>
-<div class="col-md-6"><article class="dsmlp-access-card dsmlp-access-card-cli"><header><span class="glyphicon glyphicon-console" aria-hidden="true"></span><div><p>Command-line</p><h3>PARASOL launch tools</h3></div></header><ul><li>Start interactive, batch, or custom-container workloads with <code>launch.sh</code>.</li><li>Request CPU, memory, and GPU resources for the container.</li><li>Use advanced workflows without running jobs on the shared login host.</li></ul><p><a href="https://support.ucsd.edu/services?id=kb_article_view&amp;sysparm_article=KB0032269">Read the container launch guide <span aria-hidden="true">→</span></a></p></article></div>
 </div>
-<div class="dsmlp-access-pathway" aria-labelledby="dsmlp-access-pathway-heading">
-<div class="dsmlp-access-pathway-heading"><p class="home-kicker">Eligibility and access</p><h3 id="dsmlp-access-pathway-heading">How students and instructors get access</h3></div>
-<ol>
-<li><span aria-hidden="true">1</span><div><strong>Enrolled courses</strong><p>Students in courses assigned to PARASOL receive access through the course setup process.</p></div></li>
-<li><span aria-hidden="true">2</span><div><strong>Independent study and eligible projects</strong><p>Students submit the <a href="https://go.ucsd.edu/2wc5gH0">student access request</a> with the project scope and computational needs.</p></div></li>
-<li><span aria-hidden="true">3</span><div><strong>Instructional course setup</strong><p>Instructors request PARASOL and DataHub through the <a href="https://support.ucsd.edu/services?id=sc_cat_item_guide&amp;sys_id=dc1afcd51b152910484f968f034bcb8b&amp;sysparm_category=90e152651b19a910484f968f034bcbf0">Specialized Instructional Computing form</a>.</p></div></li>
-</ol>
-<p class="dsmlp-access-pathway-note"><span class="glyphicon glyphicon-envelope" aria-hidden="true"></span> For help with coursework and student access, contact <a href="mailto:datahub@ucsd.edu">datahub@ucsd.edu</a>.</p>
-</div>
-</section>
 
 <section class="hub-section hub-section-sand hub-full-bleed dsmlp-tritonai-section" aria-labelledby="dsmlp-tritonai-heading">
 <div class="container">

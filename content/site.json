@@ -99,27 +99,31 @@
           "href": "/developer-apis/index.html"
         },
         {
-          "label": "DSMLP & DataHub",
-          "href": "/developer-apis/dsmlp-datahub.html"
+          "label": "TritonAI Harness",
+          "href": "/developer-apis/harness.html"
         },
         {
-          "label": "Skills Library",
-          "href": "/skills/index.html"
+          "label": "TritonAI Gateway",
+          "href": "/developer-apis/index.html#api-gateway"
         },
         {
           "label": "Get Started",
           "href": "/developer-apis/start.html"
         },
         {
+          "label": "Skills Library",
+          "href": "/skills/index.html"
+        },
+        {
           "label": "Plan Your First Project",
           "href": "/developer-apis/citizen-developer.html"
         },
         {
-          "label": "TritonAI Harness",
-          "href": "/developer-apis/harness.html"
+          "label": "PARASOL & DataHub",
+          "href": "/developer-apis/dsmlp-datahub.html"
         },
         {
-          "label": "Developer FAQs",
+          "label": "FAQs",
           "href": "/developer-apis/faq.html"
         }
       ]

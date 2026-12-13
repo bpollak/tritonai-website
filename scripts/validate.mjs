@@ -159,6 +159,12 @@ function toLocalPath(raw, pagePath) {
   return pathname;
 }
 
+// Navigation may link to a particular section of a page, such as the Gateway.
+function navigationTarget(href, page) {
+  const pathname = toLocalPath(href, page);
+  return pathname ? normalizeRoute(pathname) + new URL(href, OFFICIAL_ORIGIN).hash : "";
+}
+
 async function resolveLocalTarget(pathname) {
   const candidates = [];
   const clean = pathname.replace(/^\//, "");
@@ -651,7 +657,7 @@ for (const page of htmlFiles) {
         const sidebarItems = sidebarNavigation.children("ul.navbar-list").children("li").toArray();
         const children = sidebarChildren(owner);
         const activeChild = children.find((child) => child.href === route);
-        const sidebarHref = (element) => normalizeRoute(toLocalPath($(element).attr("href"), page) || "");
+        const sidebarHref = (element) => navigationTarget($(element).attr("href"), page);
 
         if (activeChild) {
           const heading = sidebarNavigation.children("h2").first();
@@ -748,7 +754,7 @@ for (const page of htmlFiles) {
             item.hasClass("active") ||
             link.length !== 1 ||
             link.text().trim() !== expectedItem.label ||
-            normalizeRoute(toLocalPath(link.attr("href"), page) || "") !== normalizeRoute(expectedItem.href)
+            navigationTarget(link.attr("href"), page) !== normalizeRoute(expectedItem.href)
           ) {
             navigation.push({ page: route, issue: `Mobile section link is incorrect: ${expectedItem.label}` });
           }
@@ -1094,10 +1100,13 @@ for (const page of htmlFiles) {
       contentFindings.push({ source: route, issue: "Build landing page sections must follow the path, cost, model, client, workflow, evidence, usage, ladder, and resource narrative" });
     }
     const pathCards = $("#builder-entry-points .builder-track-card");
+    const pathTargets = ["/developer-apis/harness.html", "/developer-apis/start.html#other-clients", "/developer-apis/start.html#n8n"];
+    const prefix = SITE_BASE_PATH ? `/${SITE_BASE_PATH}` : "";
     if (
-      pathCards.length !== 3 ||
-      pathCards.filter((_, element) => $(element).find(`a[href='${SITE_BASE_PATH ? `/${SITE_BASE_PATH}` : ""}/developer-apis/harness.html']`).length === 1).length !== 1 ||
-      pathCards.filter((_, element) => $(element).find(`a[href='${SITE_BASE_PATH ? `/${SITE_BASE_PATH}` : ""}/developer-apis/start.html']`).length === 1).length !== 1
+      pathCards.length !== pathTargets.length ||
+      pathTargets.some((target, index) => pathCards.eq(index).find("a").length !== 1 ||
+        pathCards.eq(index).find("a").attr("href") !== prefix + target) ||
+      $(`#builder-entry-points a[href='${prefix}/developer-apis/start.html']`).length !== 1
     ) {
       contentFindings.push({ source: route, issue: "Build landing page must offer the TritonAI Harness, n8n, and API paths the homepage promises" });
     }

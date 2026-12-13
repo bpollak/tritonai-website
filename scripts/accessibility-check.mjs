@@ -85,9 +85,23 @@ try {
       try {
         const url = `${server.origin}${route}`;
         await visit(page, url, { settleMs: 150 });
+        // Check the short reading path as well as the reference material. The
+        // comparison-table measurements below require the table to be visible.
+        const disclosures = page.locator("main.build-guide details.build-fold:not([open])");
+        const hasDisclosures = await disclosures.count() > 0;
+        const initialAxe = hasDisclosures ? await axeResults(page) : [];
+        const initialOverflow = hasDisclosures && await page.evaluate(() => document.documentElement.scrollWidth > innerWidth + 1);
+        if (hasDisclosures) {
+          await disclosures.evaluateAll((panels) => {
+            for (const panel of panels) {
+              panel.open = true;
+              for (const nested of panel.querySelectorAll("details")) nested.open = true;
+            }
+          });
+        }
         const viewportResult = {
           width,
-          horizontalOverflow: await page.evaluate(() => document.documentElement.scrollWidth > window.innerWidth + 1),
+          horizontalOverflow: initialOverflow || await page.evaluate(() => document.documentElement.scrollWidth > window.innerWidth + 1),
           comparisonTableIssues: await page.evaluate(() => {
             const issues = [];
             for (const table of document.querySelectorAll("main .comparison-table")) {
@@ -199,7 +213,7 @@ try {
             check("main h3, main h4, main h5, main h6, nav, main .btn", "Roboto");
             return findings;
           }),
-          axe: await axeResults(page),
+          axe: [...initialAxe, ...await axeResults(page)],
           homeHeroIssues: route === "/" && width < 768 ? await homeHeroLayoutChecks(page) : [],
         };
         const interactionResult = await interactionChecksWithRetry(

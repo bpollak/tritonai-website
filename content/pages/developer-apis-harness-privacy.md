@@ -20,6 +20,14 @@ bannerMode: abstract
 <div class="col-md-8 hub-split-copy">
 <p class="home-kicker">Data architecture</p>
 <h2 id="privacy-intro-heading">Privacy and security in TritonAI Harness</h2>
+
+<nav class="build-links" aria-label="Privacy topics">
+<a href="#residency-heading">Local files</a>
+<a href="#transit-heading">Data sent to models</a>
+<a href="#classification-heading">Protection levels</a>
+<a href="#deletion-heading">Delete data</a>
+</nav>
+
 <p class="hub-lede">TritonAI Harness uses a local-first architecture. Local project files and task history are stored on your computer. Selected context is sent to the model, and enabled plugins communicate with their connected services. This statement explains what data stays local, what passes through the gateway, and how UC policies apply.</p>
 <p>This statement describes local desktop use with approved campus model routes. Connected services retain their own records, and other providers or cloud tasks have separate data-handling terms.</p>
 </div>

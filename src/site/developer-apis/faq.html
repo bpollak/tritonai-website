@@ -345,57 +345,79 @@
         
     
 
-                            <h2><strong>Frequently Asked Questions</strong></h2>
-<h3><strong>Who can request TritonAI Developer API access?</strong></h3>
+<h2>Gateway and Harness questions</h2>
+<nav class="build-links" aria-label="FAQ topics"><a href="#access">Access and requests</a><a href="#funding">Costs and funding</a><a href="#data-use">Data and approvals</a><a href="#troubleshooting">Harness setup and support</a></nav>
+<h3 id="access">Access and requests</h3>
+<details class="build-fold">
+<summary>Who can request TritonAI Developer API access?</summary>
 <p>UC San Diego faculty, staff, researchers, and sponsored student projects may submit a request. Other UC campuses may request Gateway access through an inter-campus recharge agreement. CSU, affiliate, and partner requests may also be reviewed. Eligibility and the appropriate access path are confirmed from the purpose, funding, affiliation, data, owner, and intended audience. Medical Center clinical and patient-care operations use the Medical Center's platform.</p>
-
+</details>
 <!-- AGENT_SECTION: student-gateway-access -->
-<h3><strong>How do students request Gateway access?</strong></h3>
+<details class="build-fold">
+<summary>How do students request Gateway access?</summary>
 <p>Students interested in campus-hosted models for a project should apply through <a href="https://rain.ucsd.edu/">RAIN (Real World AI Network)</a>. Sign in with your UC San Diego email and submit the <a href="https://rain.ucsd.edu/raindrop/ai/new">Raindrop AI resource request</a>. RAIN reviews student eligibility and the project, then issues approved keys through the portal. Access depends on pilot availability and the limits assigned to your key.</p>
 <p>See the <a href="/developer-apis/start.html#student-access">student access guidance</a> on Get Started. For application questions or request status, contact <a href="mailto:apershad@ucsd.edu">Aryan Pershad at RAIN</a>.</p>
+</details>
 <!-- END_AGENT_SECTION -->
-
-<h3><strong>What data can I use?</strong></h3>
-<p>The Gateway, TritonGPT, and TritonAI Harness are approved for UC information classified from Protection Level 1 through Protection Level 3 (P1 through P3) when the work is within an approved setup. P4 data is not approved. That approval covers the platform. The person or office responsible for the information still decides its classification and permitted use. Describe the data in your request so the service team can identify the appropriate hosting choice, controls, and any required privacy, security, or service-owner review. Restricted or health information requires a separately approved service path. <a href="https://security.ucop.edu/policies/institutional-information-and-it-resource-classification.html" rel="noopener noreferrer" target="_blank">Review the UC Protection Levels</a>.</p>
-
-<h3><strong>Do I have to use TritonAI Harness?</strong></h3>
-<p>No. TritonAI Harness is the primary supported client, and Claude Code and Codex are supported alternatives. Hermes, OpenCode, and any other client that accepts a base URL and API key can connect to the Gateway with the key from your approval. Features, extensions, and setup differ by client, and support for those clients comes from their own documentation.</p>
-
-<h3><strong>Where can I see what changed in Harness?</strong></h3>
-<p>The <a href="/developer-apis/harness-release-notes.html">Harness release notes</a> summarize stable desktop releases and link to the original release details. Find the downloads and setup instructions on <a href="/developer-apis/start.html#harness">Get Started</a>.</p>
-
-<h3><strong>When does the Harness ask for approval?</strong></h3>
-<p>Choose the mode per chat in the message composer. A chat created from within another chat inherits its mode. Other new chats use your last choice on that device or the app or project default. Without a saved override or remembered choice, the default is <strong>Auto</strong>. Full access allows enabled actions without approval prompts. Use <strong>Supervised</strong> while learning: safe reads may proceed, while file changes and write tools pause for approval. Command handling depends on the provider. Auto-accept edits permits file edits automatically; Auto handles routine actions automatically with provider-dependent review. Account permissions and plugin capabilities still limit which tools are available. <a data-harness-doc="docs/user/permission-modes.md">Read the Harness permission mode documentation</a>.</p>
-
-<h3><strong>How do I enable computer use?</strong></h3>
-<p>Computer use is optional and starts off. Open <strong>Settings &gt; General</strong> and follow the readiness instructions. On macOS, grant Accessibility and Screen Recording permissions and restart when prompted. The stable release supports computer use with the Codex provider on a local desktop backend. If the setting says Needs permissions, complete the listed steps. Screenshots can be sent as model context; check the <a href="/developer-apis/harness-privacy.html">privacy statement</a>.</p>
-
-<h3><strong>Should I install stable or nightly Harness?</strong></h3>
-<p>Use the stable <a href="/developer-apis/start.html#harness">TritonAI Installer</a> for the campus setup path. The current stable Harness release is <strong data-harness-version></strong>, with release information checked <span data-harness-reviewed></span>. Nightly builds are prereleases with separate application data and update tracks. Update the Harness app through <strong>Settings &gt; About &gt; Check for Updates</strong>; app and engine updates are separate.</p>
-
-<h3><strong>Why is a plugin connected but a tool unavailable?</strong></h3>
-<p>In <strong>Settings &gt; Plugins</strong>, check that the plugin is enabled and finish its sign-in or API-key setup. Review its readiness status and granted capabilities. Some capabilities require separate authorization, and your account must have access to the source. Read access does not grant write access. A task’s approval mode also controls whether an available action can proceed. Share the readiness message with <a href="mailto:tritonai@ucsd.edu">tritonai@ucsd.edu</a> if you need help; never include a secret key.</p>
-
-<h3><strong>What's the difference between UC-hosted and enterprise cloud models?</strong></h3>
-<p>Both may be available through the common gateway. They differ in capability, hosting, rate, and approved controls. Cloud and UC-hosted access are approved separately. Review the <a href="https://docs.tritonai.ucsd.edu/llm-api/models">TritonAI model catalog</a> for the current catalog and published rates, then confirm the approved access and limits during intake.</p>
-
-<h3><strong>How do purpose and funding affect charges?</strong></h3>
-<p>The intake classifies campus administration, instruction, sponsored research, non-sponsored research or faculty exploration, clinical or patient-care operations, and external partner work separately. For campus administrative work, UC-hosted token use is covered and not recharged. Cloud use is charged from the first token at the current market rate published in the Model Hub. Research projects charge both UC-hosted and cloud model use to a grant or approved research project chartstring. Other UC campuses may use the Gateway through an inter-campus recharge agreement and are recharged for both UC-hosted and cloud model use. Your approval response records the access, limits, and billing treatment assigned to your key.</p>
-
-<h3><strong>What does a cloud access request require?</strong></h3>
-<p>Cloud access requires a chartstring, named budget owner, and spend limit when the key is issued. Chargeable requests also require the appropriate budget-owner or principal-investigator acknowledgment. ITS cloud requests follow the TritonAI budget-manager approval path and use the designated program funding process.</p>
-
-<h3><strong>How are Health Sciences requests classified?</strong></h3>
-<p>Health Sciences teaching, research-support, and administrative requests are evaluated by purpose like their campus equivalents. Medical Center clinical and patient-care operations use the Medical Center's platform. Incidental TritonAI use for that work requires case-by-case review.</p>
-
-<h3><strong>Can I use the API for a production application?</strong></h3>
-<p>A working prototype does not by itself authorize production use. Production readiness is reviewed from the application's audience, data, integrations, accessibility, security, support model, monitoring, and accountable owners.</p>
-
-<h3><strong>How long does review take?</strong></h3>
+<details class="build-fold">
+<summary>How long does review take?</summary>
 <p>Timing depends on the use case and any required project-specific review. Submit complete information about the task, data, audience, sponsorship, and ownership to help the team identify the next step.</p>
-
-<h3><strong>How do I get help or report issues?</strong></h3>
+</details>
+<h3 id="funding">Costs and funding</h3>
+<details class="build-fold">
+<summary>What's the difference between UC-hosted and enterprise cloud models?</summary>
+<p>Both may be available through the common gateway. They differ in capability, hosting, rate, and approved controls. Cloud and UC-hosted access are approved separately. Review the <a href="https://docs.tritonai.ucsd.edu/llm-api/models">TritonAI model catalog</a> for the current catalog and published rates, then confirm the approved access and limits during intake.</p>
+</details>
+<details class="build-fold">
+<summary>How do purpose and funding affect charges?</summary>
+<p>The intake classifies campus administration, instruction, sponsored research, non-sponsored research or faculty exploration, clinical or patient-care operations, and external partner work separately. For campus administrative work, UC-hosted token use is covered and not recharged. Cloud use is charged from the first token at the current market rate published in the Model Hub. Research projects charge both UC-hosted and cloud model use to a grant or approved research project chartstring. Other UC campuses may use the Gateway through an inter-campus recharge agreement and are recharged for both UC-hosted and cloud model use. Your approval response records the access, limits, and billing treatment assigned to your key.</p>
+</details>
+<details class="build-fold">
+<summary>What does a cloud access request require?</summary>
+<p>Cloud access requires a chartstring, named budget owner, and spend limit when the key is issued. Chargeable requests also require the appropriate budget-owner or principal-investigator acknowledgment. ITS cloud requests follow the TritonAI budget-manager approval path and use the designated program funding process.</p>
+</details>
+<details class="build-fold">
+<summary>How are Health Sciences requests classified?</summary>
+<p>Health Sciences teaching, research-support, and administrative requests are evaluated by purpose like their campus equivalents. Medical Center clinical and patient-care operations use the Medical Center's platform. Incidental TritonAI use for that work requires case-by-case review.</p>
+</details>
+<h3 id="data-use">Data and approvals</h3>
+<details class="build-fold">
+<summary>What data can I use?</summary>
+<p>The Gateway, TritonGPT, and TritonAI Harness are approved for UC information classified from Protection Level 1 through Protection Level 3 (P1 through P3) when the work is within an approved setup. P4 data is not approved. That approval covers the platform. The person or office responsible for the information still decides its classification and permitted use. Describe the data in your request so the service team can identify the appropriate hosting choice, controls, and any required privacy, security, or service-owner review. Restricted or health information requires a separately approved service path. <a href="https://security.ucop.edu/policies/institutional-information-and-it-resource-classification.html" rel="noopener noreferrer" target="_blank">Review the UC Protection Levels</a>.</p>
+</details>
+<details class="build-fold">
+<summary>When does the Harness ask for approval?</summary>
+<p>Choose the mode per chat in the message composer. A chat created from within another chat inherits its mode. Other new chats use your last choice on that device or the app or project default. Without a saved override or remembered choice, the default is <strong>Auto</strong>. Full access allows enabled actions without approval prompts. Use <strong>Supervised</strong> while learning: safe reads may proceed, while file changes and write tools pause for approval. Command handling depends on the provider. Auto-accept edits permits file edits automatically; Auto handles routine actions automatically with provider-dependent review. Account permissions and plugin capabilities still limit which tools are available. <a data-harness-doc="docs/user/permission-modes.md">Read the Harness permission mode documentation</a>.</p>
+</details>
+<details class="build-fold">
+<summary>Can I use the API for a production application?</summary>
+<p>A working prototype does not by itself authorize production use. Production readiness is reviewed from the application's audience, data, integrations, accessibility, security, support model, monitoring, and accountable owners.</p>
+</details>
+<h3 id="troubleshooting">Harness setup and support</h3>
+<details class="build-fold">
+<summary>Do I have to use TritonAI Harness?</summary>
+<p>No. TritonAI Harness is the primary supported client, and Claude Code and Codex are supported alternatives. Hermes, OpenCode, and any other client that accepts a base URL and API key can connect to the Gateway with the key from your approval. Features, extensions, and setup differ by client, and support for those clients comes from their own documentation.</p>
+</details>
+<details class="build-fold">
+<summary>Where can I see what changed in Harness?</summary>
+<p>The <a href="/developer-apis/harness-release-notes.html">Harness release notes</a> summarize stable desktop releases and link to the original release details. Find the downloads and setup instructions on <a href="/developer-apis/start.html#harness">Get Started</a>.</p>
+</details>
+<details class="build-fold">
+<summary>How do I enable computer use?</summary>
+<p>Computer use is optional and starts off. Open <strong>Settings &gt; General</strong> and follow the readiness instructions. On macOS, grant Accessibility and Screen Recording permissions and restart when prompted. The stable release supports computer use with the Codex provider on a local desktop backend. If the setting says Needs permissions, complete the listed steps. Screenshots can be sent as model context; check the <a href="/developer-apis/harness-privacy.html">privacy statement</a>.</p>
+</details>
+<details class="build-fold">
+<summary>Should I install stable or nightly Harness?</summary>
+<p>Use the stable <a href="/developer-apis/start.html#harness">TritonAI Installer</a> for the campus setup path. The current stable Harness release is <strong data-harness-version></strong>, with release information checked <span data-harness-reviewed></span>. Nightly builds are prereleases with separate application data and update tracks. Update the Harness app through <strong>Settings &gt; About &gt; Check for Updates</strong>; app and engine updates are separate.</p>
+</details>
+<details class="build-fold">
+<summary>Why is a plugin connected but a tool unavailable?</summary>
+<p>In <strong>Settings &gt; Plugins</strong>, check that the plugin is enabled and finish its sign-in or API-key setup. Review its readiness status and granted capabilities. Some capabilities require separate authorization, and your account must have access to the source. Read access does not grant write access. A task’s approval mode also controls whether an available action can proceed. Share the readiness message with <a href="mailto:tritonai@ucsd.edu">tritonai@ucsd.edu</a> if you need help; never include a secret key.</p>
+</details>
+<details class="build-fold">
+<summary>How do I get help or report issues?</summary>
 <p>For support inquiries or to report issues, email <a href="mailto:tritonai@ucsd.edu">tritonai@ucsd.edu</a> to create a support ticket.</p>
+</details>
                                     
 
         
@@ -423,7 +445,7 @@
                         
                                                         <div class="col-md-6">
                                                             <h2>Submit an Access Request</h2>
-                                                            <p><p>Take the first step toward integrating AI into your work at UC San Diego.</p></p>
+                                                            <p>For faculty, staff and research projects, use the form below. <a href="/developer-apis/start.html#student-access">Students apply through RAIN.</a></p>
                               <p><a class="btn btn-primary" href="https://ucsd.kualibuild.com/app/6979392e4f46f40289d22645/run">Request API Access</a></p>                            </div>
                         
                                                         <div class="col-md-6">

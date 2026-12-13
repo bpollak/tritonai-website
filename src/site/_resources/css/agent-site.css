@@ -6684,3 +6684,126 @@ main#main-content .launch-grid #heroslider .hero-slide-heading { text-wrap: bala
   main#main-content .launch-grid #heroslider .herotextbg-dark-opaque p { max-width: 34ch; }
   main#main-content .launch-grid #heroslider .herotextbg-dark-opaque .btn { max-width: 100%; white-space: normal; }
 }
+
+/* Build pages share the same entry points on landing and legacy layouts. */
+main#main-content.build-subpage .intro-banner {
+  height: auto !important;
+  min-height: 0;
+  margin: 0;
+  padding: 0;
+}
+main#main-content.build-subpage .intro-banner .landing-hub-title,
+main#main-content.build-subpage .intro-banner .cr-item-container {
+  height: auto;
+  min-height: 0;
+  padding-block: 28px;
+  margin-block: 0;
+}
+main#main-content.build-subpage .landing-hub-hero .cr-item-container { padding-block: 0; }
+main#main-content.build-guide .build-welcome > h2,
+main#main-content.build-guide #builder-entry-points > h2 { margin-top: 0; }
+main#main-content.build-subpage .intro-banner .text-indent { margin: 0; padding: 0; }
+main#main-content.build-subpage .intro-banner-heading { font-size: clamp(30px, 3.5vw, 48px); line-height: 1.1; margin: 0; }
+main#main-content.build-guide .landing-hub-content > .hub-section { padding-block: 32px; }
+main#main-content.build-guide .build-welcome > p { max-width: 76ch; font-size: 18px; }
+main#main-content.build-guide .build-welcome > .home-kicker { font-size: 14px; }
+main#main-content.build-guide .build-actions,
+main#main-content.build-guide .build-links {
+  display: flex;
+  gap: 0 24px;
+  flex-wrap: wrap;
+  align-items: center;
+  margin-top: 12px;
+}
+main#main-content.build-guide .build-actions { gap: 10px; margin-top: 18px; }
+main#main-content.build-guide .build-actions .btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  white-space: normal;
+  min-height: 50px;
+  margin: 0;
+  padding: 12px 18px;
+  font-size: 16px;
+}
+main#main-content.build-guide .build-links a,
+main#main-content.build-guide .build-paths a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  font-weight: bold;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+main#main-content.build-guide .build-paths {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+  margin-block: 20px 6px;
+}
+main#main-content.build-guide .build-paths article {
+  display: flex;
+  flex-direction: column;
+  border: 1px solid #c6d8e1;
+  border-top: 5px solid #007b79;
+  background: white;
+  padding: 22px 22px 10px;
+}
+main#main-content.build-guide .build-paths article:first-child { border-top-color: #ffcd00; }
+main#main-content.build-guide .build-paths .glyphicon { color: #00629b; font-size: 24px; }
+main#main-content.build-guide .build-paths h3 { font-size: 24px; margin: 12px 0; }
+main#main-content.build-guide .build-paths a { margin-top: auto; }
+main#main-content.build-guide .build-fold { border-block-start: 1px solid #c2d4df; margin: 0; }
+main#main-content.build-guide .build-fold > summary {
+  display: list-item;
+  list-style: disclosure-closed inside;
+  padding: 17px 6px;
+  color: #005d87;
+  cursor: pointer;
+  font-size: 18px;
+  font-weight: bold;
+  line-height: 1.35;
+}
+main#main-content.build-guide .build-fold[open] > summary { list-style-type: disclosure-open; }
+main#main-content.build-guide .build-fold > summary:hover { background: #e8f3fa; }
+main#main-content.build-guide .gateway-usage-details .table-responsive:focus-visible,
+main#main-content.build-guide .build-fold > summary:focus-visible {
+  outline: 3px solid #00629b;
+  outline-offset: -3px;
+  background: #fff7d2;
+}
+main#main-content.build-guide .build-fold[open] { padding-bottom: 12px; }
+main#main-content.build-guide .build-fold > .hub-section {
+  width: auto;
+  margin-inline: 0;
+  padding: 28px 20px;
+}
+main#main-content.build-guide .build-fold .container { max-width: 100%; }
+main#main-content.build-guide :is(#gateway-usage, #tritonai-harness, #workflow-automation, #built-on-tritonai, #service-ladder) {
+  padding-block: 0;
+  background: white;
+}
+main#main-content.build-guide .build-demo video { max-width: min(100%, 800px); height: auto; margin-bottom: 14px; }
+main#main-content.build-guide .build-demo .hub-heading { margin-bottom: 18px; }
+main#main-content.build-guide [id] { scroll-margin-top: 18px; }
+main#main-content.build-guide .skills-entry { padding: 16px; gap: 12px; }
+main#main-content.build-guide .skills-entry .build-fold > summary { font-size: 16px; padding-block: 12px; }
+main#main-content.build-guide .skills-entry-meta { margin-top: 4px; }
+main#main-content.build-guide .developer-start-flow > .build-fold > summary { background: #edf6fa; padding-inline: 16px; }
+@media (max-width: 991px) {
+  main#main-content.build-guide .build-paths { grid-template-columns: 1fr; gap: 12px; }
+  main#main-content.build-guide .build-paths article { padding: 14px 16px 6px; }
+  main#main-content.build-guide .build-paths h3 { margin: 4px 0 8px; }
+  main#main-content.build-guide .build-paths .glyphicon { display: none; }
+}
+@media (max-width: 767px) {
+  main#main-content.build-subpage .intro-banner .landing-hub-title,
+  main#main-content.build-subpage .intro-banner .cr-item-container { padding-block: 18px; }
+  main#main-content.build-guide .landing-hub-content > .hub-section { padding: 22px 20px; }
+  main#main-content.build-guide .landing-hub-breadcrumbs .breadcrumb { padding-block: 10px; }
+  main#main-content.build-guide .build-welcome > p { font-size: 16px; }
+  main#main-content.build-guide .build-actions .btn { width: 100%; padding-inline: 10px; }
+  main#main-content.build-guide .build-links { column-gap: 18px; }
+  main#main-content.build-guide .build-fold > .hub-section { padding-inline: 12px; }
+}

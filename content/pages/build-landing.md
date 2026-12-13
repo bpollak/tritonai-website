@@ -2,7 +2,7 @@
 title: Build with TritonAI
 path: /developer-apis/index.html
 description: Get one Gateway key to approved AI models, then build with TritonAI Harness, another compatible client, n8n, or your own code.
-eyebrow: Build a service
+eyebrow: TritonAI Harness and Gateway
 lastReviewed: 2026-12-12
 audiences: [developers, researchers, staff, leaders, students]
 source: TritonAI developer documentation, API access intake and funding guidance, UC Protection Level Classification, TritonAI strategy presentation, ITS-TritonAI n8n service documentation, TritonAI Harness stable documentation, the public Model Hub reviewed October 2, 2026, and RAIN student Gateway intake confirmed November 19, 2026
@@ -14,8 +14,83 @@ bannerPosition: center
 bannerMode: abstract
 ---
 
-<section class="hub-section hub-section-intro" aria-labelledby="build-intro-heading">
-<div class="row hub-split hub-split-align-center"><div class="col-md-6 hub-split-copy"><p class="home-kicker">Campus model access</p><h2 id="build-intro-heading">Build with the TritonAI Gateway</h2><p class="hub-lede">One Gateway key connects TritonAI Harness, your own code or an n8n workflow to approved models. Choose a UC-hosted or enterprise cloud model available to your project.</p><p class="hub-section-action launch-actions"><a class="btn btn-primary" href="/developer-apis/start.html#request-access">Get a Gateway key</a> <a class="btn btn-default" href="/developer-apis/harness.html">Explore TritonAI Harness</a></p><div class="task-links"><a href="#model-catalog">See models</a><a href="#what-it-costs">Check costs</a><a href="#api-gateway">Use the API</a><a href="/developer-apis/citizen-developer.html">Plan a project</a><a href="/developer-apis/start.html#student-access">Student access</a></div></div><div class="col-md-6 hub-split-media">
+<section class="hub-section hub-section-intro build-welcome" aria-labelledby="build-intro-heading">
+<h2 id="build-intro-heading">Start with a Gateway key</h2>
+<p>Use TritonAI Harness to work with files on your computer. A Gateway key connects Harness, your application or a workflow to approved AI models.</p>
+<div class="build-actions">
+<a class="btn btn-primary" href="/developer-apis/start.html#request-access">Get a Gateway key</a>
+<a class="btn btn-default" href="/developer-apis/start.html#harness">Already have a key? Install Harness</a>
+</div>
+<nav class="build-links" aria-label="Gateway resources">
+<a href="#model-catalog">Browse models</a>
+<a href="#what-it-costs">Check costs</a>
+<a href="/developer-apis/start.html#student-access">Student access through RAIN</a>
+<a href="/about/trust-architecture.html#protection-levels">Data requirements</a>
+</nav>
+</section>
+<section class="hub-section hub-section-cool" id="builder-entry-points" aria-labelledby="builder-routes-heading">
+<h2 id="builder-routes-heading">What do you want to do?</h2>
+<div class="build-paths">
+<article class="builder-track-card">
+<span class="glyphicon glyphicon-folder-open" aria-hidden="true"></span>
+<h3>Work with files in Harness</h3>
+<p>Compare two drafts, check each change against the original and choose what to keep.</p>
+<a href="/developer-apis/harness.html">Explore TritonAI Harness</a>
+</article>
+<article class="builder-track-card">
+<span class="glyphicon glyphicon-console" aria-hidden="true"></span>
+<h3>Connect an application</h3>
+<p>Use the Gateway from your code or another client. You can skip the desktop installer.</p>
+<a href="/developer-apis/start.html#other-clients">See API setup</a>
+</article>
+<article class="builder-track-card">
+<span class="glyphicon glyphicon-transfer" aria-hidden="true"></span>
+<h3>Automate a process</h3>
+<p>Run a scheduled report in n8n. Request n8n access separately and use your key for model calls.</p>
+<a href="/developer-apis/start.html#n8n">Request n8n access</a>
+</article>
+</div>
+<nav class="build-links" aria-label="Getting started">
+<a href="/developer-apis/start.html">Setup guide</a>
+<a href="/training/harness/">Harness training</a>
+<a href="/developer-apis/harness-release-notes.html">Release notes</a>
+<a href="/developer-apis/dsmlp-datahub.html">Course computing with PARASOL and DataHub</a>
+</nav>
+</section>
+
+<section class="hub-section" id="what-it-costs" aria-labelledby="what-it-costs-heading">
+
+<h2 id="what-it-costs-heading">What a key costs</h2>
+<p>Recharge is the campus term for internal billing to a department chartstring. Your approval determines which charges apply.</p>
+
+<div class="row hub-number-grid hub-number-grid-light">
+<div class="col-sm-6 col-md-3"><article><span>01</span><h3>Campus work</h3><p>UC-hosted models carry no recharge for campus administrative work. Monthly caps apply.</p></article></div>
+<div class="col-sm-6 col-md-3"><article><span>02</span><h3>Cloud models</h3><p>Billed to a departmental chartstring from the first token at the rate published in the Model Hub. The request names a budget owner and a spend limit.</p></article></div>
+<div class="col-sm-6 col-md-3"><article><span>03</span><h3>Grant research</h3><p>UC-hosted and cloud use are charged to the grant or approved project chartstring.</p></article></div>
+<div class="col-sm-6 col-md-3"><article><span>04</span><h3>Other campuses</h3><p>Other UC campuses connect through an intercampus recharge agreement arranged with the TritonAI team.</p></article></div>
+</div>
+
+<p><a href="/developer-apis/faq.html#funding">Funding and eligibility questions</a></p>
+
+<!-- AGENT_SECTION: student-gateway-access -->
+<p><strong>Student projects:</strong> Request access to campus-hosted models through <a href="https://rain.ucsd.edu/">RAIN (Real World AI Network)</a>. Apply in its Raindrop portal; RAIN reviews your project and issues a Gateway key after approval. <a href="/developer-apis/start.html#student-access">Follow the student access process</a>.</p>
+<!-- END_AGENT_SECTION -->
+
+</section>
+
+<section class="hub-section hub-section-sand hub-full-bleed api-gateway-section" id="api-gateway" aria-labelledby="api-gateway-heading">
+<div class="container">
+
+<h2 id="api-gateway-heading">TritonAI Gateway</h2>
+<p>Your key determines which models you can use, your limits and how usage is billed. Use only data approved for your project and service. Standard Gateway access covers P1 through P3 and excludes P4.</p>
+<nav class="build-links" aria-label="Connect to the Gateway">
+<a href="/developer-apis/start.html#other-clients">Connect with your key</a>
+<a href="https://docs.tritonai.ucsd.edu/llm-api/api-reference">API reference</a>
+<a href="#model-catalog">Models available through the Gateway</a>
+</nav>
+
+<details class="build-fold">
+<summary>How the Gateway handles a request</summary>
 <figure class="build-architecture" aria-describedby="build-architecture-caption">
 <p class="build-architecture-label">What comes with the key</p>
 <ol class="build-architecture-flow">
@@ -26,98 +101,6 @@ bannerMode: abstract
 </ol>
 <figcaption class="sr-only" id="build-architecture-caption">A Gateway key comes with campus enterprise agreements, UC-hosted model routes, approval for Protection Levels 1 through 3, and usage and billing controls set at approval.</figcaption>
 </figure>
-</div></div>
-</section>
-
-<section class="hub-section hub-section-dark hub-full-bleed" id="builder-entry-points" aria-labelledby="builder-routes-heading">
-<div class="container"><div class="hub-heading"><p class="home-kicker">Choose your path</p><h2 id="builder-routes-heading">How do you want to build?</h2><p>All three paths use the same Gateway key. Pick the one that matches the work in front of you. You can change paths later as the audience, data, or support needs change.</p></div>
-<div class="row hub-action-grid hub-action-grid-three">
-<div class="col-md-4">
-<article class="panel panel-default hub-action-card builder-track-card">
-<div class="builder-track-header">
-<span class="glyphicon glyphicon-modal-window" aria-hidden="true"></span>
-<span class="builder-track-pill">Staff, analysts, developers</span>
-</div>
-<h3>Work with an agent</h3>
-<p class="builder-track-summary">TritonAI Harness runs on your computer and works with local files, spreadsheets, code, and Microsoft 365. Choose a task approval mode; use Supervised while learning so file changes and write tools pause for approval.</p>
-<div class="builder-track-waypoints">
-<p class="builder-track-waypoint-label">On this page:</p>
-<ul class="builder-track-links">
-<li><a href="#tritonai-harness"><span class="glyphicon glyphicon-chevron-down" aria-hidden="true"></span> TritonAI Harness and other clients</a></li>
-<li><a href="#service-ladder"><span class="glyphicon glyphicon-chevron-down" aria-hidden="true"></span> From prototype to service</a></li>
-</ul>
-</div>
-<div class="hub-action-card-footer builder-track-footer">
-<p><a class="btn btn-primary btn-block" href="/developer-apis/harness.html">Explore TritonAI Harness <span aria-hidden="true">→</span></a></p>
-<div class="builder-track-sublink"><div><p><a href="/training/harness/">Start Harness training</a></p><p><a href="/developer-apis/harness-release-notes.html">Release notes</a></p><p><small>Prefer Claude Code, Codex, or Hermes? <a href="#tritonai-harness">Any compatible client works</a></small></p></div></div>
-</div>
-</article>
-</div>
-<div class="col-md-4">
-<article class="panel panel-default hub-action-card builder-track-card">
-<div class="builder-track-header">
-<span class="glyphicon glyphicon-random" aria-hidden="true"></span>
-<span class="builder-track-pill">Teams with a known process</span>
-</div>
-<h3>Automate a process</h3>
-<p class="builder-track-summary">n8n runs a defined series of steps from a schedule, webhook, email, or file event. Add a model step where it helps and pause for a person before anything consequential.</p>
-<div class="builder-track-waypoints">
-<p class="builder-track-waypoint-label">On this page:</p>
-<ul class="builder-track-links">
-<li><a href="#workflow-automation"><span class="glyphicon glyphicon-chevron-down" aria-hidden="true"></span> Workflow automation with n8n</a></li>
-<li><a href="#built-on-tritonai"><span class="glyphicon glyphicon-chevron-down" aria-hidden="true"></span> What campus teams have built</a></li>
-</ul>
-</div>
-<div class="hub-action-card-footer builder-track-footer">
-
-
-</div>
-</article>
-</div>
-<div class="col-md-4">
-<article class="panel panel-default hub-action-card builder-track-card">
-<div class="builder-track-header">
-<span class="glyphicon glyphicon-transfer" aria-hidden="true"></span>
-<span class="builder-track-pill">Developers and research labs</span>
-</div>
-<h3>Build an app or pipeline</h3>
-<p class="builder-track-summary">Build and host applications on the Gateway with the client libraries you already use. Ship on a supported campus hosting path, and start from the Skills Library and the development patterns TritonAI supports.</p>
-<div class="builder-track-waypoints">
-<p class="builder-track-waypoint-label">On this page:</p>
-<ul class="builder-track-links">
-<li><a href="#api-gateway"><span class="glyphicon glyphicon-chevron-down" aria-hidden="true"></span> Models available through the Gateway</a></li>
-<li><a href="#service-ladder"><span class="glyphicon glyphicon-chevron-down" aria-hidden="true"></span> Host what you build</a></li>
-</ul>
-</div>
-<div class="hub-action-card-footer builder-track-footer">
-<p><a class="btn btn-primary btn-block" href="/developer-apis/start.html">Get started with the API <span aria-hidden="true">→</span></a></p>
-<p class="builder-track-sublink"><small>Reusable instructions in the <a href="/skills/index.html">Skills Library</a></small></p>
-</div>
-</article>
-</div>
-</div>
-<p class="hub-section-action"><small>Teaching a course? <a href="/developer-apis/dsmlp-datahub.html">PARASOL and DataHub</a> provide course computing. The TritonAI LLM Gateway provides model access.</small></p>
-</div>
-</section>
-
-<section class="hub-section" id="what-it-costs" aria-labelledby="what-it-costs-heading">
-<div class="hub-heading"><p class="home-kicker">Cost and eligibility</p><h2 id="what-it-costs-heading">What a key costs</h2><p>Recharge is the campus term for internal billing to a department chartstring. Your approval sets which of these apply to your key.</p></div>
-<div class="row hub-number-grid hub-number-grid-light">
-<div class="col-sm-6 col-md-3"><article><span>01</span><h3>Campus work</h3><p>UC-hosted models carry no recharge for campus administrative work. Monthly caps apply.</p></article></div>
-<div class="col-sm-6 col-md-3"><article><span>02</span><h3>Cloud models</h3><p>Billed to a departmental chartstring from the first token at the rate published in the Model Hub. The request names a budget owner and a spend limit.</p></article></div>
-<div class="col-sm-6 col-md-3"><article><span>03</span><h3>Grant research</h3><p>UC-hosted and cloud use are charged to the grant or approved project chartstring.</p></article></div>
-<div class="col-sm-6 col-md-3"><article><span>04</span><h3>Other campuses</h3><p>Other UC campuses connect through an intercampus recharge agreement arranged with the TritonAI team.</p></article></div>
-</div>
-<p>Rates and limits for every route stay in the Model Hub, and the Get Started page walks through the request. The FAQ covers sponsored research, Health Sciences, and other UC campuses in more detail.</p>
-<!-- AGENT_SECTION: student-gateway-access -->
-<p><strong>Student projects:</strong> Request access to campus-hosted models through <a href="https://rain.ucsd.edu/">RAIN (Real World AI Network)</a>. Apply in its Raindrop portal; RAIN reviews your project and issues a Gateway key after approval. <a href="/developer-apis/start.html#student-access">Follow the student access process</a>.</p>
-<!-- END_AGENT_SECTION -->
-<p class="hub-section-action"><a class="btn btn-default" href="/developer-apis/start.html">Eligibility and setup</a> <a class="btn btn-default" href="/developer-apis/faq.html">Funding questions in the FAQ</a></p>
-</section>
-
-<section class="hub-section hub-section-sand hub-full-bleed api-gateway-section" id="api-gateway" aria-labelledby="api-gateway-heading">
-<div class="container">
-<div class="hub-heading"><p class="home-kicker">One API for approved models</p><h2 id="api-gateway-heading">Connect through the TritonAI LLM Gateway</h2><p>Every request from TritonAI Harness, an n8n workflow, or your own code goes through this one endpoint. The Gateway routes each approved key to the models in its approval, and the approval defines access, limits, and billing treatment. The <a href="/developer-apis/start.html">Get Started page</a> covers access and installation. See the <a href="https://docs.tritonai.ucsd.edu/llm-api/api-reference">API reference</a> for endpoints and request details.</p></div>
 <figure class="api-gateway-workflow" aria-describedby="api-gateway-caption">
 <div class="api-gateway-map">
 <div class="api-gateway-source-cluster">
@@ -146,8 +129,13 @@ bannerMode: abstract
 </div>
 <figcaption id="api-gateway-caption">The Gateway key controls model access and limits. The client or application remains responsible for data permissions, testing, accessibility, support, and human review.</figcaption>
 </figure>
-<h3>Decision models</h3>
+</details>
+
+<details class="build-fold">
+<summary>Example of a model for classification</summary>
 <p><a href="https://huggingface.co/PelaAI/KnowLine-35B-A3B-Gen1.5">KnowLine-35B-A3B-Gen1.5</a> is available through the Gateway for yes/no questions, category choices, and rubric scores. It returns a probability for each option. A workflow could use those outputs to classify an intake request before routing it for review. Check the <a href="https://docs.tritonai.ucsd.edu/llm-api/models">Gateway model details</a> for current routes and limits.</p>
+</details>
+
 </div>
 </section>
 
@@ -162,6 +150,9 @@ bannerMode: abstract
 <!-- END_AGENT_SECTION -->
 
 <section class="hub-section build-harness" id="tritonai-harness" aria-labelledby="harness-heading">
+
+<details class="build-fold">
+<summary>Compare TritonAI Harness and other clients</summary>
 <div class="hub-heading"><p class="home-kicker">Choose a client</p><h2 id="harness-heading">TritonAI Harness and other clients</h2><p>TritonAI Harness is UC San Diego's primary supported client. It is in pilot, runs on Mac (Apple Silicon) and Windows, and anyone with a Gateway key can request it. Claude Code and Codex are supported alternatives. Other compatible clients can connect with the same endpoint and key, though their features and setup differ.</p></div>
 <div class="build-tool-grid">
 <article class="build-tool-preferred"><span class="glyphicon glyphicon-star" aria-hidden="true"></span><p class="build-tool-label">Primary supported client</p><h3>TritonAI Harness</h3><p>A desktop workspace with the Gateway connection, campus skills, and included campus plugins. Connect Microsoft 365 or Google Workspace for workplace tasks, GitHub for code, Kuali Build for forms, and n8n for workflows.</p></article>
@@ -169,13 +160,18 @@ bannerMode: abstract
 <article><span class="glyphicon glyphicon-modal-window" aria-hidden="true"></span><p class="build-tool-label">Compatible clients</p><h3>Hermes, OpenCode, and others</h3><p>Connect with the Gateway endpoint and key from your approval. Setup and support are yours.</p></article>
 </div>
 <p class="hub-section-action"><a class="btn btn-primary" href="/developer-apis/harness.html">Explore TritonAI Harness</a> <a class="btn btn-default" href="/developer-apis/start.html#harness">Download and set up</a> <a class="btn btn-default" href="/training/harness/">Start Harness training</a></p>
+</details>
+
 </section>
 
-<section class="hub-section hub-section-dark hub-full-bleed" id="workflow-automation" aria-labelledby="workflow-automation-heading">
+<section class="hub-section " id="workflow-automation" aria-labelledby="workflow-automation-heading">
+
+<details class="build-fold">
+<summary>Workflow examples with n8n</summary>
 <div class="container"><div class="row hub-split hub-split-align-center"><div class="col-md-7 hub-split-copy">
 <p class="home-kicker">Workflow automation</p>
 <h2 id="workflow-automation-heading">Build repeatable workflows with n8n</h2>
-<p>UC San Diego hosts n8n, a visual workflow platform that connects applications and APIs with little or no code. A workflow starts from a schedule, webhook, email, or file event and runs a defined series of steps. Model requests inside a workflow go through the Gateway with your key, and a workflow can pause for a person before selected actions.</p>
+<p>Use n8n to connect applications and APIs. A workflow starts from a schedule, webhook, email, or file event and runs a defined series of steps. Model requests inside a workflow go through the Gateway with your key, and a workflow can pause for a person before selected actions.</p>
 <p>n8n fits best once you know the process and how it should handle exceptions. For work that changes shape every time, start in TritonAI Harness.</p>
 
 </div><div class="col-md-5 hub-split-media">
@@ -188,23 +184,38 @@ bannerMode: abstract
 </ol>
 </aside>
 </div></div></div>
+</details>
+
 </section>
 
 <section class="hub-section hub-section-sand hub-full-bleed" id="built-on-tritonai" aria-labelledby="built-on-heading">
 <div class="container">
-<div class="hub-heading"><p class="home-kicker">Built on TritonAI</p><h2 id="built-on-heading">What campus teams have built</h2><p>These three run in production today. Each one started as a bounded campus problem with a named owner, and each keeps a person checking the results. Start with the one that looks most like your problem.</p></div>
+
+<details class="build-fold">
+<summary>Campus projects built with TritonAI</summary>
+<h2 id="built-on-heading">Campus examples</h2>
 <div data-featured-use-cases="class-planner-app,passport-app,ai-use-case-meeting"></div>
 <p class="hub-section-action"><a class="btn btn-default" href="/use-cases/index.html">View all use cases</a></p>
+</details>
+
 </div>
 </section>
 
 <section class="hub-section gateway-usage-section" id="gateway-usage" aria-labelledby="gateway-usage-heading">
+
+<details class="build-fold">
+<summary>Gateway usage and trends</summary>
 <div data-gateway-usage="true"></div>
+</details>
+
 </section>
 
 <section class="hub-section hub-section-sand hub-full-bleed hosting-lanes-section" id="service-ladder" aria-labelledby="service-ladder-heading">
 <div class="container">
-<div class="hub-heading"><p class="home-kicker">From prototype to service</p><h2 id="service-ladder-heading">Add hosting and support as more people rely on it</h2><p>Something useful is not yet a service. As more people depend on it, as it touches more data, or as failure starts to cost something, move it up a rung. The <a href="/about/strategy.html">strategy page</a> describes the program lifecycle behind this ladder.</p></div>
+
+<details class="build-fold">
+<summary>Hosting and support as your project grows</summary>
+<div class="hub-heading"><p class="home-kicker">From prototype to service</p><h2 id="service-ladder-heading">Add hosting and support as more people rely on it</h2><p>Review hosting and support when the audience, data or impact of a failure changes. The <a href="/about/strategy.html">strategy page</a> describes the program lifecycle behind this ladder.</p></div>
 <figure class="hosting-lanes-figure" aria-describedby="service-ladder-caption">
 <ol class="hosting-lanes">
 <li class="hosting-lane hosting-lane-personal">
@@ -235,9 +246,14 @@ bannerMode: abstract
 <div class="hosting-lane-triggers" aria-label="Reasons to move to a higher rung"><strong>Move up when:</strong><ul><li><span class="glyphicon glyphicon-stats" aria-hidden="true"></span>Audience or reliance grows</li><li><span class="glyphicon glyphicon-lock" aria-hidden="true"></span>Data or integrations expand</li><li><span class="glyphicon glyphicon-alert" aria-hidden="true"></span>Failure or support impact rises</li></ul></div>
 <figcaption id="service-ladder-caption">The platform team runs the Gateway, publishes the patterns, and reviews the service path you propose. Your department owns the application, its data, accessibility, testing, user support, and a named technical owner. <a href="/about/team.html">See who owns what</a>.</figcaption>
 </figure>
+</details>
+
 </div>
 </section>
 
-<nav class="hub-section hub-link-panel" id="builder-resources" aria-labelledby="build-resources-heading"><div class="hub-heading"><p class="home-kicker">Builder resources</p><h2 id="build-resources-heading">Where to go next</h2></div><div class="row hub-link-columns"><div class="col-sm-6 col-md-4"><a href="/developer-apis/start.html"><strong>Get Started</strong><span>Eligibility, keys, installers, and setup</span></a></div><div class="col-sm-6 col-md-4"><a href="/developer-apis/citizen-developer.html"><strong>Plan a first project</strong><span>Pick a task you can check and a path that fits</span></a></div><div class="col-sm-6 col-md-4"><a href="https://docs.tritonai.ucsd.edu/llm-api/models"><strong>TritonAI model catalog</strong><span>Live capabilities, rates, and limits</span></a></div><div class="col-sm-6 col-md-4"><a href="/skills/index.html"><strong>Skills Library</strong><span>Reusable instructions for campus jobs</span></a></div><div class="col-sm-6 col-md-4"><a href="/about/trust-architecture.html"><strong>Trust, privacy, and hosting</strong><span>Protection Levels, routes, and oversight</span></a></div><div class="col-sm-6 col-md-4"><a href="/about/roadmap.html"><strong>Roadmap</strong><span>What the platform team is building next</span></a></div></div></nav>
+<nav class="hub-section hub-link-panel" id="builder-resources" aria-labelledby="build-resources-heading"><div class="hub-heading"><h2 id="build-resources-heading">Where to go next</h2></div><div class="row hub-link-columns"><div class="col-sm-6 col-md-4"><a href="/developer-apis/start.html"><strong>Get Started</strong><span>Eligibility, keys, installers, and setup</span></a></div><div class="col-sm-6 col-md-4"><a href="/developer-apis/citizen-developer.html"><strong>Plan a first project</strong><span>Pick a task you can check and a path that fits</span></a></div><div class="col-sm-6 col-md-4"><a href="https://docs.tritonai.ucsd.edu/llm-api/models"><strong>TritonAI model catalog</strong><span>Live capabilities, rates, and limits</span></a></div><div class="col-sm-6 col-md-4"><a href="/skills/index.html"><strong>Skills Library</strong><span>Reusable instructions for campus jobs</span></a></div><div class="col-sm-6 col-md-4"><a href="/about/trust-architecture.html"><strong>Trust, privacy, and hosting</strong><span>Protection Levels, routes, and oversight</span></a></div><div class="col-sm-6 col-md-4"><a href="/about/roadmap.html"><strong>Roadmap</strong><span>What the platform team is building next</span></a></div></div></nav>
 
-<section class="hub-section hub-subscribe" id="build-start" aria-labelledby="prototype-heading"><div class="row hub-split hub-split-align-center"><div class="col-md-8"><p class="home-kicker">Get a Gateway key</p><h2 id="prototype-heading">Request access and run a first test</h2><p>The Get Started page covers eligibility, funding, key protection, client choice, and installation. Most requests need only the form and a short description of the task.</p></div><div class="col-md-4 hub-subscribe-action"><a class="btn btn-primary btn-lg" href="/developer-apis/start.html">Request API access</a></div></div></section>
+<section class="hub-section hub-subscribe" id="build-start" aria-labelledby="prototype-heading">
+<h2 id="prototype-heading">Ready to try a task?</h2>
+<div class="build-links"><a href="/developer-apis/start.html#request-access">Request Gateway access</a><a href="/developer-apis/citizen-developer.html#practice-meeting">Practice with a meeting brief</a></div>
+</section>
