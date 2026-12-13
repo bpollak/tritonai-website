@@ -3,10 +3,10 @@ title: TritonAI Dictation Privacy Statement
 path: /developer-apis/dictation-privacy.html
 description: What TritonAI Dictation records, what it sends to the TritonAI Gateway, what it keeps on your computer, and the permissions it uses.
 eyebrow: Build with TritonAI
-lastReviewed: 2026-12-12
+lastReviewed: 2026-12-13
 audiences: [staff, faculty, researchers]
 owner: TritonAI
-source: "TritonAI Dictation pilot source code and public setup instructions reviewed December 12, 2026; TritonAI Harness Privacy Statement for Gateway handling"
+source: "TritonAI Dictation pilot source code and public setup instructions reviewed December 13, 2026; TritonAI Harness Privacy Statement for Gateway handling"
 canonicalUrl: /developer-apis/dictation-privacy.html
 relatedSlides: [platform-architecture]
 landingHub: true
@@ -58,7 +58,7 @@ bannerMode: abstract
 <article class="panel panel-default hub-action-card">
 <span class="glyphicon glyphicon-pencil" aria-hidden="true"></span>
 <h3>The transcript, for cleanup</h3>
-<p>AI cleanup is on by default for dictation you start in the app window. Dictation started with the keyboard shortcut skips cleanup unless you turn off Skip AI cleanup when using the shortcut in Settings. When cleanup runs, the app sends the transcript text with a fixed instruction to a second UC-hosted model to add capitalization and punctuation. Turn AI cleanup off and the text is not sent again.</p>
+<p>AI cleanup is on by default for Start dictation. The keyboard shortcut skips it by default. When cleanup is on, Dictation may send plain, unpunctuated text to a second UC-hosted model to decide whether to capitalize the first letter and add a period. Dictation skips this request if the text contains punctuation or numbers. Turn off AI cleanup to skip it for all transcripts.</p>
 </article>
 </div>
 <div class="col-md-4">
@@ -84,9 +84,10 @@ bannerMode: abstract
 <div class="row hub-number-grid hub-number-grid-light">
 <div class="col-sm-6 col-md-3"><article><span>01</span><h3>Recordings</h3><p>Audio is held in memory while you dictate and while it is transcribed. The app does not save recordings to disk. If a clip reaches the one-minute cap or a send fails, the app holds it for up to 60 seconds while you decide, then discards it. Retry sends the clip again. A microphone check measures the level on your computer and is not kept or sent.</p></article></div>
 <div class="col-sm-6 col-md-3"><article><span>02</span><h3>Transcripts</h3><p>The app keeps no transcript history. A finished result stays in the app for up to two minutes and is cleared when you choose Clear or close the window.</p></article></div>
-<div class="col-sm-6 col-md-3"><article><span>03</span><h3>Settings</h3><p>Your shortcut, option choices and connection choice are saved in the app's settings folder. These files hold no audio, transcript text or microphone names.</p></article></div>
+<div class="col-sm-6 col-md-3"><article><span>03</span><h3>Settings</h3><p>Dictation saves your shortcut, options, connection choice and any custom vocabulary in its settings folder. Vocabulary entries are stored as plain text on this device. These files contain no recordings, transcript history or microphone names.</p></article></div>
 <div class="col-sm-6 col-md-3"><article><span>04</span><h3>Gateway key</h3><p>A key you enter is stored in the macOS Keychain or Windows Credential Manager. On a Mac the app can instead read an existing campus key file that only your account can open. On a new Mac installation, if that file exists, Dictation uses it automatically the first time it opens. It does not copy or change that file.</p></article></div>
 </div>
+<p>Dictation applies your saved spellings on this device after transcription and any AI cleanup. It never sends your vocabulary list to the Gateway. Words you speak can still be part of the audio and transcript sent for processing. Avoid saving sensitive information in your vocabulary.</p>
 <p>Text that Dictation inserts into another application, or that you copy, becomes part of that application or your clipboard. From then on it is covered by that application's own storage and sharing, not by Dictation.</p>
 <p>Two other things are written to your computer. The system web view that draws the app window keeps its own working files. The app does not store audio or transcript text in them. When the app is updated, the installer keeps a copy of the previous version in a backup folder beside the app. It is not removed automatically.</p>
 </section>
@@ -162,6 +163,7 @@ bannerMode: abstract
 <li>Press Escape to cancel a recording before any audio is sent.</li>
 <li>Choose Clear to remove a transcript from the app right away.</li>
 <li>Turn off AI cleanup to keep every transcript from going to the second model.</li>
+<li>To delete a saved spelling, open Vocabulary, choose Remove next to the phrase, then choose Save vocabulary.</li>
 <li>Turn off insertion at the cursor or the shortcut in Settings.</li>
 <li>Choose Disconnect in Settings to remove the key Dictation is using, if you entered it, from the Keychain or Credential Manager. Do this before removing the app. A campus key file is left as it is.</li>
 <li>Remove microphone or Accessibility access for TritonAI Dictation in your system settings at any time.</li>
@@ -171,7 +173,7 @@ bannerMode: abstract
 <aside class="hub-quote-card deletion-quote-card">
 <span class="glyphicon glyphicon-time" aria-hidden="true"></span>
 <h3>Last updated</h3>
-<p>December 12, 2026. This statement changes when the app does. The date here shows the latest revision.</p>
+<p>December 13, 2026. This statement changes when the app does. The date here shows the latest revision.</p>
 </aside>
 </div>
 </div>

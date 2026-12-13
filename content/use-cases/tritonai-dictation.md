@@ -73,11 +73,16 @@ Allow microphone access when prompted. To insert text in another app, turn on **
 
 Dictation never submits the field for you. If it cannot confirm that the text reached the field, it holds the result for you to review in the app and does not insert it a second time. Check the field before you copy the result, because the text may already be there. Dictation leaves password fields, read-only fields and selected text alone. You can also open the app, choose **Start dictation**, and review the transcript there before you copy it.
 
+**Teach Dictation a spelling**
+
+Choose **Vocabulary** on the main screen or in **Settings**. Under **When you see**, enter the words as they appear in your transcript, such as “triton ai”. Under **Write instead**, enter “TritonAI”. Choose **Save vocabulary**. The next time those words appear together, Dictation uses your spelling. Choose **Original** to compare the result with the speech transcript.
+
 **What happens to your words**
 
 - Audio is held in memory while you speak. Recording is capped at 60 seconds. A recording that reaches the cap asks for confirmation before it is sent.
 - Speech goes to a UC-hosted speech-to-text model through the TritonAI Gateway. Cloud fallback is turned off.
-- By default, **Start dictation** uses a second UC-hosted model for AI cleanup. The keyboard shortcut skips cleanup for speed. You can change both settings. For ordinary prose it can only capitalize the start of a sentence and add a final period. If cleanup would change anything else, you get the original text.
+- **Start dictation** has AI cleanup on by default. The shortcut skips it by default. Dictation skips a second request for text with punctuation or numbers. For plain, unpunctuated speech, a second UC-hosted model can approve an initial capital and a final period. Dictation applies those changes on your device.
+- **Vocabulary** lets you save up to 50 phrases on this device. Dictation applies your spellings after transcription and any cleanup, even when you use the shortcut. It never sends the list to the Gateway.
 - The app keeps no transcript history. A finished result clears after two minutes.
 - A Gateway key you enter in the app is stored in the macOS Keychain or Windows Credential Manager.
 - The app checks GitHub for a newer version at launch and once a day. Those requests carry no key, audio or text.
