@@ -71,7 +71,7 @@
     },
     "/developer-apis/index.html": {
       "title": "Build with TritonAI",
-      "description": "Get one Gateway key to approved AI models, then build with TritonAI Harness, another compatible client, n8n, or your own code.",
+      "description": "Start with TritonAI Harness for everyday work on your computer, then connect an application or workflow through the TritonAI Gateway.",
       "schemaAbout": [
         "Artificial intelligence development",
         "Generative AI applications",

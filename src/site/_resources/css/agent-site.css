@@ -7549,3 +7549,6 @@ main#main-content .home-updates + .home-news {
   margin-top: 0;
   border-top: 1px solid rgba(24, 43, 73, 0.12);
 }
+
+/* Build page intro: the data note under the buttons reads as a note, with room above it. */
+main#main-content.build-guide .build-welcome p.build-note { margin: 18px 0 4px; font-size: 15px; color: #344c5a; }

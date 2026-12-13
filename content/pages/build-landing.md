@@ -1,9 +1,9 @@
 ---
 title: Build with TritonAI
 path: /developer-apis/index.html
-description: Get one Gateway key to approved AI models, then build with TritonAI Harness, another compatible client, n8n, or your own code.
+description: Start with TritonAI Harness for everyday work on your computer, then connect an application or workflow through the TritonAI Gateway.
 eyebrow: TritonAI Harness and Gateway
-lastReviewed: 2026-12-12
+lastReviewed: 2026-12-13
 audiences: [developers, researchers, staff, leaders, students]
 source: TritonAI developer documentation, API access intake and funding guidance, UC Protection Level Classification, TritonAI strategy presentation, ITS-TritonAI n8n service documentation, TritonAI Harness stable documentation, the public Model Hub reviewed October 2, 2026, and RAIN student Gateway intake confirmed November 19, 2026
 canonicalUrl: /developer-apis/index.html
@@ -16,33 +16,37 @@ bannerMode: abstract
 
 <section class="hub-section hub-section-intro build-welcome illustrated-intro" aria-labelledby="build-intro-heading">
 <div class="intro-copy">
-<h2 id="build-intro-heading">Start with a Gateway key</h2>
-<p>Work with files in TritonAI Harness or connect your own app. Your Gateway key gives you access to approved AI models.</p>
+<p class="home-kicker">Start here · No coding needed</p>
+<h2 id="build-intro-heading">Start with TritonAI Harness</h2>
+<p>TritonAI Harness is a desktop app for everyday work. Open a folder on your computer, describe the task in plain language, and Harness drafts the result with campus-approved AI models. You review each change before you keep it.</p>
+<p>To use it, you need a Gateway key. The key is your personal access to the campus models.</p>
 <div class="build-actions">
 <a class="btn btn-primary" href="/developer-apis/start.html#request-access">Get a Gateway key</a>
 <a class="btn btn-default" href="/developer-apis/start.html#harness">Install TritonAI Harness</a>
 </div>
-<nav class="build-links" aria-label="Gateway resources">
-<a href="#model-catalog">Browse models</a>
-<a href="#what-it-costs">Check costs</a>
+<p class="build-note">Harness is approved for UC information up to Protection Level 3 (P3) within approved campus setups. P4 data needs specific approval. <a href="/about/trust-architecture.html#protection-levels">Check data requirements</a>.</p>
+<nav class="build-links" aria-label="Harness shortcuts">
+<a href="#what-it-costs">Costs</a>
+<a href="/training-resources/events.html">Live sessions</a>
 <a href="/developer-apis/start.html#student-access">Student access through RAIN</a>
-<a href="/about/trust-architecture.html#protection-levels">Data requirements</a>
+<a href="#api-gateway">Building an application?</a>
 </nav>
 </div>
 <figure class="panel panel-primary process-panel" aria-labelledby="build-flow-title">
-<figcaption class="panel-heading" id="build-flow-title">How a request reaches a model</figcaption>
+<figcaption class="panel-heading" id="build-flow-title">Get started in three steps</figcaption>
 <ol class="list-group process-steps">
-<li class="list-group-item"><span class="process-step-icon"><span class="glyphicon glyphicon-folder-open" aria-hidden="true"></span></span><div class="process-step-copy"><strong>Harness or app</strong><span>Send a request from TritonAI Harness or your own code.</span></div></li>
-<li class="list-group-item"><span class="process-step-icon"><span class="glyphicon glyphicon-lock" aria-hidden="true"></span></span><div class="process-step-copy"><strong>Gateway</strong><span>Your key controls model access and limits.</span></div></li>
-<li class="list-group-item"><span class="process-step-icon"><span class="glyphicon glyphicon-ok" aria-hidden="true"></span></span><div class="process-step-copy"><strong>Approved model</strong><span>A UC-hosted or enterprise cloud model returns the result.</span></div></li>
+<li class="list-group-item"><span class="process-step-icon"><span class="glyphicon glyphicon-envelope" aria-hidden="true"></span></span><div class="process-step-copy"><strong>Request a Gateway key</strong><span>Fill out the access form. Requests that use UC-hosted models are approved automatically, and your key arrives by email.</span></div></li>
+<li class="list-group-item"><span class="process-step-icon"><span class="glyphicon glyphicon-download-alt" aria-hidden="true"></span></span><div class="process-step-copy"><strong>Install Harness</strong><span>Run the installer on a Mac with Apple silicon or a Windows computer. Paste your key when it asks.</span></div></li>
+<li class="list-group-item"><span class="process-step-icon"><span class="glyphicon glyphicon-ok" aria-hidden="true"></span></span><div class="process-step-copy"><strong>Try a first task</strong><span>Follow the Essentials lesson, about 8 minutes, with fictional practice files.</span></div></li>
 </ol>
 </figure>
 </section>
 <section class="hub-section hub-section-cool" id="builder-entry-points" aria-labelledby="builder-routes-heading">
-<h2 id="builder-routes-heading">Choose a starting point</h2>
+<h2 id="builder-routes-heading">Choose a path</h2>
+<p>Most people start in Harness. Developers and teams with a repeating process have two more paths.</p>
 <div class="row build-paths">
-<div class="col-md-4"><article class="panel panel-default build-path-card builder-track-card"><div class="panel-body"><span class="build-path-icon"><span class="glyphicon glyphicon-folder-open" aria-hidden="true"></span></span><h3>Compare files in Harness</h3><p>Review the changes between drafts and decide which edits to keep.</p></div><div class="panel-footer"><a href="/developer-apis/harness.html">Explore TritonAI Harness<span class="glyphicon glyphicon-chevron-right" aria-hidden="true"></span></a></div></article></div>
-<div class="col-md-4"><article class="panel panel-default build-path-card builder-track-card"><div class="panel-body"><span class="build-path-icon"><span class="glyphicon glyphicon-console" aria-hidden="true"></span></span><h3>Connect an application</h3><p>Call an approved model from your code or another client.</p></div><div class="panel-footer"><a href="/developer-apis/start.html#other-clients">See API setup<span class="glyphicon glyphicon-chevron-right" aria-hidden="true"></span></a></div></article></div>
+<div class="col-md-4"><article class="panel panel-default build-path-card builder-track-card"><div class="panel-body"><span class="build-path-icon"><span class="glyphicon glyphicon-folder-open" aria-hidden="true"></span></span><h3>Work in Harness</h3><p>Watch the demo, try example tasks and see the plugins, skills and training.</p></div><div class="panel-footer"><a href="/developer-apis/harness.html">Explore TritonAI Harness<span class="glyphicon glyphicon-chevron-right" aria-hidden="true"></span></a></div></article></div>
+<div class="col-md-4"><article class="panel panel-default build-path-card builder-track-card"><div class="panel-body"><span class="build-path-icon"><span class="glyphicon glyphicon-console" aria-hidden="true"></span></span><h3>Connect an application</h3><p>For developers. Call an approved model from your code or another client.</p></div><div class="panel-footer"><a href="/developer-apis/start.html#other-clients">See API setup<span class="glyphicon glyphicon-chevron-right" aria-hidden="true"></span></a></div></article></div>
 <div class="col-md-4"><article class="panel panel-default build-path-card builder-track-card"><div class="panel-body"><span class="build-path-icon"><span class="glyphicon glyphicon-transfer" aria-hidden="true"></span></span><h3>Automate a process</h3><p>Schedule a report in n8n. Request separate access for the workflow.</p></div><div class="panel-footer"><a href="/developer-apis/start.html#n8n">Request n8n access<span class="glyphicon glyphicon-chevron-right" aria-hidden="true"></span></a></div></article></div>
 </div>
 <nav class="build-links" aria-label="Getting started">
@@ -79,8 +83,9 @@ bannerMode: abstract
 <section class="hub-section hub-section-sand hub-full-bleed api-gateway-section" id="api-gateway" aria-labelledby="api-gateway-heading">
 <div class="container">
 
+<p class="home-kicker">For developers and technical teams</p>
 <h2 id="api-gateway-heading">TritonAI Gateway</h2>
-<p>The Gateway routes requests to the models approved for your project. Use only data covered by your approval. Standard access excludes P4.</p>
+<p>The Gateway is the service behind Harness. It routes each request to a model approved for your project. If you are building your own application, you connect to the Gateway directly. Use only data covered by your approval. Standard access excludes P4.</p>
 <nav class="build-links" aria-label="Connect to the Gateway">
 <a href="/developer-apis/start.html#other-clients">Connect with your key</a>
 <a href="https://docs.tritonai.ucsd.edu/llm-api/api-reference">API reference</a>
