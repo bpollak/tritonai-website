@@ -76,6 +76,15 @@
       "details": "<p>TritonAI Harness 0.4.3 is the stable release for Mac and Windows. For UC-hosted models, choose Default (Work / Tasks) or Heavy (Build / Code). Microsoft 365 connects through a browser sign-in without a device code, and the microphone in the message box dictates through TritonAI. Help checks for common setup and connection problems.</p><p>To update an existing installation, open Settings, choose About and select Check for Updates. <a href=\"/developer-apis/harness-release-notes.html\">Read the Harness release notes</a> or <a href=\"/training/harness/\">start the Harness training</a>.</p>"
     },
     {
+      "id": "2026-12-tritongpt-inkling-default",
+      "stream": "product",
+      "date": "2026-12",
+      "displayDate": "December 2026",
+      "area": "tritongpt",
+      "title": "Inkling 2 Mini is the new TritonGPT default model",
+      "details": "<p>Inkling 2 Mini is now the default model in TritonGPT. It is a UC-hosted model and replaces Muse Glimmer 30B as the default. You can still switch to another approved model for a conversation. <a href=\"/tritongpt/release-notes/models.html\">See how to choose a model</a>.</p>"
+    },
+    {
       "id": "2026-11-25-harness-chat-iphone-beta",
       "stream": "program",
       "date": "2026-11-25",
