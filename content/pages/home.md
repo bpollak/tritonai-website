@@ -27,7 +27,29 @@ relatedSlides: [uc-san-diego-ai-strategy-2026, citizen-developer-ecosystem, plat
 <a href="/developer-apis/index.html#model-catalog">Browse models</a>
 </div>
 </div>
-<div class="home-pier"><img alt="Scripps Pier beneath a rainbow over the Pacific Ocean" class="img-responsive" src="/_images/homepage/scripps-pier-768.webp" srcset="/_images/homepage/scripps-pier-768.webp 768w, /_images/homepage/scripps-pier-1200.webp 1200w" sizes="(max-width: 991px) 94vw, 50vw" width="1200" height="410"></div>
+<figure class="home-visual" aria-labelledby="home-visual-caption">
+<div class="home-visual-stage" aria-hidden="true">
+<div class="home-visual-window">
+<div class="home-visual-bar"><span class="home-visual-dots"><i></i><i></i><i></i></span><span class="home-visual-title">TritonAI Harness</span><span class="home-visual-folder"><span class="glyphicon glyphicon-folder-open"></span>workshop-planning</span></div>
+<div class="home-visual-thread">
+<p class="home-visual-request">Compare Draft-1.docx and Draft-2.docx. List what changed and flag anything that needs a decision.</p>
+<p class="home-visual-status">Worked for 28s</p>
+<ul class="home-visual-changes">
+<li><span class="glyphicon glyphicon-ok"></span><span>Workshop date moved to Friday</span><code>Draft-2.docx</code></li>
+<li><span class="glyphicon glyphicon-ok"></span><span>Budget summary shortened</span><code>Draft-2.docx</code></li>
+<li class="home-visual-flag"><span class="glyphicon glyphicon-flag"></span><span>Room not confirmed in either draft</span><em>Needs a decision</em></li>
+</ul>
+</div>
+<div class="home-visual-composer"><span>Ask for changes or send a follow-up</span><span class="home-visual-mode"><span class="glyphicon glyphicon-lock"></span>Supervised</span></div>
+</div>
+<div class="home-visual-feeds"><span class="home-visual-line"></span><span class="home-visual-app"><span class="glyphicon glyphicon-console"></span>Your application</span></div>
+<div class="home-visual-gateway">
+<div class="home-visual-gateway-name"><span class="glyphicon glyphicon-transfer"></span><div><strong>TritonAI Gateway</strong><small>One key for approved models</small></div></div>
+<ul><li><span class="glyphicon glyphicon-hdd"></span>UC-hosted</li><li><span class="glyphicon glyphicon-cloud"></span>Enterprise cloud</li></ul>
+</div>
+</div>
+<figcaption class="sr-only" id="home-visual-caption">Illustration with sample content. In TritonAI Harness, a request to compare two drafts returns a list of changes, each with its source file, and flags one item that needs a decision. Harness and your own application connect through the TritonAI Gateway to UC-hosted and enterprise cloud models.</figcaption>
+</figure>
 </section>
 <div class="campus-links">
 <a href="https://tritongpt.ucsd.edu/">Open TritonGPT</a>
