@@ -27,6 +27,17 @@ bannerMode: abstract
 </section>
 
 <!-- DICTATION_RELEASES -->
+<section class="hub-section legal-text legal-text-body" aria-labelledby="dictation-0-3-20">
+<p class="home-kicker">Version 0.3.20 · December 13, 2026</p>
+<h2 id="dictation-0-3-20">Text shortcuts, spoken corrections and longer recordings</h2>
+<ul>
+<li>In Settings, choose Text shortcuts to save a message you use often. Name it “my introduction,” then say “insert my introduction” by itself to use it. Keep private details out of saved text.</li>
+<li>In Writing style, turn on Use spoken corrections. Say “Let’s meet Tuesday, actually Wednesday” to get “Let’s meet Wednesday.” This works for days, months and parts of the day. Choose Original to check what you said.</li>
+<li>In Vocabulary, turn on Use UC San Diego spellings for names like TritonAI, UCPath and Geisel Library. Your own spelling takes priority for the same phrase.</li>
+<li>In Dictation, turn on Record for up to 5 minutes for longer emails and documents. The default is still 1 minute. If you reach the limit, choose whether to send or discard the recording.</li>
+</ul>
+</section>
+
 <section class="hub-section legal-text legal-text-body" aria-labelledby="dictation-0-3-19">
 <p class="home-kicker">Version 0.3.19 · December 13, 2026</p>
 <h2 id="dictation-0-3-19">Find settings and preview your writing</h2>

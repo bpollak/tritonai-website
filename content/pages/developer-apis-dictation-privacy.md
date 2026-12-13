@@ -51,7 +51,7 @@ bannerMode: abstract
 <article class="panel panel-default hub-action-card">
 <span class="glyphicon glyphicon-volume-up" aria-hidden="true"></span>
 <h3>Your recording</h3>
-<p>When you stop a dictation, the app sends the audio clip to a UC-hosted speech-to-text model through the Gateway. Recording is capped at 60 seconds, and a clip that reaches the cap asks you to confirm first. Canceling before you stop sends no audio. Canceling after you stop cannot recall a clip that was already sent.</p>
+<p>When you stop a dictation, the app sends the audio clip to a UC-hosted speech-to-text model through the Gateway. The recording limit is one minute. In Settings, you can choose to record for up to five minutes. If you reach either limit, the app asks you to confirm before sending the clip. Canceling before you stop sends no audio. Canceling after you stop cannot recall a clip that was already sent.</p>
 </article>
 </div>
 <div class="col-md-4">
@@ -82,12 +82,12 @@ bannerMode: abstract
 <h2 id="dictation-local-heading">What stays on your computer</h2>
 </div>
 <div class="row hub-number-grid hub-number-grid-light">
-<div class="col-sm-6 col-md-3"><article><span>01</span><h3>Recordings</h3><p>Audio is held in memory while you dictate and while it is transcribed. The app does not save recordings to disk. If a clip reaches the one-minute cap or a send fails, the app holds it for up to 60 seconds while you decide, then discards it. Retry sends the clip again. A microphone check measures the level on your computer and is not kept or sent.</p></article></div>
+<div class="col-sm-6 col-md-3"><article><span>01</span><h3>Recordings</h3><p>Audio is held in memory while you dictate and while it is transcribed. The app does not save recordings to disk. If a clip reaches the recording limit or a send fails, the app holds it for up to 60 seconds while you decide, then discards it. Retry sends the clip again. A microphone check measures the level on your computer and is not kept or sent.</p></article></div>
 <div class="col-sm-6 col-md-3"><article><span>02</span><h3>Transcripts</h3><p>The app keeps no transcript history. A finished result stays in the app for up to two minutes and is cleared when you choose Clear or close the window.</p></article></div>
-<div class="col-sm-6 col-md-3"><article><span>03</span><h3>Settings</h3><p>Dictation saves your shortcut, options, connection choice and any custom vocabulary in its settings folder. Vocabulary entries are stored as plain text on this device. These files contain no recordings, transcript history or microphone names.</p></article></div>
+<div class="col-sm-6 col-md-3"><article><span>03</span><h3>Settings</h3><p>Dictation saves your preferences and connection choice in its settings folder. Custom spellings, text shortcut names and their messages are saved as plain text on this device. These files contain no recordings, transcript history or microphone names.</p></article></div>
 <div class="col-sm-6 col-md-3"><article><span>04</span><h3>Gateway key</h3><p>A key you enter is stored in the macOS Keychain or Windows Credential Manager. On a Mac the app can instead read an existing campus key file that only your account can open. On a new Mac installation, if that file exists, Dictation uses it automatically the first time it opens. It does not copy or change that file.</p></article></div>
 </div>
-<p>Dictation applies your saved spellings on this device after transcription and any AI cleanup. It never sends your vocabulary list to the Gateway. Words you speak can still be part of the audio and transcript sent for processing. Avoid saving sensitive information in your vocabulary.</p>
+<p>After transcription and any AI cleanup, Dictation applies spellings, spoken corrections and text shortcuts on this device. It never sends your vocabulary list, shortcut list or saved messages to the Gateway. Words you speak can still be part of the audio and transcript sent for processing. Avoid saving sensitive information in your vocabulary or text shortcuts.</p>
 <p>Text that Dictation inserts into another application, or that you copy, becomes part of that application or your clipboard. From then on it is covered by that application's own storage and sharing, not by Dictation.</p>
 <p>Two other things are written to your computer. The system web view that draws the app window keeps its own working files. The app does not store audio or transcript text in them. When the app is updated, the installer keeps a copy of the previous version in a backup folder beside the app. It is not removed automatically.</p>
 </section>
@@ -164,6 +164,7 @@ bannerMode: abstract
 <li>Choose Clear to remove a transcript from the app right away.</li>
 <li>Turn off AI cleanup to keep every transcript from going to the second model.</li>
 <li>To delete a saved spelling, open Vocabulary, choose Remove next to the phrase, then choose Save settings.</li>
+<li>To delete a saved message, open Settings, choose Text shortcuts, select Remove next to the message and choose Save settings.</li>
 <li>Turn off insertion at the cursor or the shortcut in Settings.</li>
 <li>Open Settings, choose Setup and select Disconnect to remove the key Dictation is using, if you entered it, from the Keychain or Credential Manager. Do this before removing the app. A campus key file is left as it is.</li>
 <li>Remove microphone or Accessibility access for TritonAI Dictation in your system settings at any time.</li>

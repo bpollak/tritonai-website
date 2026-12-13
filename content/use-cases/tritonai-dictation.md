@@ -80,6 +80,7 @@ Open **Settings**. Choose a section on the left, or use the menu at the top if y
 - **Dictation** lets you choose a key and decide whether to hold it down or press it twice. Turn on **Insert at the cursor in other apps** to put text where you are typing. Turn it off to review your words in Dictation and copy them yourself.
 - **Writing style** shows a sample sentence as you change each option. **Remove filler words** drops sounds like “um.” **Remove false starts** changes “we should, we should go” to “we should go.” The preview uses an example on your device and leaves your microphone off.
 - **Vocabulary** lets you teach Dictation how to spell names and phrases.
+- **Text shortcuts** lets you save a message and insert it by saying a few words.
 - **Voice commands** lets you speak punctuation and line breaks. Turn on **Use commands** and say “Ready dictation question mark” to write “Ready?”
 - **Setup** lets you manage your TritonAI connection and open the microphone and permission checks.
 - **About & updates** has the guide, release notes and links to the privacy statement and terms of use.
@@ -88,16 +89,33 @@ In **Writing style**, choose **Email** for a blank line after a greeting, **Chat
 
 Choose **Save settings** once to keep your changes across sections. **Cancel** discards them.
 
+**Use a saved message**
+
+In **Settings → Text shortcuts**, enter a name like “my introduction” and the message you want to insert. Choose **Save settings**. Start dictating, say just “insert my introduction” and stop. If you say it as part of a longer sentence, Dictation writes the words you said.
+
+You can save up to 20 shortcuts. Each message can be up to 1,500 characters. Choose **Remove** and **Save settings** to delete one. Keep private details out of saved messages.
+
+**Correct yourself as you speak**
+
+In **Settings → Writing style**, turn on **Use spoken corrections**. Say “Let’s meet Tuesday, actually Wednesday” or “Let’s meet Tuesday, I mean Wednesday” to get “Let’s meet Wednesday.” It works with days, months and parts of the day. It leaves names and amounts alone. Choose **Original** to check a change.
+
+**Dictate a longer message**
+
+In **Settings → Dictation**, turn on **Record for up to 5 minutes**. Choose **Press to start and stop** if you want to let go of the key while speaking. If you reach the limit, open Dictation and choose **Send clip** or **Discard** within 60 seconds. Check long transcripts for missed words. If only part of the text appears in another app, check the field before you paste a copy.
+
 **Teach Dictation a spelling**
+
+Turn on **Use UC San Diego spellings** in **Vocabulary** for campus names like TritonAI, UCPath and Geisel Library. If you save your own spelling for the same phrase, Dictation uses yours.
 
 Choose **Vocabulary** on the main screen or in **Settings**. Under **When you see**, enter the words as they appear in your transcript, such as “triton ai”. Under **Write instead**, enter “TritonAI”. Choose **Save settings**. The next time those words appear together, Dictation uses your spelling. Choose **Original** to compare the result with the speech transcript.
 
 **What happens to your words**
 
-- Audio is held in memory while you speak. Recording is capped at 60 seconds. A recording that reaches the cap asks for confirmation before it is sent.
+- Audio is held in memory while you speak. The limit is one minute unless you choose five minutes. A recording that reaches the cap asks for confirmation before it is sent.
 - Speech goes to a UC-hosted speech-to-text model through the TritonAI Gateway. Cloud fallback is turned off.
 - **Start dictation** has AI cleanup on by default. The shortcut skips it by default. Dictation skips a second request for text with punctuation or numbers. For plain, unpunctuated speech, a second UC-hosted model can approve an initial capital and a final period. Dictation applies those changes on your device.
 - **Vocabulary** lets you save up to 50 phrases on this device. Dictation applies your spellings after transcription and any cleanup, even when you use the shortcut. It never sends the list to the Gateway.
+- Dictation saves text shortcuts in plain text on this device. It applies shortcuts and spoken corrections locally. It does not send your list of shortcuts or saved messages to the Gateway.
 - The app keeps no transcript history. A finished result clears after two minutes.
 - A Gateway key you enter in the app is stored in the macOS Keychain or Windows Credential Manager.
 - The app checks GitHub for a newer version at launch and once a day. Those requests carry no key, audio or text.
