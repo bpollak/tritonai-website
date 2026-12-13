@@ -324,6 +324,7 @@ const USE_CASE_ICON_MAP = {
   "class-planner-app": "calendar",
   "voice-agent": "earphone",
   "passport-app": "check",
+  "tritonai-dictation": "volume-up",
 };
 
 const USE_CASE_MEDIA = {
@@ -374,6 +375,10 @@ const USE_CASE_MEDIA = {
   "voice-agent": {
     src: "/_images/use-cases/voice-agent-public.webp",
     alt: "Staff conversation waveform with protected segments becoming a human-reviewed evidence map",
+  },
+  "tritonai-dictation": {
+    src: "/_images/use-cases/tritonai-dictation-public.webp",
+    alt: "Two TritonAI Dictation windows, one recording speech and one showing the finished transcript ready to copy",
   },
 };
 
