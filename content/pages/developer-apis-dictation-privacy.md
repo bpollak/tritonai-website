@@ -163,9 +163,9 @@ bannerMode: abstract
 <li>Press Escape to cancel a recording before any audio is sent.</li>
 <li>Choose Clear to remove a transcript from the app right away.</li>
 <li>Turn off AI cleanup to keep every transcript from going to the second model.</li>
-<li>To delete a saved spelling, open Vocabulary, choose Remove next to the phrase, then choose Save vocabulary.</li>
+<li>To delete a saved spelling, open Vocabulary, choose Remove next to the phrase, then choose Save settings.</li>
 <li>Turn off insertion at the cursor or the shortcut in Settings.</li>
-<li>Choose Disconnect in Settings to remove the key Dictation is using, if you entered it, from the Keychain or Credential Manager. Do this before removing the app. A campus key file is left as it is.</li>
+<li>Open Settings, choose Setup and select Disconnect to remove the key Dictation is using, if you entered it, from the Keychain or Credential Manager. Do this before removing the app. A campus key file is left as it is.</li>
 <li>Remove microphone or Accessibility access for TritonAI Dictation in your system settings at any time.</li>
 </ul>
 </div>

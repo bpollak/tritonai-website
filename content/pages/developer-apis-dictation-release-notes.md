@@ -18,7 +18,7 @@ bannerMode: abstract
 <section class="hub-section hub-section-intro legal-text" aria-labelledby="dictation-update">
 <p class="home-kicker">Pilot desktop app · Mac and Windows</p>
 <h2 id="dictation-update">How to update Dictation</h2>
-<p class="hub-lede">Save your work, open <strong>Settings</strong> and choose <strong>Check for updates</strong>. When an update is available, choose <strong>Download and Install</strong>. Dictation backs up the current version and reopens with your saved settings.</p>
+<p class="hub-lede">Save your work, open <strong>Settings</strong> and choose <strong>About &amp; updates</strong>. Select <strong>Check for updates</strong>. In older versions, look at the bottom of Settings. When an update is available, choose <strong>Download and Install</strong>. Dictation backs up the current version and reopens with your saved settings.</p>
 <p>If you use version 0.3.7 or earlier, ask TritonAI Harness to “Update TritonAI Dictation.”</p>
 <nav class="build-links" aria-label="Dictation resources">
 <a href="/use-cases/tritonai-dictation.html">Setup and dictation guide</a>
@@ -27,6 +27,17 @@ bannerMode: abstract
 </section>
 
 <!-- DICTATION_RELEASES -->
+<section class="hub-section legal-text legal-text-body" aria-labelledby="dictation-0-3-19">
+<p class="home-kicker">Version 0.3.19 · December 13, 2026</p>
+<h2 id="dictation-0-3-19">Find settings and preview your writing</h2>
+<ul>
+<li>Open Settings and choose a section on the left. In a small window, use the menu at the top. Each setting explains what it does.</li>
+<li>In Writing style, change a switch or choose a format to see how a sample sentence changes. The preview uses a built-in example on your device. It does not turn on the microphone or send text to TritonAI.</li>
+<li>Move between sections to make changes, then choose Save settings once. Cancel discards your changes.</li>
+<li>Go to About &amp; updates to check for a new version, read release notes or open the Dictation guide.</li>
+</ul>
+</section>
+
 <section class="hub-section legal-text legal-text-body" aria-labelledby="dictation-0-3-18">
 <p class="home-kicker">Version 0.3.18 · December 13, 2026</p>
 <h2 id="dictation-0-3-18">Clean up speech and choose a writing style</h2>

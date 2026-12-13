@@ -73,9 +73,24 @@ Allow microphone access when prompted. To insert text in another app, turn on **
 
 Dictation never submits the field for you. If it cannot confirm that the text reached the field, it holds the result for you to review in the app and does not insert it a second time. Check the field before you copy the result, because the text may already be there. Dictation leaves password fields, read-only fields and selected text alone. You can also open the app, choose **Start dictation**, and review the transcript there before you copy it.
 
+**Choose how Dictation writes**
+
+Open **Settings**. Choose a section on the left, or use the menu at the top if your window is small.
+
+- **Dictation** lets you choose a key and decide whether to hold it down or press it twice. Turn on **Insert at the cursor in other apps** to put text where you are typing. Turn it off to review your words in Dictation and copy them yourself.
+- **Writing style** shows a sample sentence as you change each option. **Remove filler words** drops sounds like “um.” **Remove false starts** changes “we should, we should go” to “we should go.” The preview uses an example on your device and leaves your microphone off.
+- **Vocabulary** lets you teach Dictation how to spell names and phrases.
+- **Voice commands** lets you speak punctuation and line breaks. Turn on **Use commands** and say “Ready dictation question mark” to write “Ready?”
+- **Setup** lets you manage your TritonAI connection and open the microphone and permission checks.
+- **About & updates** has the guide, release notes and links to the privacy statement and terms of use.
+
+In **Writing style**, choose **Email** for a blank line after a greeting, **Chat** to drop the last period in a short message or **Document** to add a capital letter and a final period to a simple sentence. **Automatic by app** matches the app where you use the shortcut, such as Outlook, Teams or Word. For webmail, choose **Email** yourself.
+
+Choose **Save settings** once to keep your changes across sections. **Cancel** discards them.
+
 **Teach Dictation a spelling**
 
-Choose **Vocabulary** on the main screen or in **Settings**. Under **When you see**, enter the words as they appear in your transcript, such as “triton ai”. Under **Write instead**, enter “TritonAI”. Choose **Save vocabulary**. The next time those words appear together, Dictation uses your spelling. Choose **Original** to compare the result with the speech transcript.
+Choose **Vocabulary** on the main screen or in **Settings**. Under **When you see**, enter the words as they appear in your transcript, such as “triton ai”. Under **Write instead**, enter “TritonAI”. Choose **Save settings**. The next time those words appear together, Dictation uses your spelling. Choose **Original** to compare the result with the speech transcript.
 
 **What happens to your words**
 
@@ -98,4 +113,4 @@ Dictation is an early pilot, and parts of it will change.
 - On Windows, live microphone capture and key entry have not yet been tested on a physical device. Dictation has not been tested on a managed device.
 - Dictation works in English. Some managed or custom editors may not accept inserted text.
 
-To try it, you need TritonAI Harness and your own Gateway key. Follow the pilot instructions to add the installer skill, then ask Harness to “Install TritonAI Dictation.” Harness downloads the verified installer and opens the app. After that, Dictation runs on its own, so you can quit Harness and keep dictating. Read the [Dictation release notes](/developer-apis/dictation-release-notes.html) to see what changed. When **Update available** appears, choose **Download and Install**. You can also choose **Check for updates** in Settings.
+To try it, you need TritonAI Harness and your own Gateway key. Follow the pilot instructions to add the installer skill, then ask Harness to “Install TritonAI Dictation.” Harness downloads the verified installer and opens the app. After that, Dictation runs on its own, so you can quit Harness and keep dictating. Read the [Dictation release notes](/developer-apis/dictation-release-notes.html) to see what changed. When **Update available** appears, choose **Download and Install**. You can also open **Settings**, choose **About & updates** and select **Check for updates**. In older versions, look at the bottom of Settings.
