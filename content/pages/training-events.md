@@ -14,7 +14,7 @@ relatedSlides: []
 
 <section class="event-section" id="upcoming-events" aria-labelledby="upcoming-events-heading">
   <h2 id="upcoming-events-heading">Upcoming events</h2>
-  <article class="panel panel-default event-archive-card" data-event-until="2026-12-15T00:00:00-08:00">
+  <article class="panel panel-default event-archive-card" data-event-until="2026-12-14T12:00:00-08:00">
     <div class="panel-body">
       <p class="event-date">Monday, Dec. 14, 2026, 10:30 a.m. Pacific</p>
       <h3>AI Town Hall</h3>

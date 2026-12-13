@@ -2,7 +2,7 @@
   "title": "TritonAI Roadmap",
   "description": "A public, status-based view of approved TritonAI work from the 2023 chatbot launch through the 2026 governed builder path and current priorities for early 2027. The platform now serves 73,000+ students, faculty, and staff. Completed work links to verified program updates when a corresponding public update is available.",
   "owner": "TritonAI program",
-  "lastReviewed": "2026-08-22",
+  "lastReviewed": "2026-12-13",
   "source": "TritonAI Ecosystem Timeline and AI Roadmap 2026 Q1-Q3, approved TritonAI team project records, and public product pages",
   "canonicalUrl": "/about/roadmap.html",
   "audiences": ["students", "faculty", "staff", "developers", "leaders"],
@@ -90,7 +90,7 @@
       "period": "Q3 2025 — Integrate",
       "title": "Widget & Infra",
       "status": "Shipped",
-      "summary": "Deployed the Blink AI widget without a login requirement and integrated LiteLLM to enable model choice.",
+      "summary": "Deployed the Blink AI widget without a login requirement and added a model gateway to enable model choice.",
       "links": [
         { "label": "View the Blink widget update", "href": "/about/tritonai-updates.html#2025-07-07-chatbot-widget" }
       ],
@@ -119,21 +119,21 @@
       "period": "Q1 2026 — Agents",
       "title": "Ecosystem Expansion",
       "status": "Pilot",
-      "summary": "Launched transcript OCR and student record matching, expanded instructional AI to 8 courses with scheduling assistant pilots, and opened the TritonAI site with API access and early N8N workflows.",
+      "summary": "Launched transcript OCR and student record matching, expanded instructional AI to 8 courses with scheduling assistant pilots, and opened the TritonAI site with API access and early n8n workflows.",
       "details": [
         "Transcript verification moved from an OCR and matching proof of concept toward an OnBase handoff for enrollment operations.",
         "Instructional AI added one-click assistant creation while scheduling and spring-course pilots continued.",
         "Contract review expanded as a supervised Procurement workflow with configurable, policy-backed redlining.",
-        "The TritonAI site and Developer APIs opened governed model access for campus builders.",
+        "The TritonAI site and the TritonAI Gateway opened governed model access for campus builders.",
         "Research proposal risk and research alignment proofs of concept tested focused research-support workflows."
       ],
       "links": [
         { "label": "Transcript matching", "href": "/use-cases/transcript-matching.html" },
         { "label": "Instructional AI", "href": "/use-cases/instructional-ai.html" },
-        { "label": "Developer APIs", "href": "/developer-apis/index.html" }
+        { "label": "Build with TritonAI", "href": "/developer-apis/index.html" }
       ],
       "owner": "TritonAI solutions team and sponsoring units",
-      "lastReviewed": "2026-07-27",
+      "lastReviewed": "2026-12-13",
       "source": "TritonAI Ecosystem Timeline and AI Roadmap 2026 — Quarter 1",
       "relatedSlides": ["TritonGPT Initiative", "AI Roadmap 2026 — Quarter 1", "Use Cases"],
       "icon": "search",
@@ -149,7 +149,7 @@
       "status": "Pilot",
       "summary": "The builder path expanded, and TritonGPT moved into the campus mobile app. A Canvas-integrated instructional assistant shipped. The July update confirmed transcript matching and contract review in production; finance work remained in pilot. Research, BioBib, and observability pilots moved ahead as well.",
       "details": [
-        "Developer API access and N8N Agent Builder broadened the path from model access to supervised workflow orchestration.",
+        "Gateway access and the n8n agent builder broadened the path from model access to supervised workflow orchestration.",
         "TritonGPT extended into the campus mobile experience and began surfacing live campus signals with stronger response traceability.",
         "A Canvas-integrated instructional assistant established a reusable delivery pattern for course support.",
         "The July program update confirmed transcript matching in production with an OnBase handoff for enrollment and contract review in a supervised Production workflow.",
@@ -163,7 +163,7 @@
         { "label": "View delivered updates", "href": "/about/tritonai-updates.html#2026-05-27-mobile-assistant" }
       ],
       "owner": "TritonAI solutions team",
-      "lastReviewed": "2026-09-06",
+      "lastReviewed": "2026-12-13",
       "source": "TritonAI Q2 roadmap and public July 19, 2026 delivery update; reviewed September 6, 2026",
       "relatedSlides": ["TritonGPT Initiative", "AI Roadmap 2026 — Quarter 2", "Use Cases"],
       "icon": "flash",
@@ -176,11 +176,11 @@
     {
       "period": "Q2–Q3 2026 — Expand",
       "title": "Multi-Institution Expansion",
-      "status": "In development",
-      "summary": "The platform is expanding beyond UC San Diego as a governed multi-tenant service shared across UC and partner institutions.",
+      "status": "Shipped",
+      "summary": "The platform serves UC and partner institutions beyond UC San Diego as a governed multi-tenant service.",
       "details": [
         "BearGPT is live at UC Berkeley as a partner deployment of the shared TritonAI gateway and governance model.",
-        "ANR AI serves staff at UC Agriculture and Natural Resources. Partner service renewal work continues.",
+        "ANR AI serves staff at UC Agriculture and Natural Resources.",
         "FredGPT is live at Fairleigh Dickinson University as a research-oriented institution instance.",
         "UC Merced's SCOUT assistant is now broadly available to the campus, moving from production beta into full launch.",
         "Partner instances inherit the same hosting, model choice, trust, and observability controls as the UC San Diego deployment.",
@@ -188,12 +188,13 @@
       ],
       "links": [
         { "label": "About TritonAI", "href": "/about/index.html" },
-        { "label": "BearGPT at UC Berkeley", "href": "/about/media-articles.html" },
-        { "label": "SCOUT at UC Merced", "href": "https://ai.ucmerced.edu/scout" }
+        { "label": "BearGPT at UC Berkeley", "href": "https://ai.berkeley.edu/beargpt" },
+        { "label": "SCOUT at UC Merced", "href": "https://ai.ucmerced.edu/scout" },
+        { "label": "View the SCOUT launch update", "href": "/about/tritonai-updates.html#2026-09-18-scout-public-launch" }
       ],
       "owner": "TritonAI platform team",
-      "lastReviewed": "2026-09-18",
-      "source": "Public partner pages including ai.ucmerced.edu/scout, the September 3, 2026 SCOUT production-beta program update, and the UC Merced public launch; reviewed September 18, 2026",
+      "lastReviewed": "2026-12-13",
+      "source": "Public partner pages including ai.berkeley.edu/beargpt and ai.ucmerced.edu/scout, the September 3, 2026 SCOUT production-beta program update, and the September 18, 2026 UC Merced public launch update; reviewed December 13, 2026",
       "relatedSlides": ["TritonGPT Initiative", "Multi-Tenant"],
       "icon": "globe",
       "highlights": [
