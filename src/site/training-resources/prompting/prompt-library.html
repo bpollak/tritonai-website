@@ -632,7 +632,7 @@
 <p>You need a Harness project folder with access to your Outlook email and calendar.</p>
 <p><strong>Prompt 1: Learn my voice</strong></p>
 <p>Run once, in a new chat in your project folder.</p>
-<blockquote>
+<blockquote id="harness-email-prompt-1">
 <p>I want you to learn how I write emails so you can draft replies that sound like me.</p>
 <p>Go to my Outlook Sent Items and read my 50 most recent emails. Skip one-line replies, forwards, and meeting responses, and ignore any quoted text below my reply.</p>
 <p>Then create a file called voice-guide.md in this folder with these sections:</p>
@@ -647,9 +647,10 @@
 </ul>
 <p>Describe patterns. Don&#8217;t copy my emails into the file. When you&#8217;re done, show me the guide and ask me 2 or 3 questions to check you got it right.</p>
 </blockquote>
+<p><button type="button" class="btn btn-default btn-sm copy-prompt" data-copy-target="harness-email-prompt-1" aria-live="polite">Copy prompt</button></p>
 <p><strong>Prompt 2: Learn my work</strong></p>
 <p>Run once, in the same project folder.</p>
-<blockquote>
+<blockquote id="harness-email-prompt-2">
 <p>Now I want you to learn who I work with and what I&#8217;m working on.</p>
 <p>Look at my Outlook email from the last 60 days and my calendar for the next 30 days. Create a file called context.md in this folder with these sections:</p>
 <ul>
@@ -662,10 +663,11 @@
 <p>If I&#8217;ve attached my job description, resume, or bio, use it for the About me section.</p>
 <p>Keep it short enough to scan in two minutes. When you&#8217;re done, show me the file and point out anything you weren&#8217;t sure about.</p>
 </blockquote>
+<p><button type="button" class="btn btn-default btn-sm copy-prompt" data-copy-target="harness-email-prompt-2" aria-live="polite">Copy prompt</button></p>
 <p>Optional: point the Harness to a folder of meeting notes or transcripts for more context.</p>
 <p><strong>Prompt 3: Draft my replies</strong></p>
 <p>Creates an Automation that runs weekdays at 8:30am. The text after the divider is what the Automation runs each time. You can change the time to fit your schedule.</p>
-<blockquote>
+<blockquote id="harness-email-prompt-3">
 <p>Set up an Automation in this folder that runs every weekday at 8:30am, using the instructions below. Don&#8217;t run it now. Just create it and confirm the schedule.</p>
 <hr>
 <p>Every weekday morning, check my Outlook inbox for emails received since your last run (on Mondays, include the weekend).</p>
@@ -689,9 +691,10 @@
 <li>Commitments from context.md that are due this week</li>
 </ol>
 </blockquote>
+<p><button type="button" class="btn btn-default btn-sm copy-prompt" data-copy-target="harness-email-prompt-3" aria-live="polite">Copy prompt</button></p>
 <p><strong>Prompt 4: Keep it current</strong></p>
 <p>Creates an Automation that runs Fridays at 3:00pm. The text after the divider is what the Automation runs each time. You can change the time to fit your schedule.</p>
-<blockquote>
+<blockquote id="harness-email-prompt-4">
 <p>Set up an Automation in this folder that runs every Friday at 3:00pm, using the instructions below. Don&#8217;t run it now. Just create it and confirm the schedule.</p>
 <hr>
 <p>Every Friday afternoon, update context.md in this folder.</p>
@@ -704,6 +707,7 @@
 <p>Don&#8217;t change voice-guide.md.</p>
 <p>At the top of context.md, add a short &#8220;Last updated&#8221; note listing what changed.</p>
 </blockquote>
+<p><button type="button" class="btn btn-default btn-sm copy-prompt" data-copy-target="harness-email-prompt-4" aria-live="polite">Copy prompt</button></p>
         </div>
                                                 </div>
                 </div>
