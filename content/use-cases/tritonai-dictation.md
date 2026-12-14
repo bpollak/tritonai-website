@@ -28,12 +28,12 @@ stats:
   - { value: "2 min", label: "Result kept for review", sub: "No transcript history" }
 toolHighlights: ["Dictation at the cursor", "In-app review", "Optional AI cleanup", "Install from a Harness prompt"]
 screenshots:
+  - src: /_images/use-cases/tritonai-dictation-home.webp
+    alt: Dictation on Mac showing Hold Right Option for Dictate, Tap Right Command for Edit selection and the Dictate here button
+    caption: Use the shortcuts shown on your home screen to work in another app. Choose Dictate here to record in this window.
   - src: /_images/use-cases/tritonai-dictation-setup.webp
     alt: Setup and diagnostics on Mac showing a connected Gateway, microphone selector, keyboard shortcut check and Test insertion button
     caption: Check your connection and microphone in Setup & diagnostics. You can also test your shortcut without recording.
-  - src: /_images/use-cases/tritonai-dictation-review.webp
-    alt: TritonAI Dictation window showing a finished transcript of a sample sentence with Cleaned and Original views, a Copy text button and a two-minute countdown
-    caption: A sample sentence in the review view. You can compare the cleaned and original text before copying it.
 resourceLinks:
   - label: Read the pilot instructions
     href: https://github.com/bpollak/tritonai-dictation
