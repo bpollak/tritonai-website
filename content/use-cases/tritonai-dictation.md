@@ -5,7 +5,7 @@ summary: Hold a key, speak, and your words appear at the cursor on a Mac or Wind
 buildPath: TritonAI program pilot
 status: Pilot
 owner: TritonAI program
-lastReviewed: 2026-12-13
+lastReviewed: 2026-12-14
 audiences: [staff, faculty, researchers]
 source: TritonAI Dictation public pilot release notes and setup instructions, reviewed December 13, 2026
 measurementPeriod: Public pilot releases, December 2026
@@ -30,7 +30,7 @@ toolHighlights: ["Dictation at the cursor", "In-app review", "Optional AI cleanu
 screenshots:
   - src: /_images/use-cases/tritonai-dictation-home.webp
     alt: Dictation on Mac showing the Right Option shortcut and the Dictate here button
-    caption: Hold the key shown on your home screen to dictate in another app. Choose Dictate here to record in this window.
+    caption: Hold the key shown on your home screen to dictate in another app. Choose Dictate here to record in this window. Choose Stop to turn your speech into text or Cancel to discard the recording.
   - src: /_images/use-cases/tritonai-dictation-setup.webp
     alt: Setup and diagnostics on Mac showing a connected Gateway, microphone selector, keyboard shortcut check and Test insertion button
     caption: Check your connection and microphone in Setup & diagnostics. You can also test your shortcut without recording.
@@ -78,7 +78,7 @@ Open **Settings → Setup & diagnostics** and select **Choose a microphone or ru
 
 Allow microphone access when prompted. To insert text in another app, turn on **Insert at the cursor in other apps** in Settings. On a Mac, allow Dictation in **System Settings → Privacy & Security → Accessibility**. Setup includes links to the permission settings.
 
-The home screen shows your dictation shortcut. Select it to change the key in Settings.
+To change the shortcut shown below **Dictate here**, open **Settings → Dictation**.
 
 Review your words where you typed them. Dictation never sends the message for you. It skips password fields, read-only fields and highlighted text. If the app cannot confirm insertion, it keeps your transcript for review for up to two minutes. Choose **Dictate here** to record in the Dictation window.
 

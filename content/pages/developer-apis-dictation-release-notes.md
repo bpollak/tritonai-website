@@ -3,7 +3,7 @@ title: TritonAI Dictation Release Notes
 path: /developer-apis/dictation-release-notes.html
 description: See what changed in TritonAI Dictation for Mac and Windows and learn how to update the pilot app.
 eyebrow: Build with TritonAI
-lastReviewed: 2026-12-13
+lastReviewed: 2026-12-14
 audiences: [staff, faculty, researchers]
 owner: TritonAI
 source: https://github.com/bpollak/tritonai-dictation/releases
@@ -27,6 +27,15 @@ bannerMode: abstract
 </section>
 
 <!-- DICTATION_RELEASES -->
+<section class="hub-section legal-text legal-text-body" aria-labelledby="dictation-0-3-27">
+<p class="home-kicker">Version 0.3.27 · December 14, 2026</p>
+<h2 id="dictation-0-3-27">Simpler recording controls</h2>
+<ul>
+<li>Choose Dictate here to start recording. The keyboard shortcut below the button shows how to dictate in other apps. To change the shortcut, open Settings.</li>
+<li>Stop and Cancel now respond to the first click when you return to the Mac window. You can see when Dictation is stopping or canceling a recording.</li>
+</ul>
+</section>
+
 <section class="hub-section legal-text legal-text-body" aria-labelledby="dictation-0-3-26">
 <p class="home-kicker">Version 0.3.26 · December 13, 2026</p>
 <h2 id="dictation-0-3-26">Voice editing is paused</h2>
