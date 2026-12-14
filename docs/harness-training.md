@@ -1,14 +1,13 @@
 # TritonAI Harness training
 
 The Harness course is a standalone learning experience. Keep its chapter player,
-narration, captions, knowledge checks, and practice kit together. The short
-capability video on the Harness overview introduces the product; the course
-teaches people how to use it.
+narration, captions, knowledge checks, and practice kit together. The Harness
+overview introduces the product; the course teaches people how to use it.
 
 ## Entry points
 
 - `/developer-apis/harness.html#harness-training`: a dedicated training section
-  directly below the capability video, with an introductory shortcut above it.
+  directly below the example tasks.
 - `/developer-apis/start.html#verify`: the next action after installation and a
   successful first prompt.
 - `/training-resources/pathways.html`: a course listing alongside other training.

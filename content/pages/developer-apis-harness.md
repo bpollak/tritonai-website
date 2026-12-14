@@ -24,14 +24,6 @@ bannerMode: abstract
 <a class="btn btn-primary" href="/developer-apis/start.html#request-access">Get a Gateway key</a>
 <a class="btn btn-default" href="/developer-apis/start.html#harness">Install Harness</a>
 </div>
-<nav class="build-links" aria-label="Harness shortcuts">
-<a href="#harness-in-action">Watch the demo</a>
-<a href="/training/harness/">Start training</a>
-<a href="#harness-stable-release">Updates</a>
-<a href="#harness-iphone-app">iPhone beta</a>
-<a href="/dictation/">TritonAI Dictation</a>
-<a href="#privacy-callout-heading">Data requirements</a>
-</nav>
 </div>
 <figure class="panel panel-primary process-panel" aria-labelledby="harness-flow-title">
 <figcaption class="panel-heading" id="harness-flow-title">How a task works in Harness</figcaption>
@@ -43,35 +35,6 @@ bannerMode: abstract
 </figure>
 </section>
 
-<section class="hub-section hub-section-cool build-demo" id="harness-in-action" aria-labelledby="harness-in-action-heading">
-<div class="hub-heading">
-<h2 id="harness-in-action-heading">See the Harness in action</h2>
-<p>Watch a two-minute example with fictional workshop files, recorded in version 0.4.2.</p>
-</div>
-<video class="img-responsive center-block" width="1920" height="1080" data-playback="manual" controls controlslist="nodownload" muted playsinline preload="none" poster="/_images/harness/tritonai-harness-capabilities-2026-11-19.jpg" aria-label="TritonAI Harness in action" aria-describedby="harness-in-action-description" aria-details="harness-in-action-transcript">
-<source src="/_files/harness/tritonai-harness-capabilities-2026-11-19.mp4" type="video/mp4">
-<track kind="captions" src="/_files/harness/tritonai-harness-capabilities-2026-11-19.vtt" srclang="en" label="English" default>
-Your browser does not support embedded video.
-</video>
-
-<p class="small">Tap Play to start. If the embedded player does not work, <a href="/_files/harness/tritonai-harness-capabilities-2026-11-19.mp4">open the video directly</a>.</p>
-<p id="harness-in-action-description" class="small">The video starts muted with captions. Turn on sound to hear the narration. It shows a survey summary, a briefing deck on the UC San Diego template opened in the preview pane, the included plugins, an n8n workflow explained step by step, a GitHub code review, and a sign-up app built on the campus design system.</p>
-<section class="sr-only" id="harness-in-action-transcript" aria-label="Video transcript">
-<h3>Introduction (0:00)</h3>
-<p>TritonAI Harness is UC San Diego's AI workspace on your desktop. You hand it real work, and it delivers finished results, using your files and campus systems.</p>
-<h3>Summarize a survey (0:12)</h3>
-<p>Here it is, with a made-up project: Jordan's fall workshop pilot. Qualtrics already reports the survey, but Jordan wants the team's own questions answered, so I hand it the raw results. About half a minute later: averages for every question, the top comments, and the missing data flagged, saved as a file that opens right beside the thread.</p>
-<h3>Create a briefing deck (0:34)</h3>
-<p>Jordan has ten minutes with leaders next week, so the meeting notes and the survey become a briefing deck on the official UC San Diego template. Eight slides, with charts and speaker notes, all built from the source files. You can page through it right in the Harness.</p>
-<h3>Work with campus systems (0:52)</h3>
-<p>It plugs into the campus systems you already use: GitHub, Google Workspace, Jira, Kuali Build, Lucid, Microsoft 365, and n8n, plus UCSD Assistant for public campus sources. Here it reads an n8n workflow, explains each step in plain language, and points out that the workflow is turned off. With GitHub, it reviews a code change: what changed, which files, and whether the build passed.</p>
-<h3>Build a web app (1:24)</h3>
-<p>And it builds software. A Microsoft Form would cover a basic sign-up, but Jordan's team wants the campus look, and every sign-up in its own n8n workflow. Here's that app, on the official campus design system. Coming soon: self-service hosting, so the apps you build in the Harness can go live for campus.</p>
-<h3>Campus tools first (1:48)</h3>
-<p>When a campus tool does the job, use it. When you need it your way, build it with the Harness. That's TritonAI Harness: real work, finished on your desktop, with campus tools built in.</p>
-</section>
-</section>
-
 <section class="hub-section" aria-labelledby="audiences-heading">
 <h2 id="audiences-heading">Try a task in Harness</h2>
 <div class="row build-paths">
@@ -79,7 +42,35 @@ Your browser does not support embedded video.
 <div class="col-md-4"><article class="panel panel-default build-path-card"><div class="panel-body"><span class="build-path-icon"><span class="glyphicon glyphicon-stats" aria-hidden="true"></span></span><h3>Summarize feedback</h3><p>Find common themes in a spreadsheet and verify the totals against the source.</p></div><div class="panel-footer"><a href="/developer-apis/citizen-developer.html#practice-feedback">Analyze a workshop<span class="glyphicon glyphicon-chevron-right" aria-hidden="true"></span></a></div></article></div>
 <div class="col-md-4"><article class="panel panel-default build-path-card"><div class="panel-body"><span class="build-path-icon"><span class="glyphicon glyphicon-console" aria-hidden="true"></span></span><h3>Review code</h3><p>Ask for a specific finding and check it with a test before accepting a fix.</p></div><div class="panel-footer"><a href="/developer-apis/citizen-developer.html#practice-code-review">Try a code review<span class="glyphicon glyphicon-chevron-right" aria-hidden="true"></span></a></div></article></div>
 </div>
-<div class="build-links"><a href="/developer-apis/index.html#tritonai-harness">Compare Gateway clients</a><a href="/developer-apis/citizen-developer.html">Plan your first project</a></div>
+<p class="harness-examples-intro" id="harness-example-heading">Or start from a full example prompt you can adapt.</p>
+<div class="harness-examples">
+<article class="harness-worked-example" aria-labelledby="harness-example-meeting">
+<h3 id="harness-example-meeting">Create a department meeting brief</h3>
+<p>With Microsoft 365 connected, ask the Harness: “Prepare a brief for tomorrow’s department meeting. Find the meeting in my Outlook calendar, review related email conversations from the past two weeks, and draft an agenda with open questions and proposed follow-ups. Include source references.”</p>
+<p>The plugin connects through Microsoft Graph using your signed-in account. Access is limited by your existing permissions and the capabilities enabled for the plugin. Review the brief and confirm owners and dates before sharing.</p>
+<ol class="harness-example-steps"><li><strong>Describe the meeting</strong><span>Give the department name, meeting date, and topics to cover</span></li><li><strong>Gather and draft</strong><span>The Harness finds calendar details and related email, then drafts the brief</span></li><li><strong>Review before sharing</strong><span>Check sources and confirm owners and dates</span></li></ol>
+<p><a href="/developer-apis/citizen-developer.html#practice-meeting">Practice preparing a meeting brief <span aria-hidden="true">→</span></a></p>
+</article>
+<article class="harness-worked-example" aria-labelledby="harness-example-feedback">
+<h3 id="harness-example-feedback">Summarize workshop feedback</h3>
+<p>“Find the feedback spreadsheet for our latest workshop in Google Drive. Summarize the ratings and recurring themes, flag missing responses, and create a chart with a one-page summary. Suggest changes for the next session and show how you calculated the results.”</p>
+<p>The Google Workspace plugin reads the spreadsheet. The Harness can analyze the responses and create report files in your workspace for review. The plugin’s Google Sheets access is read-only.</p>
+<p><a href="/developer-apis/citizen-developer.html#practice-feedback">Practice analyzing workshop feedback <span aria-hidden="true">→</span></a></p>
+</article>
+<article class="harness-worked-example" aria-labelledby="harness-example-onboarding">
+<h3 id="harness-example-onboarding">Create a new employee onboarding guide</h3>
+<p>“Use our department’s onboarding documents in Google Drive to draft a guide for a new employee. Organize it into a first-week checklist, explain how to request access to common tools, and link to the source documents. Flag conflicting instructions or missing information for me to resolve.”</p>
+<p>The Google Workspace plugin reads the documents. The Harness organizes the guide, and the UCSD accessibility skill helps with headings, descriptive links, and readable structure. You review the instructions and fill any gaps before sharing.</p>
+<p><a href="/developer-apis/citizen-developer.html#practice-onboarding">Practice creating an onboarding guide <span aria-hidden="true">→</span></a></p>
+</article>
+<article class="harness-worked-example" aria-labelledby="harness-example-discovery">
+<h3 id="harness-example-discovery">Find information when you don’t know where it lives</h3>
+<p>“I’m looking for the latest instructions for requesting department software. I remember a discussion earlier this summer, but I’m not sure whether the instructions were emailed or saved in Google Drive. Search my Outlook email and Google Drive, show me the most relevant matches, and explain which appears to be current. Include source references and flag conflicting versions.”</p>
+<p>With Microsoft 365 and Google Workspace connected, the Harness can search supported sources using clues such as a topic, person, or approximate date. It compares what it finds and helps you locate the original information. Access stays within your account permissions and the enabled plugin capabilities.</p>
+<p><a href="/developer-apis/citizen-developer.html#practice-discovery">Practice finding information across sources <span aria-hidden="true">→</span></a></p>
+</article>
+</div>
+<div class="build-links"><a href="/developer-apis/index.html#tritonai-harness">Compare Gateway clients</a><a href="/developer-apis/citizen-developer.html">Plan your first project</a><a href="/dictation/">TritonAI Dictation</a></div>
 </section>
 
 <section class="hub-section hub-section-cool" id="harness-training" aria-labelledby="harness-training-heading">
@@ -103,7 +94,7 @@ Your browser does not support embedded video.
 </div>
 </section>
 
-<section class="hub-section hub-section-cool" id="harness-stable-release" aria-labelledby="harness-stable-release-heading">
+<section class="hub-section" id="harness-stable-release" aria-labelledby="harness-stable-release-heading">
 <div class="hub-heading">
 <p class="home-kicker">Stable release</p>
 <h2 id="harness-stable-release-heading">Harness <span data-harness-version></span> stable release</h2>
@@ -116,15 +107,7 @@ Your browser does not support embedded video.
 <p><a data-harness-release>Read the Harness <span data-harness-version></span> release notes</a> · <a data-harness-doc="docs/user/permission-modes.md">Review approval modes</a></p>
 </section>
 
-<section class="hub-section build-references" aria-labelledby="harness-more">
-<h2 id="harness-more">Plugins, skills and settings</h2>
-<p>Connect an approved app with a plugin, or use a skill to repeat a task. Check the permissions and data involved before you start.</p>
-<nav class="build-links" aria-label="Harness tools"><a href="/skills/index.html">Browse skills</a><a href="#integrations-heading">Plugins</a><a href="#harness-feature-map">Features</a><a href="#what-a-harness-adds">Compare with TritonGPT</a><a href="#how-the-harness-works">How tasks run</a><a href="#sub-agents">Sub-agents</a></nav>
-
-</section>
-
-<section class="hub-section hub-section-dark hub-full-bleed harness-feature-map" id="harness-feature-map" aria-labelledby="harness-feature-map-heading">
-<div class="container">
+<section class="hub-section hub-section-dark hub-full-bleed hub-full-bleed-flush harness-feature-map" id="harness-feature-map" aria-labelledby="harness-feature-map-heading">
 <div class="hub-heading">
 <p class="home-kicker">What’s in the stable release</p>
 <h2 id="harness-feature-map-heading">Key Harness features</h2>
@@ -172,7 +155,6 @@ Your browser does not support embedded video.
 </article>
 </div>
 <p class="hfm-footnote">Skill examples include skills that come with plugins, optional Commons skills from <strong>Settings &gt; Skills</strong>, and campus-provided skills such as Hosting readiness, which installs separately. Based on the stable <span data-harness-feature-version></span> release. <a href="#integrations-heading">Plugin details</a> · <a href="#skills-heading">Skills Library</a></p>
-</div>
 </section>
 
 <section class="hub-section" aria-labelledby="integrations-heading">
@@ -252,21 +234,22 @@ Your browser does not support embedded video.
 <p>Find public campus guidance, maps and library activity with source links. No sign-in required.</p>
 </article>
 </div>
-</div>
-<aside class="hub-note-card">
+<div class="col-sm-12 col-md-4">
+<aside class="hub-note-card plugin-note">
 <strong>Immediate revocation</strong>
 <span>Disabling a plugin removes access to its tools immediately. Available tools and skills refresh for the next agent turn.</span>
 </aside>
+</div>
+</div>
 </section>
 
-<section class="hub-section hub-section-sand hub-full-bleed" aria-labelledby="skills-heading">
-<div class="container">
+<section class="hub-section hub-section-sand hub-full-bleed hub-full-bleed-flush" aria-labelledby="skills-heading">
 <div class="hub-heading">
 <p class="home-kicker">Reusable capabilities</p>
 <h2 id="skills-heading">UCSD Skills Library</h2>
 <p>Skills package instructions, references, and scripts that agents load on demand. Browse AI Team and Community skills in <strong>Settings &gt; Skills</strong>. Skills you create or add locally stay under Your Skills; use <strong>Share with UCSD</strong> to submit a public contribution for review.</p>
 </div>
-<div class="row hub-action-grid">
+<div class="row hub-action-grid hub-action-grid-four">
 <div class="col-sm-6 col-md-3">
 <article class="panel panel-default hub-action-card">
 <span class="glyphicon glyphicon-eye-open" aria-hidden="true"></span>
@@ -276,10 +259,7 @@ Your browser does not support embedded video.
 </div>
 <div class="col-sm-6 col-md-3">
 <article class="panel panel-default hub-action-card">
-<svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true" style="display:block;margin-bottom:12px;fill:none;stroke:var(--triton-blue,#006A96);stroke-width:2;stroke-linecap:round;stroke-linejoin:round;">
-<path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
-<path d="M9 12l2 2 4-4"/>
-</svg>
+<span class="glyphicon glyphicon-lock" aria-hidden="true"></span>
 <h3>Data classification</h3>
 <p>Classify application schemas, storage repositories, and API endpoints under UC IS-3 Protection Levels (P1 through P4).</p>
 </article>
@@ -303,7 +283,6 @@ Your browser does not support embedded video.
 <a class="btn btn-primary" href="/skills/index.html">Browse the full Skills Library</a>
 <a class="btn btn-default" href="https://github.com/dbalders/UCSD-Skills-Library" target="_blank" rel="noopener noreferrer">View repository on GitHub</a>
 </p>
-</div>
 </section>
 
 <section class="hub-section hub-subscribe" id="harness-iphone-app" aria-labelledby="harness-iphone-app-heading">
@@ -323,15 +302,11 @@ Your browser does not support embedded video.
 </div>
 </section>
 
-<section class="hub-section" id="what-a-harness-adds" aria-labelledby="harness-compare-heading">
-<h2 id="harness-compare-heading">Choose a workspace</h2>
-<p><strong id="harness-compare-chat-title">TritonGPT</strong> works in a browser for questions and document review. <strong id="harness-compare-harness-title">TritonAI Harness</strong> works in a project folder and can carry out multiple steps with your approval.</p>
-<section class="hub-section hub-section-sand hub-full-bleed" aria-labelledby="comparison-heading">
-<div class="container">
+<section class="hub-section hub-section-cool hub-full-bleed hub-full-bleed-flush" id="what-a-harness-adds" aria-labelledby="comparison-heading">
 <div class="hub-heading">
 <p class="home-kicker">Choose by task</p>
 <h2 id="comparison-heading">Comparing TritonGPT and TritonAI Harness</h2>
-<p>Both services use UC San Diego AI infrastructure, but they serve different tasks and handle data differently.</p>
+<p><strong>TritonGPT</strong> works in a browser for questions and document review. <strong>TritonAI Harness</strong> works in a project folder and can carry out multiple steps with your approval. Both use UC San Diego AI infrastructure, but they handle data differently.</p>
 </div>
 <div class="comparison-table-wrapper">
 <table class="table comparison-table" role="table" aria-labelledby="comparison-heading">
@@ -473,11 +448,16 @@ Data classification
 </tbody>
 </table>
 </div>
-</div>
-</section>
 </section>
 
-<div class="hub-section harness-task-runs">
+<section class="hub-section harness-explainer" id="how-the-harness-works" aria-labelledby="harness-components-heading">
+<div class="harness-components-heading"><div class="hub-heading"><h2 id="harness-components-heading">How the Harness works</h2><p>These capabilities connect your request to the work in your workspace.</p><p><strong>Diagram key:</strong> The circled <strong>M</strong> represents the AI model.</p></div></div>
+<div class="harness-component-grid">
+<article class="harness-component harness-component-loop" aria-labelledby="harness-loop-heading"><div class="harness-component-top"><div><p class="harness-component-label"><span aria-hidden="true">01</span> Loop</p><h3 id="harness-loop-heading">How does it keep going?</h3></div><figure class="harness-component-visual"><svg viewBox="0 0 300 112" aria-hidden="true" focusable="false"><rect class="" x="5" y="25" width="78" height="28" rx="6"/><text x="44.0" y="44">act</text><rect class="" x="111" y="25" width="78" height="28" rx="6"/><text x="150.0" y="44">observe</text><rect class="" x="217" y="25" width="78" height="28" rx="6"/><text x="256.0" y="44">adjust</text><path class="hc-track" d="M83 39h28m78 0h28M256 58Q150 100 44 58"/><path d="m104 35 7 4-7 4m103-8 7 4-7 4M44 58l4 8m-4-8 9 1"/></svg><figcaption>Repeat within task limits</figcaption></figure></div><p>Takes a step, checks the result, and adjusts within the task’s permissions and stopping conditions.</p></article>
+<article class="harness-component harness-component-context" aria-labelledby="harness-context-heading"><div class="harness-component-top"><div><p class="harness-component-label"><span aria-hidden="true">02</span> Context</p><h3 id="harness-context-heading">What does it work from?</h3></div><figure class="harness-component-visual"><svg viewBox="0 0 300 112" aria-hidden="true" focusable="false"><g class="hc-layer hc-layer-one"><rect class="" x="12" y="10" width="198" height="28" rx="6"/><text x="111.0" y="29">instructions</text></g><g class="hc-layer hc-layer-two"><rect class="" x="23" y="36" width="198" height="28" rx="6"/><text x="122.0" y="55">files &amp; memory</text></g><g class="hc-layer hc-layer-three"><rect class="" x="34" y="62" width="198" height="28" rx="6"/><text x="133.0" y="81">prior results</text></g><path class="hc-track" d="M236 50h24"/><path d="m253 45 7 5-7 5"/><circle class="hc-model" cx="278" cy="50" r="17"/><text class="hc-model-letter" x="278" y="56">M</text></svg><figcaption>What’s in view</figcaption></figure></div><p>Brings relevant files, instructions, and earlier results into the task.</p></article>
+<article class="harness-component harness-component-action" aria-labelledby="harness-action-heading"><div class="harness-component-top"><div><p class="harness-component-label"><span aria-hidden="true">03</span> Action</p><h3 id="harness-action-heading">What can it access?</h3></div><figure class="harness-component-visual"><svg viewBox="0 0 300 112" aria-hidden="true" focusable="false"><path class="hc-track" d="M125 47 73 25m102 22 52-22M125 65 73 87m102-22 52 22"/><rect class="" x="4" y="10" width="70" height="28" rx="6"/><text x="39.0" y="29">files</text><rect class="" x="226" y="10" width="70" height="28" rx="6"/><text x="261.0" y="29">web</text><rect class="" x="4" y="74" width="70" height="28" rx="6"/><text x="39.0" y="93">API</text><rect class="" x="226" y="74" width="70" height="28" rx="6"/><text x="261.0" y="93">tools</text><circle class="hc-model" cx="150" cy="56" r="27"/><text class="hc-model-letter" x="150" y="64">M</text></svg><figcaption>What it can reach</figcaption></figure></div><p>Uses enabled tools to work with files and connected services within granted permissions.</p><p class="harness-component-links"><a href="#integrations-heading">Explore plugins</a><a href="#skills-heading">Browse skills</a></p></article>
+<article class="harness-component harness-component-scale" aria-labelledby="harness-scale-heading"><div class="harness-component-top"><div><p class="harness-component-label"><span aria-hidden="true">04</span> Scale</p><h3 id="harness-scale-heading">How are larger tasks organized?</h3></div><figure class="harness-component-visual"><svg viewBox="0 0 300 112" aria-hidden="true" focusable="false"><path class="hc-track" d="M150 36 49 76m101-40v40m0-40 101 40"/><rect class="" x="111" y="6" width="78" height="28" rx="6"/><text x="150.0" y="25">main</text><rect class="" x="10" y="76" width="78" height="28" rx="6"/><text x="49.0" y="95">plan</text><rect class="" x="111" y="76" width="78" height="28" rx="6"/><text x="150.0" y="95">build</text><rect class="" x="212" y="76" width="78" height="28" rx="6"/><text x="251.0" y="95">verify</text></svg><figcaption>Focused sub-agents</figcaption></figure></div><p>Can divide planning, building, and checking among focused sub-agents.</p><p class="harness-component-links"><a href="#sub-agents">See how sub-agents work</a></p></article>
+</div>
 <figure class="build-architecture" aria-describedby="harness-architecture-caption">
 <p class="build-architecture-label">How a task runs</p>
 <ol class="build-architecture-flow">
@@ -487,43 +467,21 @@ Data classification
 </ol>
 <figcaption id="harness-architecture-caption">TritonAI Harness isolates credentials and runs within your local workspace under your supervision.</figcaption>
 </figure>
-</div>
-<section class="hub-section harness-explainer" id="how-the-harness-works" aria-labelledby="harness-components-heading">
-<div class="harness-components-heading"><div class="hub-heading"><h2 id="harness-components-heading">How the Harness works</h2><p>These capabilities connect your request to the work in your workspace.</p><p><strong>Diagram key:</strong> The circled <strong>M</strong> represents the AI model.</p></div></div>
-<div class="harness-component-grid">
-<article class="harness-component harness-component-loop" aria-labelledby="harness-loop-heading"><div class="harness-component-top"><div><p class="harness-component-label"><span aria-hidden="true">01</span> Loop</p><h3 id="harness-loop-heading">How does it keep going?</h3></div><figure class="harness-component-visual"><svg viewBox="0 0 300 112" aria-hidden="true" focusable="false"><rect class="" x="5" y="25" width="78" height="28" rx="6"/><text x="44.0" y="44">act</text><rect class="" x="111" y="25" width="78" height="28" rx="6"/><text x="150.0" y="44">observe</text><rect class="" x="217" y="25" width="78" height="28" rx="6"/><text x="256.0" y="44">adjust</text><path class="hc-track" d="M83 39h28m78 0h28M256 58Q150 100 44 58"/><path d="m104 35 7 4-7 4m103-8 7 4-7 4M44 58l4 8m-4-8 9 1"/></svg><figcaption>Repeat within task limits</figcaption></figure></div><p>Takes a step, checks the result, and adjusts within the task’s permissions and stopping conditions.</p></article>
-<article class="harness-component harness-component-context" aria-labelledby="harness-context-heading"><div class="harness-component-top"><div><p class="harness-component-label"><span aria-hidden="true">02</span> Context</p><h3 id="harness-context-heading">What does it work from?</h3></div><figure class="harness-component-visual"><svg viewBox="0 0 300 112" aria-hidden="true" focusable="false"><g class="hc-layer hc-layer-one"><rect class="" x="12" y="10" width="198" height="28" rx="6"/><text x="111.0" y="29">instructions</text></g><g class="hc-layer hc-layer-two"><rect class="" x="23" y="36" width="198" height="28" rx="6"/><text x="122.0" y="55">files &amp; memory</text></g><g class="hc-layer hc-layer-three"><rect class="" x="34" y="62" width="198" height="28" rx="6"/><text x="133.0" y="81">prior results</text></g><path class="hc-track" d="M236 50h24"/><path d="m253 45 7 5-7 5"/><circle class="hc-model" cx="278" cy="50" r="17"/><text class="hc-model-letter" x="278" y="56">M</text></svg><figcaption>What’s in view</figcaption></figure></div><p>Brings relevant files, instructions, and earlier results into the task.</p></article>
-<article class="harness-component harness-component-action" aria-labelledby="harness-action-heading"><div class="harness-component-top"><div><p class="harness-component-label"><span aria-hidden="true">03</span> Action</p><h3 id="harness-action-heading">What can it access?</h3></div><figure class="harness-component-visual"><svg viewBox="0 0 300 112" aria-hidden="true" focusable="false"><path class="hc-track" d="M125 47 73 25m102 22 52-22M125 65 73 87m102-22 52 22"/><rect class="" x="4" y="10" width="70" height="28" rx="6"/><text x="39.0" y="29">files</text><rect class="" x="226" y="10" width="70" height="28" rx="6"/><text x="261.0" y="29">web</text><rect class="" x="4" y="74" width="70" height="28" rx="6"/><text x="39.0" y="93">API</text><rect class="" x="226" y="74" width="70" height="28" rx="6"/><text x="261.0" y="93">tools</text><circle class="hc-model" cx="150" cy="56" r="27"/><text class="hc-model-letter" x="150" y="64">M</text></svg><figcaption>What it can reach</figcaption></figure></div><p>Uses enabled tools to work with files and connected services within granted permissions.</p><p class="harness-component-links"><a href="#integrations-heading">Explore plugins</a><a href="#skills-heading">Browse skills</a></p></article>
-<article class="harness-component harness-component-scale" aria-labelledby="harness-scale-heading"><div class="harness-component-top"><div><p class="harness-component-label"><span aria-hidden="true">04</span> Scale</p><h3 id="harness-scale-heading">How are larger tasks organized?</h3></div><figure class="harness-component-visual"><svg viewBox="0 0 300 112" aria-hidden="true" focusable="false"><path class="hc-track" d="M150 36 49 76m101-40v40m0-40 101 40"/><rect class="" x="111" y="6" width="78" height="28" rx="6"/><text x="150.0" y="25">main</text><rect class="" x="10" y="76" width="78" height="28" rx="6"/><text x="49.0" y="95">plan</text><rect class="" x="111" y="76" width="78" height="28" rx="6"/><text x="150.0" y="95">build</text><rect class="" x="212" y="76" width="78" height="28" rx="6"/><text x="251.0" y="95">verify</text></svg><figcaption>Focused sub-agents</figcaption></figure></div><p>Can divide planning, building, and checking among focused sub-agents.</p><p class="harness-component-links"><a href="#sub-agents">See how sub-agents work</a></p></article>
-</div>
-<aside class="harness-worked-example" aria-labelledby="harness-example-heading">
-<p class="home-kicker">Example task</p><h3 id="harness-example-heading">Create a department meeting brief</h3>
-<p>With Microsoft 365 connected, ask the Harness: “Prepare a brief for tomorrow’s department meeting. Find the meeting in my Outlook calendar, review related email conversations from the past two weeks, and draft an agenda with open questions and proposed follow-ups. Include source references.”</p>
-<p>The plugin connects through Microsoft Graph using your signed-in account. Access is limited by your existing permissions and the capabilities enabled for the plugin. Review the brief and confirm owners and dates before sharing.</p>
-<ol class="harness-example-steps"><li><strong>Describe the meeting</strong><span>Give the department name, meeting date, and topics to cover</span></li><li><strong>Gather and draft</strong><span>The Harness finds calendar details and related email, then drafts the brief</span></li><li><strong>Review before sharing</strong><span>Check sources and confirm owners and dates</span></li></ol>
-<p><a href="/developer-apis/citizen-developer.html#practice-meeting">Practice preparing a meeting brief <span aria-hidden="true">→</span></a></p>
-</aside>
-<aside class="harness-worked-example" aria-labelledby="harness-feedback-heading">
-<p class="home-kicker">Example task</p><h3 id="harness-feedback-heading">Summarize workshop feedback</h3>
-<p>“Find the feedback spreadsheet for our latest workshop in Google Drive. Summarize the ratings and recurring themes, flag missing responses, and create a chart with a one-page summary. Suggest changes for the next session and show how you calculated the results.”</p>
-<p>The Google Workspace plugin reads the spreadsheet. The Harness can analyze the responses and create report files in your workspace for review. The plugin’s Google Sheets access is read-only.</p>
-<p><a href="/developer-apis/citizen-developer.html#practice-feedback">Practice analyzing workshop feedback <span aria-hidden="true">→</span></a></p>
-</aside>
-<aside class="harness-worked-example" aria-labelledby="harness-onboarding-heading">
-<p class="home-kicker">Example task</p><h3 id="harness-onboarding-heading">Create a new employee onboarding guide</h3>
-<p>“Use our department’s onboarding documents in Google Drive to draft a guide for a new employee. Organize it into a first-week checklist, explain how to request access to common tools, and link to the source documents. Flag conflicting instructions or missing information for me to resolve.”</p>
-<p>The Google Workspace plugin reads the documents. The Harness organizes the guide, and the UCSD accessibility skill helps with headings, descriptive links, and readable structure. You review the instructions and fill any gaps before sharing.</p>
-<p><a href="/developer-apis/citizen-developer.html#practice-onboarding">Practice creating an onboarding guide <span aria-hidden="true">→</span></a></p>
-</aside>
-<aside class="harness-worked-example" aria-labelledby="harness-discovery-heading">
-<p class="home-kicker">Example task</p><h3 id="harness-discovery-heading">Find information when you don’t know where it lives</h3>
-<p>“I’m looking for the latest instructions for requesting department software. I remember a discussion earlier this summer, but I’m not sure whether the instructions were emailed or saved in Google Drive. Search my Outlook email and Google Drive, show me the most relevant matches, and explain which appears to be current. Include source references and flag conflicting versions.”</p>
-<p>With Microsoft 365 and Google Workspace connected, the Harness can search supported sources using clues such as a topic, person, or approximate date. It compares what it finds and helps you locate the original information. Access stays within your account permissions and the enabled plugin capabilities.</p>
-<p><a href="/developer-apis/citizen-developer.html#practice-discovery">Practice finding information across sources <span aria-hidden="true">→</span></a></p>
-</aside>
 </section>
-<section class="hub-section hub-section-dark hub-full-bleed" aria-labelledby="capabilities-heading">
-<div class="container">
+<section class="hub-section harness-subagents" id="sub-agents" aria-labelledby="harness-subagents-heading">
+<div class="hub-heading"><p class="home-kicker">Scale</p><h2 id="harness-subagents-heading">How sub-agents divide a task</h2><p>Planning, drafting, and verification can run as separate sub-agents, each with only the tools its job needs, and then roll back up into one coherent result. The person running the Harness still approves what leaves the workspace.</p></div>
+<figure class="harness-subagents-figure">
+<svg viewBox="0 0 1240 490" role="img" aria-label="How TritonAI Harness splits a bigger task across sub-agents" aria-describedby="harness-subagents-desc" focusable="false"><desc id="harness-subagents-desc">A parent main thread hands out three goals. A plan sub-agent with read-only tools does planning and reconnaissance, a build sub-agent with bounded execution does the everyday work, and a verify sub-agent with execute and read tools tests and confirms the result. All three roll back up into one assembled result that can be a deck, a document, an application, or a workflow.</desc><rect x="480" y="0" width="280" height="58" rx="8" fill="#151a1a"/><text x="620" y="24" text-anchor="middle" fill="#f0c14d" font-size="13" font-weight="700" letter-spacing="3">PARENT</text><text x="620" y="45" text-anchor="middle" fill="#fff" font-size="16" font-weight="700" letter-spacing="1">main thread</text><path class="harness-anim-dash" d="M 620 58 C 620 96, 180 96, 180 138" fill="none" stroke="#2f6f8f" stroke-width="2" stroke-dasharray="4 5"/><rect x="340" y="86" width="120" height="22" rx="5" fill="#fff" stroke="#2f6f8f" stroke-width="1.3"/><text x="400" y="101" text-anchor="middle" fill="#2f6f8f" font-size="13" font-weight="800" letter-spacing="1.5">GOAL · PLAN</text><path class="harness-anim-dash" d="M 620 58 L 620 138" fill="none" stroke="#b4562a" stroke-width="2" stroke-dasharray="4 5"/><rect x="560" y="86" width="120" height="22" rx="5" fill="#fff" stroke="#b4562a" stroke-width="1.3"/><text x="620" y="101" text-anchor="middle" fill="#b4562a" font-size="13" font-weight="800" letter-spacing="1.5">GOAL · BUILD</text><path class="harness-anim-dash" d="M 620 58 C 620 96, 1060 96, 1060 138" fill="none" stroke="#557a2e" stroke-width="2" stroke-dasharray="4 5"/><rect x="780" y="86" width="120" height="22" rx="5" fill="#fff" stroke="#557a2e" stroke-width="1.3"/><text x="840" y="101" text-anchor="middle" fill="#557a2e" font-size="13" font-weight="800" letter-spacing="1.5">GOAL · VERIFY</text><g><rect x="40" y="138" width="280" height="200" rx="10" fill="#eef6f8" stroke="#2f6f8f" stroke-width="2"/><text x="64" y="168" fill="#2f6f8f" font-size="14" font-weight="800" letter-spacing="2">PLAN · READ-ONLY</text><circle cx="100" cy="226" r="36" fill="#f5f0e6" stroke="#2f6f8f" stroke-width="1.6"/><text x="100" y="238" text-anchor="middle" fill="#2f6f8f" font-size="40" font-style="italic">P</text><text x="150" y="202" fill="#52616b" font-size="12.5" font-weight="700" letter-spacing="1.5">restricted tools</text><rect x="150" y="216" width="74" height="22" rx="4" fill="#fff" stroke="#d5d9de"/><text x="187" y="231" text-anchor="middle" fill="#182b49" font-size="13" font-weight="700">read</text><rect x="230" y="216" width="74" height="22" rx="4" fill="#fff" stroke="#d5d9de"/><text x="267" y="231" text-anchor="middle" fill="#182b49" font-size="13" font-weight="700">grep</text><rect x="150" y="244" width="74" height="22" rx="4" fill="#fff" stroke="#d5d9de"/><text x="187" y="259" text-anchor="middle" fill="#182b49" font-size="13" font-weight="700">glob</text><rect x="230" y="244" width="74" height="22" rx="4" fill="#fff" stroke="#d5d9de"/><text x="267" y="259" text-anchor="middle" fill="#182b49" font-size="13" font-weight="700">web</text><text x="180" y="318" text-anchor="middle" fill="#182b49" font-size="22" font-style="italic" font-weight="500">planning · recon</text></g><g><rect x="480" y="138" width="280" height="200" rx="10" fill="#f8eee6" stroke="#b4562a" stroke-width="2"/><text x="504" y="168" fill="#b4562a" font-size="14" font-weight="800" letter-spacing="2">BUILD · FULL</text><circle cx="540" cy="226" r="36" fill="#f5f0e6" stroke="#b4562a" stroke-width="1.6"/><text x="540" y="238" text-anchor="middle" fill="#b4562a" font-size="40" font-style="italic">B</text><text x="590" y="202" fill="#52616b" font-size="12.5" font-weight="700" letter-spacing="1.5">bounded execution</text><rect x="590" y="216" width="74" height="22" rx="4" fill="#fff" stroke="#d5d9de"/><text x="627" y="231" text-anchor="middle" fill="#182b49" font-size="13" font-weight="700">bash</text><rect x="670" y="216" width="74" height="22" rx="4" fill="#fff" stroke="#d5d9de"/><text x="707" y="231" text-anchor="middle" fill="#182b49" font-size="13" font-weight="700">read</text><rect x="590" y="244" width="74" height="22" rx="4" fill="#fff" stroke="#d5d9de"/><text x="627" y="259" text-anchor="middle" fill="#182b49" font-size="13" font-weight="700">edit</text><rect x="670" y="244" width="74" height="22" rx="4" fill="#fff" stroke="#d5d9de"/><text x="707" y="259" text-anchor="middle" fill="#182b49" font-size="13" font-weight="700">+more</text><text x="620" y="318" text-anchor="middle" fill="#182b49" font-size="22" font-style="italic" font-weight="500">everyday worker</text></g><g><rect x="920" y="138" width="280" height="200" rx="10" fill="#f6f8ee" stroke="#557a2e" stroke-width="2"/><text x="944" y="168" fill="#557a2e" font-size="14" font-weight="800" letter-spacing="2">VERIFY · EXECUTE+READ</text><circle cx="980" cy="226" r="36" fill="#f5f0e6" stroke="#557a2e" stroke-width="1.6"/><text x="980" y="238" text-anchor="middle" fill="#557a2e" font-size="40" font-style="italic">V</text><text x="1030" y="202" fill="#52616b" font-size="12.5" font-weight="700" letter-spacing="1.5">check the result</text><rect x="1030" y="216" width="74" height="22" rx="4" fill="#fff" stroke="#d5d9de"/><text x="1067" y="231" text-anchor="middle" fill="#182b49" font-size="13" font-weight="700">bash</text><rect x="1110" y="216" width="74" height="22" rx="4" fill="#fff" stroke="#d5d9de"/><text x="1147" y="231" text-anchor="middle" fill="#182b49" font-size="13" font-weight="700">read</text><rect x="1030" y="244" width="74" height="22" rx="4" fill="#fff" stroke="#d5d9de"/><text x="1067" y="259" text-anchor="middle" fill="#182b49" font-size="13" font-weight="700">grep</text><rect x="1110" y="244" width="74" height="22" rx="4" fill="#fff" stroke="#d5d9de"/><text x="1147" y="259" text-anchor="middle" fill="#182b49" font-size="13" font-weight="700">todo</text><text x="1060" y="318" text-anchor="middle" fill="#182b49" font-size="22" font-style="italic" font-weight="500">testing · confirmation</text></g><path class="harness-anim-dash harness-anim-dash-rev" d="M 180 338 C 180 390, 522 390, 522 436" fill="none" stroke="#2f6f8f" stroke-width="2" stroke-dasharray="4 5"/><path class="harness-anim-dash harness-anim-dash-rev" d="M 620 338 L 522 436" fill="none" stroke="#b4562a" stroke-width="2" stroke-dasharray="4 5"/><path class="harness-anim-dash harness-anim-dash-rev" d="M 1060 338 C 1060 390, 522 390, 522 436" fill="none" stroke="#557a2e" stroke-width="2" stroke-dasharray="4 5"/><rect x="402" y="436" width="240" height="44" rx="8" fill="#00629b"/><text x="522" y="464" text-anchor="middle" fill="#fff" font-size="16" font-weight="800" letter-spacing="3">ASSEMBLED RESULT</text><g><rect x="666" y="436" width="38" height="44" rx="6" fill="#fff" stroke="#00629b" stroke-width="1.5"/><rect x="678" y="446" width="14" height="12" rx="1.5" fill="none" stroke="#00629b" stroke-width="1.4"/><line x1="680" y1="450" x2="690" y2="450" stroke="#00629b" stroke-width="1.3"/><line x1="680" y1="453" x2="687" y2="453" stroke="#00629b" stroke-width="1.1"/><line x1="680" y1="456" x2="689" y2="456" stroke="#00629b" stroke-width="1.1"/><text x="685" y="474" text-anchor="middle" fill="#00629b" font-size="11" font-weight="800" letter-spacing="1.3">DECK</text></g><g><rect x="712" y="436" width="38" height="44" rx="6" fill="#fff" stroke="#00629b" stroke-width="1.5"/><path d="M 726 445 L 734 445 L 737 448 L 737 458 L 726 458 Z" fill="none" stroke="#00629b" stroke-width="1.4"/><line x1="728" y1="451" x2="735" y2="451" stroke="#00629b" stroke-width="1.1"/><line x1="728" y1="454" x2="735" y2="454" stroke="#00629b" stroke-width="1.1"/><text x="731" y="474" text-anchor="middle" fill="#00629b" font-size="11" font-weight="800" letter-spacing="1.3">DOC</text></g><g><rect x="758" y="436" width="38" height="44" rx="6" fill="#fff" stroke="#00629b" stroke-width="1.5"/><text x="777" y="456" text-anchor="middle" fill="#00629b" font-size="13" font-weight="800">&lt;/&gt;</text><text x="777" y="474" text-anchor="middle" fill="#00629b" font-size="11" font-weight="800" letter-spacing="1.3">APP</text></g><g><rect x="804" y="436" width="38" height="44" rx="6" fill="#fff" stroke="#00629b" stroke-width="1.5"/><path d="M 827 448 A 6 6 0 1 1 819 456" fill="none" stroke="#00629b" stroke-width="1.4" stroke-linecap="round"/><polygon points="829.5,448 824.5,448 827,444.5" fill="#00629b"/><text x="823" y="474" text-anchor="middle" fill="#00629b" font-size="11" font-weight="800" letter-spacing="1.3">FLOW</text></g></svg>
+<figcaption>Each sub-agent gets a goal and a bounded toolset. The assembled result can be a deck, a document, an application, or a workflow.</figcaption>
+</figure>
+<ul class="harness-subagents-legend">
+<li><strong>Plan</strong><span>Read-only tools for reconnaissance: read, search, and browse approved sources. Nothing changes.</span></li>
+<li><strong>Build</strong><span>Bounded execution for the everyday work: edit files and run commands inside the workspace you opened.</span></li>
+<li><strong>Verify</strong><span>Execute and read to test the result and confirm it before a person signs off.</span></li>
+</ul>
+</section>
+
+<section class="hub-section hub-section-dark hub-full-bleed hub-full-bleed-flush" aria-labelledby="capabilities-heading">
 <div class="hub-heading">
 <p class="home-kicker">Core capabilities</p>
 <h2 id="capabilities-heading">Execution and safety architecture</h2>
@@ -559,20 +517,6 @@ Data classification
 </article>
 </div>
 </div>
-</div>
-</section>
-
-<section class="hub-section harness-subagents" id="sub-agents" aria-labelledby="harness-subagents-heading">
-<div class="hub-heading"><p class="home-kicker">Scale</p><h2 id="harness-subagents-heading">How sub-agents divide a task</h2><p>Planning, drafting, and verification can run as separate sub-agents, each with only the tools its job needs, and then roll back up into one coherent result. The person running the Harness still approves what leaves the workspace.</p></div>
-<figure class="harness-subagents-figure">
-<svg viewBox="0 0 1240 490" role="img" aria-label="How TritonAI Harness splits a bigger task across sub-agents" aria-describedby="harness-subagents-desc" focusable="false"><desc id="harness-subagents-desc">A parent main thread hands out three goals. A plan sub-agent with read-only tools does planning and reconnaissance, a build sub-agent with bounded execution does the everyday work, and a verify sub-agent with execute and read tools tests and confirms the result. All three roll back up into one assembled result that can be a deck, a document, an application, or a workflow.</desc><rect x="480" y="0" width="280" height="58" rx="8" fill="#151a1a"/><text x="620" y="24" text-anchor="middle" fill="#f0c14d" font-size="13" font-weight="700" letter-spacing="3">PARENT</text><text x="620" y="45" text-anchor="middle" fill="#fff" font-size="16" font-weight="700" letter-spacing="1">main thread</text><path class="harness-anim-dash" d="M 620 58 C 620 96, 180 96, 180 138" fill="none" stroke="#2f6f8f" stroke-width="2" stroke-dasharray="4 5"/><rect x="340" y="86" width="120" height="22" rx="5" fill="#fff" stroke="#2f6f8f" stroke-width="1.3"/><text x="400" y="101" text-anchor="middle" fill="#2f6f8f" font-size="13" font-weight="800" letter-spacing="1.5">GOAL · PLAN</text><path class="harness-anim-dash" d="M 620 58 L 620 138" fill="none" stroke="#b4562a" stroke-width="2" stroke-dasharray="4 5"/><rect x="560" y="86" width="120" height="22" rx="5" fill="#fff" stroke="#b4562a" stroke-width="1.3"/><text x="620" y="101" text-anchor="middle" fill="#b4562a" font-size="13" font-weight="800" letter-spacing="1.5">GOAL · BUILD</text><path class="harness-anim-dash" d="M 620 58 C 620 96, 1060 96, 1060 138" fill="none" stroke="#557a2e" stroke-width="2" stroke-dasharray="4 5"/><rect x="780" y="86" width="120" height="22" rx="5" fill="#fff" stroke="#557a2e" stroke-width="1.3"/><text x="840" y="101" text-anchor="middle" fill="#557a2e" font-size="13" font-weight="800" letter-spacing="1.5">GOAL · VERIFY</text><g><rect x="40" y="138" width="280" height="200" rx="10" fill="#eef6f8" stroke="#2f6f8f" stroke-width="2"/><text x="64" y="168" fill="#2f6f8f" font-size="14" font-weight="800" letter-spacing="2">PLAN · READ-ONLY</text><circle cx="100" cy="226" r="36" fill="#f5f0e6" stroke="#2f6f8f" stroke-width="1.6"/><text x="100" y="238" text-anchor="middle" fill="#2f6f8f" font-size="40" font-style="italic">P</text><text x="150" y="202" fill="#52616b" font-size="12.5" font-weight="700" letter-spacing="1.5">restricted tools</text><rect x="150" y="216" width="74" height="22" rx="4" fill="#fff" stroke="#d5d9de"/><text x="187" y="231" text-anchor="middle" fill="#182b49" font-size="13" font-weight="700">read</text><rect x="230" y="216" width="74" height="22" rx="4" fill="#fff" stroke="#d5d9de"/><text x="267" y="231" text-anchor="middle" fill="#182b49" font-size="13" font-weight="700">grep</text><rect x="150" y="244" width="74" height="22" rx="4" fill="#fff" stroke="#d5d9de"/><text x="187" y="259" text-anchor="middle" fill="#182b49" font-size="13" font-weight="700">glob</text><rect x="230" y="244" width="74" height="22" rx="4" fill="#fff" stroke="#d5d9de"/><text x="267" y="259" text-anchor="middle" fill="#182b49" font-size="13" font-weight="700">web</text><text x="180" y="318" text-anchor="middle" fill="#182b49" font-size="22" font-style="italic" font-weight="500">planning · recon</text></g><g><rect x="480" y="138" width="280" height="200" rx="10" fill="#f8eee6" stroke="#b4562a" stroke-width="2"/><text x="504" y="168" fill="#b4562a" font-size="14" font-weight="800" letter-spacing="2">BUILD · FULL</text><circle cx="540" cy="226" r="36" fill="#f5f0e6" stroke="#b4562a" stroke-width="1.6"/><text x="540" y="238" text-anchor="middle" fill="#b4562a" font-size="40" font-style="italic">B</text><text x="590" y="202" fill="#52616b" font-size="12.5" font-weight="700" letter-spacing="1.5">bounded execution</text><rect x="590" y="216" width="74" height="22" rx="4" fill="#fff" stroke="#d5d9de"/><text x="627" y="231" text-anchor="middle" fill="#182b49" font-size="13" font-weight="700">bash</text><rect x="670" y="216" width="74" height="22" rx="4" fill="#fff" stroke="#d5d9de"/><text x="707" y="231" text-anchor="middle" fill="#182b49" font-size="13" font-weight="700">read</text><rect x="590" y="244" width="74" height="22" rx="4" fill="#fff" stroke="#d5d9de"/><text x="627" y="259" text-anchor="middle" fill="#182b49" font-size="13" font-weight="700">edit</text><rect x="670" y="244" width="74" height="22" rx="4" fill="#fff" stroke="#d5d9de"/><text x="707" y="259" text-anchor="middle" fill="#182b49" font-size="13" font-weight="700">+more</text><text x="620" y="318" text-anchor="middle" fill="#182b49" font-size="22" font-style="italic" font-weight="500">everyday worker</text></g><g><rect x="920" y="138" width="280" height="200" rx="10" fill="#f6f8ee" stroke="#557a2e" stroke-width="2"/><text x="944" y="168" fill="#557a2e" font-size="14" font-weight="800" letter-spacing="2">VERIFY · EXECUTE+READ</text><circle cx="980" cy="226" r="36" fill="#f5f0e6" stroke="#557a2e" stroke-width="1.6"/><text x="980" y="238" text-anchor="middle" fill="#557a2e" font-size="40" font-style="italic">V</text><text x="1030" y="202" fill="#52616b" font-size="12.5" font-weight="700" letter-spacing="1.5">check the result</text><rect x="1030" y="216" width="74" height="22" rx="4" fill="#fff" stroke="#d5d9de"/><text x="1067" y="231" text-anchor="middle" fill="#182b49" font-size="13" font-weight="700">bash</text><rect x="1110" y="216" width="74" height="22" rx="4" fill="#fff" stroke="#d5d9de"/><text x="1147" y="231" text-anchor="middle" fill="#182b49" font-size="13" font-weight="700">read</text><rect x="1030" y="244" width="74" height="22" rx="4" fill="#fff" stroke="#d5d9de"/><text x="1067" y="259" text-anchor="middle" fill="#182b49" font-size="13" font-weight="700">grep</text><rect x="1110" y="244" width="74" height="22" rx="4" fill="#fff" stroke="#d5d9de"/><text x="1147" y="259" text-anchor="middle" fill="#182b49" font-size="13" font-weight="700">todo</text><text x="1060" y="318" text-anchor="middle" fill="#182b49" font-size="22" font-style="italic" font-weight="500">testing · confirmation</text></g><path class="harness-anim-dash harness-anim-dash-rev" d="M 180 338 C 180 390, 522 390, 522 436" fill="none" stroke="#2f6f8f" stroke-width="2" stroke-dasharray="4 5"/><path class="harness-anim-dash harness-anim-dash-rev" d="M 620 338 L 522 436" fill="none" stroke="#b4562a" stroke-width="2" stroke-dasharray="4 5"/><path class="harness-anim-dash harness-anim-dash-rev" d="M 1060 338 C 1060 390, 522 390, 522 436" fill="none" stroke="#557a2e" stroke-width="2" stroke-dasharray="4 5"/><rect x="402" y="436" width="240" height="44" rx="8" fill="#00629b"/><text x="522" y="464" text-anchor="middle" fill="#fff" font-size="16" font-weight="800" letter-spacing="3">ASSEMBLED RESULT</text><g><rect x="666" y="436" width="38" height="44" rx="6" fill="#fff" stroke="#00629b" stroke-width="1.5"/><rect x="678" y="446" width="14" height="12" rx="1.5" fill="none" stroke="#00629b" stroke-width="1.4"/><line x1="680" y1="450" x2="690" y2="450" stroke="#00629b" stroke-width="1.3"/><line x1="680" y1="453" x2="687" y2="453" stroke="#00629b" stroke-width="1.1"/><line x1="680" y1="456" x2="689" y2="456" stroke="#00629b" stroke-width="1.1"/><text x="685" y="474" text-anchor="middle" fill="#00629b" font-size="11" font-weight="800" letter-spacing="1.3">DECK</text></g><g><rect x="712" y="436" width="38" height="44" rx="6" fill="#fff" stroke="#00629b" stroke-width="1.5"/><path d="M 726 445 L 734 445 L 737 448 L 737 458 L 726 458 Z" fill="none" stroke="#00629b" stroke-width="1.4"/><line x1="728" y1="451" x2="735" y2="451" stroke="#00629b" stroke-width="1.1"/><line x1="728" y1="454" x2="735" y2="454" stroke="#00629b" stroke-width="1.1"/><text x="731" y="474" text-anchor="middle" fill="#00629b" font-size="11" font-weight="800" letter-spacing="1.3">DOC</text></g><g><rect x="758" y="436" width="38" height="44" rx="6" fill="#fff" stroke="#00629b" stroke-width="1.5"/><text x="777" y="456" text-anchor="middle" fill="#00629b" font-size="13" font-weight="800">&lt;/&gt;</text><text x="777" y="474" text-anchor="middle" fill="#00629b" font-size="11" font-weight="800" letter-spacing="1.3">APP</text></g><g><rect x="804" y="436" width="38" height="44" rx="6" fill="#fff" stroke="#00629b" stroke-width="1.5"/><path d="M 827 448 A 6 6 0 1 1 819 456" fill="none" stroke="#00629b" stroke-width="1.4" stroke-linecap="round"/><polygon points="829.5,448 824.5,448 827,444.5" fill="#00629b"/><text x="823" y="474" text-anchor="middle" fill="#00629b" font-size="11" font-weight="800" letter-spacing="1.3">FLOW</text></g></svg>
-<figcaption>Each sub-agent gets a goal and a bounded toolset. The assembled result can be a deck, a document, an application, or a workflow.</figcaption>
-</figure>
-<ul class="harness-subagents-legend">
-<li><strong>Plan</strong><span>Read-only tools for reconnaissance: read, search, and browse approved sources. Nothing changes.</span></li>
-<li><strong>Build</strong><span>Bounded execution for the everyday work: edit files and run commands inside the workspace you opened.</span></li>
-<li><strong>Verify</strong><span>Execute and read to test the result and confirm it before a person signs off.</span></li>
-</ul>
 </section>
 
 <section class="hub-section hub-subscribe" aria-labelledby="privacy-callout-heading">

@@ -6662,8 +6662,6 @@ main#main-content.build-guide .gateway-usage-details .table-responsive:focus-vis
   outline: 3px solid #00629b;
   outline-offset: 3px;
 }
-main#main-content.build-guide .build-demo video { max-width: min(100%, 800px); height: auto; margin-bottom: 14px; }
-main#main-content.build-guide .build-demo .hub-heading { margin-bottom: 18px; }
 main#main-content.build-guide [id] { scroll-margin-top: 18px; }
 main#main-content.build-guide .skills-entry { padding: 16px; gap: 12px; }
 main#main-content.build-guide .skills-entry-meta { margin-top: 4px; }
@@ -6808,6 +6806,37 @@ main#main-content.build-guide .hub-action-grid [data-harness-plugin] article > .
   font-size: 26px;
   line-height: 30px;
   text-align: center;
+}
+/* Example prompts sit inline under the task cards: the stepped example full width, the rest three across. */
+main#main-content.build-guide .harness-examples-intro {
+  margin: 30px 0 14px;
+  color: #182b49;
+  font-size: 18px;
+  font-weight: 700;
+}
+main#main-content.build-guide .harness-examples {
+  display: grid;
+  gap: 24px;
+  grid-template-columns: minmax(0, 1fr);
+  margin-bottom: 26px;
+}
+main#main-content.build-guide .harness-examples .harness-worked-example,
+main#main-content.build-guide .harness-examples .harness-worked-example h3 { margin-top: 0; }
+@media (min-width: 992px) {
+  main#main-content.build-guide .harness-examples { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  main#main-content.build-guide .harness-examples > :first-child { grid-column: 1 / -1; }
+}
+/* Full-bleed sections without an inner .container keep the phone gutter the container supplied. */
+@media (max-width: 767px) {
+  main#main-content.build-guide .landing-hub-content > .hub-full-bleed-flush { padding-left: 35px; padding-right: 35px; }
+}
+/* The plugin revocation note fills the last cell of the plugin grid. */
+main#main-content.build-guide .hub-action-grid .plugin-note {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  width: 100%;
+  padding: 22px 24px;
 }
 main#main-content.build-guide .harness-component { padding: 16px; }
 main#main-content.build-guide .harness-component-visual { max-width: 230px; }
@@ -7065,7 +7094,6 @@ main#main-content.build-guide .build-architecture > figcaption:not(.sr-only) {
   font-size: 15px;
   line-height: 1.5;
 }
-main#main-content.build-guide .landing-hub-content > .harness-task-runs { padding-block: 8px 32px; }
 
 /* The six planning questions keep the icon beside the heading and text. */
 main#main-content.build-guide .hub-principle-grid { margin-top: 28px; }
