@@ -3,7 +3,7 @@ title: TritonAI Harness
 path: /developer-apis/harness.html
 description: Use TritonAI Harness to work with local files and approved campus tools. Get a Gateway key, install the desktop app and practice with sample files.
 eyebrow: Build with TritonAI
-lastReviewed: 2026-12-12
+lastReviewed: 2026-12-14
 audiences: [staff, faculty, researchers, developers]
 owner: TritonAI
 source: "TritonAI Harness stable release notes and tagged user documentation; packaged plugin composition; UC San Diego AI service guidance"
@@ -306,17 +306,19 @@ Your browser does not support embedded video.
 </section>
 
 <section class="hub-section hub-subscribe" id="harness-iphone-app" aria-labelledby="harness-iphone-app-heading">
-<div class="row hub-split hub-split-align-center">
-<div class="col-md-8">
+<div class="harness-chat-intro">
+<div>
 <p class="home-kicker">iPhone app · Early beta</p>
 <h2 id="harness-iphone-app-heading">Take the Harness with you</h2>
-<p>TritonAI Harness Chat is the phone side of TritonAI Harness. Start a chat at your desk and keep going on your phone, or ask from your phone and pick it up at your desk. Your computer does the work, with the plugins and skills you already set up.</p>
-<p><strong>The app is in early beta testing.</strong> A small group of UC San Diego staff is trying it, some things may not work as described, and parts of it will change. Send what you find to <a href="mailto:tritonai@ucsd.edu?subject=TritonAI%20Harness%20Chat%20for%20iPhone">tritonai@ucsd.edu</a>.</p>
-<p class="small"><a href="https://apps.apple.com/app/id6837802331">Download on the App Store</a> · <a href="https://tritonai.ucsd.edu/harness-chat/support.html">Setup and support</a> · <a href="https://tritonai.ucsd.edu/harness-chat/privacy.html">Privacy statement</a></p>
 </div>
-<div class="col-md-4 hub-subscribe-action">
+<div class="harness-chat-copy">
+<p>With TritonAI Harness Chat, you can start a chat on your iPhone or computer and pick it up on the other device. Your computer does the work using the plugins and skills you’ve already set up.</p>
+<p><strong>The early beta is open for testing.</strong> The app is still a work in progress. Does switching between devices fit the way you work? Which features work well, and what would you change? Send feedback to <a href="mailto:tritonai@ucsd.edu?subject=TritonAI%20Harness%20Chat%20feedback">tritonai@ucsd.edu</a>.</p>
+<p>The app is available only on iPhone for now. An Android version is planned.</p>
+<p class="small"><a href="https://apps.apple.com/app/id6837802331">App Store</a> · <a href="https://tritonai.ucsd.edu/harness-chat/support.html">Setup and support</a> · <a href="https://tritonai.ucsd.edu/harness-chat/privacy.html">Privacy</a></p>
+</div>
+<img class="harness-chat-triton" src="/_images/harness/king-triton-wave.png" alt="" width="480" height="480" loading="lazy">
 <a class="btn btn-primary btn-lg" href="https://tritonai.ucsd.edu/harness-chat/">See the early beta</a>
-</div>
 </div>
 </section>
 
