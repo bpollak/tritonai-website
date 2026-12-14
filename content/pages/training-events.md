@@ -14,28 +14,28 @@ relatedSlides: []
 
 <section class="event-section" id="upcoming-events" aria-labelledby="upcoming-events-heading">
   <h2 id="upcoming-events-heading">Upcoming events</h2>
-  <article class="panel panel-default event-archive-card">
+  <article class="panel panel-default event-archive-card" data-event-until="2026-12-14T12:00:00-08:00">
     <div class="panel-body">
-      <p class="event-date">Dec. 14, 2026, 10:30 a.m.</p>
+      <p class="event-date">Monday, Dec. 14, 2026, 10:30 a.m. Pacific</p>
       <h3>AI Town Hall</h3>
-      <p>Practical AI in everyday work. Join campus staff as they demonstrate AI use cases in everyday work and share the steps you can try at your own pace.</p>
+      <p>Campus staff demonstrate how they use AI in everyday work and share steps you can try.</p>
       <p><a class="btn btn-primary" href="https://ucsd.zoom.us/webinar/register/WN_Xm4nPvW1R2KB1iUm4GTonQ#/registration">Register for AI Town Hall</a></p>
     </div>
   </article>
-  <article class="panel panel-default event-archive-card">
+  <article class="panel panel-default event-archive-card" data-event-until="2027-01-19T16:00:00-08:00">
     <div class="panel-body">
-      <p class="event-date">Tuesday, Jan. 19, 2027, 2 to 4 p.m.</p>
+      <p class="event-date">Tuesday, Jan. 19, 2027, 2 to 4 p.m. Pacific</p>
       <h3>AI Community Debate and Dialogue</h3>
       <p>Join the Office of Academic Integrity for a Community Debate and Dialogue in Jacobs Celebration Hall (Triton Center). The event brings together students, faculty, and staff to debate and dialogue about the impact of GenAI on the value of a UC San Diego education.</p>
       <p><a class="btn btn-primary" href="https://academicintegrity.ucsd.edu/events/20th-anniversary-celebration.html#january-19th-2027-a-community-debate-dialogue">Learn more about AI Community Debate and Dialogue</a></p>
     </div>
   </article>
-  <article class="panel panel-default event-archive-card">
+  <article class="panel panel-default event-archive-card" data-event-until="2027-01-20T11:00:00-08:00">
     <div class="panel-body">
-      <p class="event-date">Wednesday, Jan. 20, 2027, 9:30 to 11 a.m.</p>
+      <p class="event-date">Wednesday, Jan. 20, 2027, 9:30 to 11 a.m. Pacific</p>
       <h3>TritonAI Harness Introduction</h3>
-      <p>This live session introduces the TritonAI Harness, a workspace-based assistant that goes beyond ordinary chat tools by reading your files, running commands, and carrying work through to completion.</p>
-      <p>We'll begin with a quick review of how it differs from earlier chat assistants, then walk through installing the harness and getting it connected to your machine. From there, you'll learn your way around the initial settings and controls, including sessions, memory, skills, and integrations. Finally, we'll put it to work with real examples, from drafting documents and managing email to automating multi-step tasks in your own projects.</p>
+      <p>The session covers installation, connecting to campus models and choosing settings in TritonAI Harness. Examples include drafting documents, managing email and automating tasks.</p>
+      <p><a href="/developer-apis/start.html">Get a Gateway key and review setup</a> · <a href="/training/harness/">Try the practice kit</a></p>
       <p><a class="btn btn-primary" href="https://uc.sumtotal.host/rcore/c/pillarRedirect?relyingParty=LM&amp;url=app%2fmanagement%2fLMS_ActDetails.aspx%3fActivityId%3d833674%26UserMode%3d0&amp;domain=15">Register for TritonAI Harness Introduction</a></p>
     </div>
   </article>
@@ -55,7 +55,7 @@ relatedSlides: []
     <div class="panel-body">
       <p class="event-date">Nov. 12, 2026</p>
       <h3>Campus AI Town Hall</h3>
-      <p>Building on last spring’s Faculty AI Symposium which showcased faculty innovations that enhance teaching and ease instructional administrative demands, this town hall turns to the administrative side of the university. Staff from across campus will demonstrate the tools and systems they have built with AI for their everyday work and share practical guidance on how you can do the same. You will also leave with resources to help you and your team build AI knowledge with confidence.</p>
+      <p>A campus conversation on where AI stands and where UC San Diego is headed with it. The session covered how the AI industry got to this point, what supported tools such as TritonGPT and TritonAI Harness do today, and what comes next.</p>
       <p><a class="btn btn-primary" href="https://mediaspace.ucsd.edu/media/Campus+AI+Town+Hall+-+November+12%2C+2026/1_3tieaopp">Watch the Campus AI Town Hall recording</a></p>
     </div>
   </article>
