@@ -125,7 +125,7 @@
         </ul>
       </div>
       <div class="install">
-        <h3>Paste this into Harness</h3>
+        <h3>Paste this into the TritonAI Harness</h3>
         <p id="prompt">Add the personal skill from https://github.com/bpollak/tritonai-dictation/tree/main/skills/install-tritonai-dictation to my Harness. Install TritonAI Dictation and open it.</p>
         <button id="copy" class="action gold" type="button" hidden><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M4 16H3V3h13v1"/></svg>Copy prompt</button>
         <span id="copied" role="status"></span>
@@ -163,14 +163,24 @@
   </section>
 </main>
 <footer>
-  <div class="wrap bar">
-    <a class="brand" href="/">UC San Diego <span> / </span> TritonAI</a>
-    <nav aria-label="Resources">
-      <a href="/use-cases/tritonai-dictation.html">Guide</a>
-      <a href="/developer-apis/dictation-release-notes.html">Release notes</a>
-      <a href="/developer-apis/dictation-privacy.html">Privacy Statement</a>
-      <a href="/developer-apis/dictation-terms.html">Terms of Use</a>
-    </nav>
+  <div class="wrap">
+    <div class="footer-row">
+      <a class="brand" href="#top"><img src="/_images/dictation/mark.svg" alt="" width="40" height="40">TritonAI Dictation</a>
+      <nav aria-label="Dictation resources">
+        <a href="/use-cases/tritonai-dictation.html">Setup guide</a>
+        <a href="/developer-apis/dictation-release-notes.html">Release notes</a>
+        <a href="/developer-apis/dictation-privacy.html">Privacy Statement</a>
+        <a href="/developer-apis/dictation-terms.html">Terms of Use</a>
+      </nav>
+    </div>
+    <div class="footer-row campus">
+      <a class="campus-logo" href="https://ucsd.edu/"><img alt="UC San Diego home" width="168" height="32" src="https://cdn.ucsd.edu/developer/decorator/5.0.2/img/ucsd-footer-logo-white.png"></a>
+      <nav aria-label="Campus resources">
+        <a href="/">TritonAI home</a>
+        <a href="https://accessibility.ucsd.edu/">Accessibility</a>
+        <a href="mailto:tritonai@ucsd.edu">Feedback</a>
+      </nav>
+    </div>
   </div>
 </footer>
 <script src="https://www.ucsd.edu/common/_emergency-broadcast/message.js"></script>

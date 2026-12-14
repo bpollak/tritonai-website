@@ -29,6 +29,7 @@ bannerMode: abstract
 <a href="/training/harness/">Start training</a>
 <a href="#harness-stable-release">Updates</a>
 <a href="#harness-iphone-app">iPhone beta</a>
+<a href="/dictation/">TritonAI Dictation</a>
 <a href="#privacy-callout-heading">Data requirements</a>
 </nav>
 </div>

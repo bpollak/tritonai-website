@@ -130,7 +130,7 @@
     const prompt = get("prompt");
     try {
       await navigator.clipboard.writeText(prompt.textContent);
-      get("copied").textContent = "Copied. Paste it into Harness.";
+      get("copied").textContent = "Copied. Paste it into the TritonAI Harness.";
     } catch {
       const range = document.createRange();
       range.selectNodeContents(prompt);

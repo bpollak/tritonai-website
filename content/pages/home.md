@@ -123,7 +123,10 @@ relatedSlides: [uc-san-diego-ai-strategy-2026, citizen-developer-ecosystem, plat
 <div class="col-md-4"><article class="panel panel-default hub-story-card"><a href="/use-cases/dissertation-formatter.html"><img alt="Dissertation page on a technical drafting table with margin, hierarchy, and alignment guides" class="img-responsive" src="/_images/use-cases/dissertation-formatter-public-768.webp" width="768" height="432"></a><div class="hub-story-body"><span class="agent-status agent-status-pilot">Pilot</span><h3><a href="/use-cases/dissertation-formatter.html">Dissertation Formatter</a></h3><p>Students see which formatting rules their dissertation breaks, and which fixes still need a person to decide.</p></div></article></div>
 <div class="col-md-4"><article class="panel panel-default hub-story-card"><a href="/use-cases/biobib.html"><img alt="Faculty publications, teaching, service, and awards branching into a review-ready academic portfolio" class="img-responsive" src="/_images/use-cases/biobib-public-768.webp" width="768" height="432"></a><div class="hub-story-body"><span class="agent-status agent-status-pilot">Pilot</span><h3><a href="/use-cases/biobib.html">BioBib</a></h3><p>Faculty receive a BioBib draft assembled from approved activity data, ready for their review.</p></div></article></div>
 </div>
-<p class="hub-section-action"><a class="btn btn-default" href="/use-cases/index.html">View all use cases</a></p>
+<div class="home-feature-actions">
+<a class="btn btn-default" href="/use-cases/index.html">View all use cases</a>
+<a href="/dictation/">See TritonAI Dictation in action</a>
+</div>
 </section>
 
 <section class="hub-section hub-section-sand hub-full-bleed home-updates" aria-labelledby="latest-updates-heading">
