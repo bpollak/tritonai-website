@@ -27,6 +27,15 @@ bannerMode: abstract
 </section>
 
 <!-- DICTATION_RELEASES -->
+<section class="hub-section legal-text legal-text-body" aria-labelledby="dictation-0-3-28">
+<p class="home-kicker">Version 0.3.28 · December 14, 2026</p>
+<h2 id="dictation-0-3-28">Faster startup on Mac</h2>
+<ul>
+<li>When you hold Right Option, a small indicator shows Starting as soon as Dictation detects the key. Keep holding it and start speaking when the timer appears.</li>
+<li>Dictation starts opening the microphone sooner and checks where to put your words at the same time. Some microphones take longer to start.</li>
+</ul>
+</section>
+
 <section class="hub-section legal-text legal-text-body" aria-labelledby="dictation-0-3-27">
 <p class="home-kicker">Version 0.3.27 · December 14, 2026</p>
 <h2 id="dictation-0-3-27">Simpler recording controls</h2>

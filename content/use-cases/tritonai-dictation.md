@@ -73,8 +73,8 @@ Open **Settings → Setup & diagnostics** and select **Choose a microphone or ru
 **How to dictate**
 
 1. Click in a text field in the application where you are working.
-2. Hold the shortcut. It is Right Option on a Mac and F8 on Windows unless you change it. A small indicator shows that Dictation is listening.
-3. Speak and release the key. Your words appear at your cursor.
+2. Hold the shortcut. It is Right Option on a Mac and F8 on Windows unless you change it. On a Mac, **Starting** means the microphone is getting ready. Keep holding the key.
+3. When the timer appears, start speaking. Release the key when you finish. Your words appear at your cursor.
 
 Allow microphone access when prompted. To insert text in another app, turn on **Insert at the cursor in other apps** in Settings. On a Mac, allow Dictation in **System Settings → Privacy & Security → Accessibility**. Setup includes links to the permission settings.
 
