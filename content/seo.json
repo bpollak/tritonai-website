@@ -91,6 +91,15 @@
       ],
       "lastModified": "2026-10-01"
     },
+    "/dictation/index.html": {
+      "title": "TritonAI Dictation for Mac and Windows",
+      "description": "Speak to draft an email, write a message or edit selected text. Try a silent example and set up TritonAI Dictation with your UC San Diego Gateway key.",
+      "canonicalUrl": "/dictation/",
+      "socialImage": "/_images/use-cases/tritonai-dictation-public.webp",
+      "socialImageAlt": "TritonAI Dictation for Mac and Windows",
+      "robots": "index,follow",
+      "lastModified": "2026-12-13"
+    },
     "/training/harness/index.html": {
       "title": "TritonAI Harness Training",
       "description": "A narrated, interactive training for TritonAI Harness at UC San Diego, with a practice kit and starter prompts.",

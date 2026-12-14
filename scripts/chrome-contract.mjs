@@ -41,6 +41,7 @@ const SITE_BASE_PATH = (process.env.SITE_BASE_PATH || "").replace(/^\/+|\/+$/g, 
 const STANDALONE_ROUTES = new Set([
   "/training/harness/index.html",
   "/presentations/managing-the-tritonai-website.html",
+  "/dictation/index.html",
   "/tritongpt/bgpt-chat-generator/index.html",
   "/training/harness/index.html",
 ]);

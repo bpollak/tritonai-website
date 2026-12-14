@@ -50,6 +50,7 @@ const SITE_BASE_PATH = normalizeBasePath(process.env.SITE_BASE_PATH || "");
 const IS_PRODUCTION_BUILD = SITE_BASE_PATH === "";
 const UNLISTED_ROUTES = new Set([
   "/presentations/managing-the-tritonai-website.html",
+  "/dictation/index.html",
   "/tritongpt/bgpt-chat-generator/index.html",
   "/training/harness/index.html",
 ]);

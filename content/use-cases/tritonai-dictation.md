@@ -15,6 +15,13 @@ relatedSlides: []
 humanOversight: You review the text in the field or in the app. Dictation never submits the field for you, and a result it cannot confirm is held for your review.
 measurableOutcome: Pilot installs and feedback from pilot users on insertion reliability, results held for review and supported editors.
 featured: false
+primaryGuidance:
+  kicker: Mac and Windows pilot
+  title: See Dictation in action
+  description: Follow a silent example, find your keyboard shortcut and get the instructions to install Dictation with TritonAI Harness.
+  links:
+    - label: Explore TritonAI Dictation
+      href: /dictation/
 stats:
   - { value: "2", label: "Desktop platforms", sub: "Apple silicon Mac and Windows x64" }
   - { value: "UC-hosted", label: "Speech and cleanup models", sub: "Cloud fallback turned off" }

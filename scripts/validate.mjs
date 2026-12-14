@@ -31,6 +31,7 @@ const inheritedProductionFailures = new Set();
 const standaloneRoutes = new Set([
   "/training/harness/index.html",
   "/presentations/managing-the-tritonai-website.html",
+  "/dictation/index.html",
   "/tritongpt/bgpt-chat-generator/index.html",
 ]);
 const unlistedStandaloneRoutes = new Set(standaloneRoutes);
@@ -999,7 +1000,9 @@ for (const page of htmlFiles) {
         contentFindings.push({ source: route, issue: "Primary guidance heading does not match use-case content" });
       }
       const renderedResourceHrefs = primaryGuidance.find("nav a[href]").map((_, element) => $(element).attr("href")).get();
-      const expectedResourceHrefs = useCase.primaryGuidance.links.map((link) => link.href);
+      const expectedResourceHrefs = useCase.primaryGuidance.links.map(({ href }) =>
+        SITE_BASE_PATH && /^\/(?!\/)/.test(href) ? `/${SITE_BASE_PATH}${href}` : href
+      );
       if (JSON.stringify(renderedResourceHrefs) !== JSON.stringify(expectedResourceHrefs)) {
         contentFindings.push({ source: route, issue: "Primary guidance resources do not match use-case content" });
       }

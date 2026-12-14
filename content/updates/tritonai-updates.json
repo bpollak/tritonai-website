@@ -64,7 +64,7 @@
       "displayDate": "December 12, 2026",
       "area": "developer",
       "title": "TritonAI Dictation pilot available",
-      "details": "<p>TritonAI Dictation is an early pilot for Apple silicon Macs and Windows x64 computers. Hold a key, speak, and your words appear at the cursor. A UC-hosted model transcribes the speech through the TritonAI Gateway, with cloud fallback turned off.</p><p>You need TritonAI Harness and your own Gateway key to install it. <a href=\"/use-cases/tritonai-dictation.html\">Read about the Dictation pilot</a>.</p>"
+      "details": "<p>TritonAI Dictation is an early pilot for Apple silicon Macs and Windows x64 computers. Hold a key, speak, and your words appear at the cursor. A UC-hosted model transcribes the speech through the TritonAI Gateway, with cloud fallback turned off.</p><p>You need TritonAI Harness and your own Gateway key to install it. <a href=\"/dictation/\">See Dictation in action</a> or <a href=\"/use-cases/tritonai-dictation.html\">read the pilot guide</a>.</p>"
     },
     {
       "id": "2026-12-10-harness-0-4-3",
