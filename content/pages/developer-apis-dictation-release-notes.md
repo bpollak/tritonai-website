@@ -27,6 +27,17 @@ bannerMode: abstract
 </section>
 
 <!-- DICTATION_RELEASES -->
+<section class="hub-section legal-text legal-text-body" aria-labelledby="dictation-0-3-25">
+<p class="home-kicker">Version 0.3.25 · December 13, 2026</p>
+<h2 id="dictation-0-3-25">Edit selected text without leaving your app</h2>
+<ul>
+<li>The home screen shows your shortcuts for dictation and voice editing. Choose Dictate here to record in the Dictation window.</li>
+<li>With Voice editing on, select text, tap your editing key, say what to change and tap again. Dictation replaces the selection in supported apps. Use the app’s Undo command to bring the original back.</li>
+<li>Prefer to check each change first? Turn on Review before replacing in Settings under Speech &amp; editing.</li>
+<li>Find Setup &amp; diagnostics in Settings. Choose a microphone or run checks there.</li>
+</ul>
+</section>
+
 <section class="hub-section legal-text legal-text-body" aria-labelledby="dictation-0-3-24">
 <p class="home-kicker">Version 0.3.24 · December 13, 2026</p>
 <h2 id="dictation-0-3-24">Edit text by voice across apps</h2>

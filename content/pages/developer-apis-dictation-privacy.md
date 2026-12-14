@@ -58,7 +58,7 @@ bannerMode: abstract
 <article class="panel panel-default hub-action-card">
 <span class="glyphicon glyphicon-pencil" aria-hidden="true"></span>
 <h3>The transcript, for cleanup</h3>
-<p>In English, AI cleanup is on by default for Start dictation. The keyboard shortcut skips it by default. When cleanup is on, Dictation may send plain, unpunctuated text to a second UC-hosted model to decide whether to capitalize the first letter and add a period. Dictation skips this request if the text contains punctuation or numbers. Turning off AI cleanup skips this step. Voice editing is a separate choice.</p>
+<p>In English, AI cleanup is on by default for Dictate here. The keyboard shortcut skips it by default. When cleanup is on, Dictation may send plain, unpunctuated text to a second UC-hosted model to decide whether to capitalize the first letter and add a period. Dictation skips this request if the text contains punctuation or numbers. Turning off AI cleanup skips this step. Voice editing is a separate choice.</p>
 </article>
 </div>
 <div class="col-md-4">
@@ -71,7 +71,7 @@ bannerMode: abstract
 </div>
 <h3>Voice editing</h3>
 <p>Voice editing is off by default. If you turn it on, using your editing key in another app reads the passage you selected in an editable field and starts recording your request. Tap the same key again to stop. You can change that key in Speech &amp; editing. Dictation sends the recording to the speech model, then sends your selected passage and transcribed request to a second UC-hosted model through the Gateway. This happens even when AI cleanup is off.</p>
-<p>You review the suggestion before it replaces your selection. Choosing Try again records another instruction and sends the selection again when you stop. Cancel discards the review but cannot recall a request already sent. The app keeps the selection and suggestion in memory during review for up to two minutes. It saves no edit history. Use only information your Gateway approval covers.</p>
+<p>By default, Dictation replaces the selected text in the original app after it checks that the field and selection still match. Use that app’s Undo command to restore the original if the editor supports it. Turn on <strong>Review before replacing</strong> in Settings under Speech &amp; editing to check each edit first. Choosing Try again records another instruction and sends the selection again when you stop. Cancel discards the review but cannot recall a request already sent. Dictation clears the selection and edit from its working memory after a successful replacement. It holds a pending review or an edit it could not confirm for up to two minutes. It saves no edit history. Use only information your Gateway approval covers.</p>
 <p>Before it sends anything, the app checks its connection and the UC-hosted routes: when it starts, when you connect, and each time you begin recording. These checks carry your Gateway key but no audio or text. One of them reads the Gateway's public model list without a key. Requests that carry your recording or transcript include your key so the Gateway can check your access.</p>
 <p>Requests use encrypted HTTPS. Redirects and automatic fallback to other models are turned off. If the app cannot verify the UC-hosted speech route, it does not send your recording. If it cannot verify the cleanup route, it keeps the original transcript and skips cleanup.</p>
 <h3 id="dictation-gateway-heading">After the Gateway receives a request</h3>
@@ -170,10 +170,10 @@ bannerMode: abstract
 <li>Turn off AI cleanup to skip the cleanup request. To stop sharing selected text, open Settings, choose Speech &amp; editing, turn off Voice editing and choose Save settings.</li>
 <li>To delete a saved spelling, open Vocabulary, choose Remove next to the phrase, then choose Save settings.</li>
 <li>To remove a custom format, open Settings, choose App formatting, select the app, choose Use writing style and select Save settings.</li>
-<li>To remove the startup entry, open Settings, choose Setup, turn off Launch at login and select Save settings. Do this before removing the app.</li>
+<li>To remove the startup entry, open Settings, choose Setup &amp; diagnostics, turn off Launch at login and select Save settings. Do this before removing the app.</li>
 <li>To delete a saved message, open Settings, choose Text shortcuts, select Remove next to the message and choose Save settings.</li>
 <li>Turn off insertion at the cursor or the shortcut in Settings.</li>
-<li>Open Settings, choose Setup and select Disconnect to remove the key Dictation is using, if you entered it, from the Keychain or Credential Manager. Do this before removing the app. A campus key file is left as it is.</li>
+<li>Open Settings, choose Setup &amp; diagnostics and select Disconnect to remove the key Dictation is using, if you entered it, from the Keychain or Credential Manager. Do this before removing the app. A campus key file is left as it is.</li>
 <li>Remove microphone or Accessibility access for TritonAI Dictation in your system settings at any time.</li>
 </ul>
 </div>

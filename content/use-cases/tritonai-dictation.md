@@ -63,7 +63,7 @@ A lot of everyday writing starts as something you could say out loud: notes afte
 
 **Check your setup**
 
-Open **Setup & diagnostics** at the top of the app. In a smaller window, choose **Setup**.
+Open **Settings → Setup & diagnostics** and select **Choose a microphone or run checks**.
 
 1. Choose **Check connection** to verify that your Gateway key has access to speech recognition and AI cleanup. If you do not have a saved connection, choose **Connect**.
 2. Choose a microphone or keep the system default. Your choice lasts until you quit. **Check mic** shows the input level for up to ten seconds without saving or sending audio.
@@ -78,7 +78,9 @@ Open **Setup & diagnostics** at the top of the app. In a smaller window, choose 
 
 Allow microphone access when prompted. To insert text in another app, turn on **Insert at the cursor in other apps** in Settings. On a Mac, allow Dictation in **System Settings → Privacy & Security → Accessibility**. Setup includes links to the permission settings.
 
-Dictation never submits the field for you. If it cannot confirm that the text reached the field, it holds the result for you to review in the app and does not insert it a second time. Check the field before you copy the result, because the text may already be there. Ordinary dictation skips password fields, read-only fields and selected text. You can also open the app, choose **Start dictation**, and review the transcript there before you copy it.
+The home screen shows your saved shortcuts. Select a shortcut to change it in Settings. **Edit selection** appears when Voice editing is on and the app has permission to read the selection.
+
+Dictation never submits the field for you. If it cannot confirm that the text reached the field, it holds the result for you to review in the app and does not insert it a second time. Check the field before you copy the result, because the text may already be there. Ordinary dictation skips password fields, read-only fields and selected text. You can also open the app, choose **Dictate here**, and review the transcript there before you copy it.
 
 **Choose how Dictation writes**
 
@@ -91,7 +93,7 @@ Open **Settings**. Choose a section on the left, or use the menu at the top if y
 - **Vocabulary** lets you teach Dictation how to spell names and phrases.
 - **Text shortcuts** lets you save a message and insert it by saying a few words.
 - **Voice commands** lets you speak punctuation and line breaks. Turn on **Use commands** and say “Ready dictation question mark” to write “Ready?”
-- **Setup** lets you manage your TritonAI connection and open the microphone and permission checks.
+- **Setup & diagnostics** lets you manage your TritonAI connection and open the microphone and permission checks.
 - **About & updates** has the guide, release notes and links to the privacy statement and terms of use.
 
 In **Writing style**, choose **Email** for a blank line after a greeting, **Chat** to drop the last period in a short message or **Document** to add a capital letter and a final period to a simple sentence. **Automatic by app** matches the app where you use the shortcut, such as Outlook, Teams or Word. For webmail, choose **Email** yourself.
@@ -103,9 +105,11 @@ Choose **Save settings** once to keep your changes across sections. **Cancel** d
 1. In **Settings → Speech & editing**, turn on **Voice editing** and choose **Save settings**. Voice editing starts off. You can change the **Editing key** here. Choose a different key from the one you use for dictation. If you saved an editing key, Dictation keeps it. On a Mac, allow Accessibility access.
 2. Select text in any app that lets Dictation read and replace your selection. Tap your editing key once. The default is **Right Command** on Mac (the ⌘ key just to the right of the space bar) or **F9** on Windows. If you already use that key for dictation, check **Editing key** in Settings. Wait for the timer.
 3. Say “Make this shorter” or “Translate this into Spanish.” Tap the same key again to stop. The TritonAI Gateway receives your recording, selected text and spoken instruction even if AI cleanup is off. Use only text you are allowed to send.
-4. Compare the suggestion with the original. Check names, numbers and meaning. Choose **Accept** to replace the selection, **Try again** to record a new request for the same passage or **Cancel** to discard the edit.
+4. Keep the text selected and stay in that app. Dictation replaces just those words. Check the result before sending. To undo the edit, press **Command + Z** on Mac or **Ctrl + Z** on Windows in the same app. Undo depends on the editor.
 
-Some editors cannot share or replace a selection. If Dictation cannot confirm a replacement, check the original field before using **Copy text**. The review clears after two minutes.
+To see each change first, turn on **Review before replacing** in **Settings → Speech & editing**. Choose **Accept**, **Try again** or **Cancel**.
+
+If the field or selection changes, Dictation skips the replacement. Some editors cannot replace selected text. If you see **Check app**, check the original field before copying the edit from Dictation. The result clears after two minutes.
 
 **Choose the language you speak**
 
@@ -117,7 +121,7 @@ Choose **AI prompt** under **Writing style** or for one app under **App formatti
 
 **Start Dictation when you sign in**
 
-Open **Settings → Setup**, turn on **Launch at login** and choose **Save settings**. The next time you sign in, look for Dictation in the Mac menu bar or Windows system tray. It checks for updates and checks your saved connection if you have one. It leaves the microphone off. Turn the switch off and save again to stop automatic startup.
+Open **Settings → Setup & diagnostics**, turn on **Launch at login** and choose **Save settings**. The next time you sign in, look for Dictation in the Mac menu bar or Windows system tray. It checks for updates and checks your saved connection if you have one. It leaves the microphone off. Turn the switch off and save again to stop automatic startup.
 
 **Choose a format for one app**
 
@@ -150,7 +154,7 @@ Choose **Vocabulary** on the main screen or in **Settings**. Under **When you se
 - Audio is held in memory while you speak. The limit is one minute unless you choose five minutes. A recording that reaches the cap asks for confirmation before it is sent.
 - Speech goes to a UC-hosted speech-to-text model through the TritonAI Gateway. Cloud fallback is turned off.
 - Voice editing sends your selected passage and instruction to a UC-hosted model for a suggested edit.
-- In English, **Start dictation** has AI cleanup on by default. The shortcut skips it by default. Dictation skips a second request for text with punctuation or numbers. For plain, unpunctuated speech, a second UC-hosted model can approve an initial capital and a final period. Dictation applies those changes on your device.
+- In English, **Dictate here** has AI cleanup on by default. The shortcut skips it by default. Dictation skips a second request for text with punctuation or numbers. For plain, unpunctuated speech, a second UC-hosted model can approve an initial capital and a final period. Dictation applies those changes on your device.
 - **App formatting** lets you choose a different writing style for each supported app.
 - **Vocabulary** lets you save up to 50 phrases on this device. Dictation applies your spellings after transcription and any cleanup, even when you use the shortcut. It never sends the list to the Gateway.
 - Dictation saves text shortcuts in plain text on this device. It applies shortcuts and spoken corrections locally. It does not send your list of shortcuts or saved messages to the Gateway.
