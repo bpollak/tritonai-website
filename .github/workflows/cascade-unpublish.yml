@@ -1,0 +1,89 @@
+name: Unpublish from Cascade
+
+# Manual only. The publish workflow creates, edits and publishes; it never
+# deletes. A file removed from the repo therefore stays in Cascade and on the
+# web server, and a later folder publish keeps it there. This workflow removes
+# named assets from every publish destination and then from Cascade itself.
+#
+# Order matters: delete the file from the repo and let "Publish to Cascade"
+# finish first. An asset that still exists under src/site is refused.
+#
+# The plan job always runs and changes nothing. The live job runs only when
+# execute is ticked.
+on:
+  workflow_dispatch:
+    inputs:
+      assets:
+        description: 'Space-separated TYPE:/path entries. TYPE is file, folder or page.'
+        required: true
+      execute:
+        description: 'Unpublish and delete for real. Leave off for a dry-run plan.'
+        required: false
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: cascade-unpublish
+  cancel-in-progress: false
+
+env:
+  CASCADE_SITE: TritonAI
+  CASCADE_HOST: https://ucsd.cascadecms.com
+
+jobs:
+  plan:
+    name: Plan
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - run: pip install requests urllib3
+
+      - name: Dry-run
+        env:
+          CASCADE_API_KEY: ${{ secrets.CASCADE_API_KEY }}
+          ASSETS: ${{ inputs.assets }}
+        run: |
+          test -n "$CASCADE_API_KEY" || { echo "::error::CASCADE_API_KEY not set"; exit 1; }
+          read -ra entries <<< "$ASSETS"
+          python scripts/cascade_unpublish.py "${entries[@]}" \
+            --site-name "$CASCADE_SITE" \
+            --base-url "$CASCADE_HOST" \
+            --source-root src/site
+
+  execute:
+    name: Unpublish and delete
+    needs: plan
+    if: inputs.execute == true
+    runs-on: ubuntu-latest
+    environment: cascade-prod
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - run: pip install requests urllib3
+
+      - name: Unpublish and delete
+        env:
+          CASCADE_API_KEY: ${{ secrets.CASCADE_API_KEY }}
+          ASSETS: ${{ inputs.assets }}
+        run: |
+          test -n "$CASCADE_API_KEY" || { echo "::error::CASCADE_API_KEY not set"; exit 1; }
+          read -ra entries <<< "$ASSETS"
+          python scripts/cascade_unpublish.py "${entries[@]}" \
+            --site-name "$CASCADE_SITE" \
+            --base-url "$CASCADE_HOST" \
+            --source-root src/site \
+            --no-dry-run
+          echo "Unpublish queued and assets deleted. Check the live URLs."
