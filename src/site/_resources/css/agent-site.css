@@ -7580,3 +7580,8 @@ main#main-content .home-updates + .home-news {
 
 /* Build page intro: the data note under the buttons reads as a note, with room above it. */
 main#main-content.build-guide .build-welcome p.build-note { margin: 18px 0 4px; font-size: 15px; color: #344c5a; }
+
+/* Prompt library: keep a Copy prompt button visually separate from the prompt below it. */
+main#main-content .copy-prompt {
+  margin-bottom: 18px;
+}
