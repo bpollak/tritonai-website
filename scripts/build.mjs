@@ -1525,6 +1525,9 @@ function transformHtml(html, relativePath, context) {
   if ($(".drawer").length && !$("script[src$='site-drawers.js']").length) {
     $("body").append('<script defer src="/_resources/js/site-drawers.js"></script>');
   }
+  if ($(".copy-prompt").length && !$("script[src$='prompt-copy.js']").length) {
+    $("body").append('<script defer src="/_resources/js/prompt-copy.js"></script>');
+  }
   if (relativePath === "index.html" && $("[data-today-news]").length && !$("script[src$='today-news.js']").length) {
     $("body").append('<script defer src="/_resources/js/today-news.js"></script>');
   }
