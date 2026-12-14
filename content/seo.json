@@ -93,7 +93,7 @@
     },
     "/dictation/index.html": {
       "title": "TritonAI Dictation for Mac and Windows",
-      "description": "Speak to draft an email, write a message or edit selected text. Try a silent example and set up TritonAI Dictation with your UC San Diego Gateway key.",
+      "description": "Speak and your words appear at your cursor in emails, chats and documents. Try the silent demo and set up TritonAI Dictation on Mac or Windows.",
       "canonicalUrl": "/dictation/",
       "socialImage": "/_images/use-cases/tritonai-dictation-public.webp",
       "socialImageAlt": "TritonAI Dictation for Mac and Windows",

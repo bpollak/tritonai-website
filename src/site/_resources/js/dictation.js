@@ -22,6 +22,29 @@
     }
   });
 
+  // Each animated WebP plays once for four seconds. Keep the PNG until
+  // the mascot is in view, especially for the FAQ below the fold.
+  const listener = document.querySelector(".friend");
+  function animateTriton(image) {
+    const still = image.src;
+    if (still.endsWith(".png")) {
+      image.addEventListener("error", () => { image.src = still; }, {once:true});
+    }
+    // Assigning the same image URL restarts a finished animation on replay.
+    image.src = still.replace(/\.png$/, "-motion.webp");
+  }
+  if ("IntersectionObserver" in window) {
+    const observer = new IntersectionObserver(entries => {
+      for (const entry of entries) {
+        if (entry.intersectionRatio < 0.25) continue;
+        observer.unobserve(entry.target);
+        animateTriton(entry.target);
+      }
+    }, {threshold:0.25});
+    observer.observe(listener);
+    observer.observe(document.querySelector(".writing"));
+  }
+
   const play = get("play");
   const letter = get("letter");
   const sample = letter.innerText;
@@ -42,6 +65,7 @@
     if (demo.getBoundingClientRect().bottom > innerHeight) {
       demo.scrollIntoView({block:"center"});
     }
+    if (letter.textContent) animateTriton(listener);
     const reduced = matchMedia("(prefers-reduced-motion: reduce)").matches;
     if (reduced) {
       if (letter.textContent) {
