@@ -3,7 +3,7 @@ title: Events and Webinars
 path: /training-resources/events.html
 description: Find upcoming campus events, review past events, and watch recorded TritonAI webinars.
 eyebrow: Learn
-lastReviewed: 2026-12-08
+lastReviewed: 2026-12-14
 audiences: [students, faculty, staff, developers, leaders]
 source: TritonAI program events and public webinar recordings
 canonicalUrl: /training-resources/events.html
@@ -20,6 +20,14 @@ relatedSlides: []
       <h3>AI Town Hall</h3>
       <p>Practical AI in everyday work. Join campus staff as they demonstrate AI use cases in everyday work and share the steps you can try at your own pace.</p>
       <p><a class="btn btn-primary" href="https://ucsd.zoom.us/webinar/register/WN_Xm4nPvW1R2KB1iUm4GTonQ#/registration">Register for AI Town Hall</a></p>
+    </div>
+  </article>
+  <article class="panel panel-default event-archive-card">
+    <div class="panel-body">
+      <p class="event-date">Tuesday, Jan. 19, 2027, 2 to 4 p.m.</p>
+      <h3>AI Community Debate and Dialogue</h3>
+      <p>Join the Office of Academic Integrity for a Community Debate and Dialogue in Jacobs Celebration Hall (Triton Center). The event brings together students, faculty, and staff to debate and dialogue about the impact of GenAI on the value of a UC San Diego education.</p>
+      <p><a class="btn btn-primary" href="https://academicintegrity.ucsd.edu/events/20th-anniversary-celebration.html#january-19th-2027-a-community-debate-dialogue">Learn more about AI Community Debate and Dialogue</a></p>
     </div>
   </article>
   <article class="panel panel-default event-archive-card">
