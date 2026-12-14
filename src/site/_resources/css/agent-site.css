@@ -6363,3 +6363,8 @@ main#main-content .harness-actions > .btn {
     width: 100%;
   }
 }
+
+/* Prompt library: keep a Copy prompt button visually separate from the prompt below it. */
+main#main-content .copy-prompt {
+  margin-bottom: 18px;
+}
