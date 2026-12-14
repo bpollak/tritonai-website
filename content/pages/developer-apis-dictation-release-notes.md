@@ -27,6 +27,16 @@ bannerMode: abstract
 </section>
 
 <!-- DICTATION_RELEASES -->
+<section class="hub-section legal-text legal-text-body" aria-labelledby="dictation-0-3-26">
+<p class="home-kicker">Version 0.3.26 · December 13, 2026</p>
+<h2 id="dictation-0-3-26">Voice editing is paused</h2>
+<ul>
+<li>We removed the shortcut for editing highlighted text while we test response times and reliability. This also turns off voice editing if you enabled it before.</li>
+<li>To dictate in another app, click where you want to type and leave the text unselected. Use your usual dictation shortcut or choose Dictate here to review the text in Dictation.</li>
+<li>Choose your spoken language in Settings under Speech.</li>
+</ul>
+</section>
+
 <section class="hub-section legal-text legal-text-body" aria-labelledby="dictation-0-3-25">
 <p class="home-kicker">Version 0.3.25 · December 13, 2026</p>
 <h2 id="dictation-0-3-25">Edit selected text without leaving your app</h2>

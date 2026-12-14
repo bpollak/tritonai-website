@@ -31,7 +31,7 @@
       <div>
         <p class="pilot">UC San Diego <span>·</span> Desktop pilot</p>
         <h1 id="hero-title">Write with<br>your <span>voice.</span></h1>
-        <p class="intro-text">Speak to draft an email, reply in chat or edit a sentence. TritonAI Dictation puts your words where you’re typing on Mac or Windows.</p>
+        <p class="intro-text">Click where you want to write, hold a key and speak. Your words appear at your cursor in emails, chats and documents on Mac and Windows.</p>
         <div class="actions">
           <a class="action gold" href="#setup">Get Dictation <span aria-hidden="true">↓</span></a>
           <button type="button" class="action play" id="play" hidden>
@@ -63,7 +63,7 @@
     <div class="wrap">
       <div class="row">
         <div><p class="kicker">How it works</p><h2 id="how-title">From speech to text</h2></div>
-        <div class="switch" role="group" aria-label="Show default shortcuts for" hidden>
+        <div class="switch" role="group" aria-label="Show the default shortcut for" hidden>
           <button type="button" aria-pressed="true" data-os="mac">Mac</button>
           <button type="button" aria-pressed="false" data-os="win">Windows</button>
         </div>
@@ -81,8 +81,8 @@
         </li>
         <li>
           <svg viewBox="0 0 36 36" aria-hidden="true"><path d="M25 5H7a3 3 0 0 0-3 3v20a3 3 0 0 0 3 3h18a3 3 0 0 0 3-3v-7M11 17l6 6L33 7"/></svg>
-          <h3>Review your words</h3>
-          <p>To record in the Dictation window, choose <strong>Dictate here</strong>. Check the text before you send it. If the text doesn’t appear, open Dictation to review and copy it.</p>
+          <h3>Your words appear at your cursor</h3>
+          <p>Read your text in the app you’re using. You decide when to send it. To practice in the Dictation window, choose <strong>Dictate here</strong>.</p>
         </li>
       </ol>
     </div>
@@ -92,23 +92,22 @@
     <div class="wrap split">
       <div>
         <p class="kicker">Examples</p>
-        <h2 id="example-title">Edit a draft by voice</h2>
-        <p>Turn on <strong>Voice editing</strong> in <strong>Settings → Speech &amp; editing</strong>. Select text in a supported app, tap <span data-key="edit"><kbd>Right Command</kbd> on Mac or <kbd>F9</kbd> on Windows</span>, say what to change and tap again.</p>
-        <p>Stay in your app. Dictation replaces the selected words there. To undo, press <strong>Command + Z</strong> on Mac or <strong>Ctrl + Z</strong> on Windows if your editor supports Undo. To check each edit first, turn on <strong>Review before replacing</strong>.</p>
+        <h2 id="example-title">Dictate in three languages</h2>
+        <p>Choose English, Spanish or French in <strong>Settings → Speech</strong>. Select <strong>Save settings</strong>, then speak in that language.</p>
+        <p>Try the examples here to see how a message looks in each language. Dictation writes what you say in the language you speak.</p>
         <a class="more" href="/use-cases/tritonai-dictation.html">Read the Dictation guide <span aria-hidden="true">→</span></a>
       </div>
       <div class="edit">
-        <p class="label">Selected text</p>
-        <p><mark>Would it be possible for you to send me the slides before our meeting on Friday?</mark></p>
-        <div role="group" aria-label="Try a sample editing request" class="requests" hidden>
-          <button type="button" aria-pressed="true">Make it shorter</button>
+        <p class="label">Sample email</p>
+        <p>Ask a colleague for the slides before Friday’s meeting.</p>
+        <div role="group" aria-label="Choose a sample language" class="requests" hidden>
+          <button type="button" aria-pressed="true">English</button>
           <button type="button" aria-pressed="false" hidden>Spanish</button>
           <button type="button" aria-pressed="false" hidden>French</button>
         </div>
-        <noscript><p>Say “Make it shorter.”</p></noscript>
         <div class="result" aria-live="polite" aria-atomic="true">
-          <p class="label">Sample suggestion</p>
-          <p id="suggestion">Please send me the slides before Friday’s meeting.</p>
+          <p class="label">At your cursor</p>
+          <p id="suggestion">Could you send me the slides before our meeting on Friday?</p>
         </div>
       </div>
     </div>
@@ -142,19 +141,19 @@
       </div>
       <div>
         <details><summary>Where can I use Dictation?</summary>
-          <p>Use it in editable fields in apps such as email, chat and word processors. Some editors block insertion. Check the field before you use <strong>Copy text</strong> to avoid a duplicate. Voice editing needs an app that lets Dictation read and replace your selection.</p>
+          <p>Use it in email, chat, documents and other editable fields. Click where you want your words to appear and leave the text unselected. Dictation skips password fields and read-only fields. Some editors block insertion.</p>
         </details>
         <details><summary>How do I type into another app?</summary>
           <p>In Dictation settings, turn on <strong>Insert at the cursor in other apps</strong>. On a Mac, allow Accessibility access when prompted. Choose <strong>Hide to menu bar</strong> on Mac or <strong>Hide to system tray</strong> on Windows. Click a text field and hold your dictation key while you speak.</p>
         </details>
-        <details><summary>Can I change the shortcuts?</summary>
-          <p>Yes. Open <strong>Settings → Dictation</strong> to change the key for speaking. For edits, choose <strong>Settings → Speech &amp; editing → Editing key</strong>. Pick different keys and save your settings.</p>
+        <details><summary>Can I change the shortcut?</summary>
+          <p>Yes. Open <strong>Settings → Dictation</strong>, choose a key and select <strong>Save settings</strong>.</p>
         </details>
         <details><summary>Which languages can I speak?</summary>
-          <p>Choose English, Spanish or French in <strong>Speech &amp; editing</strong>. Spanish and French keep your words as spoken. English cleanup and vocabulary settings stay saved until you switch back.</p>
+          <p>Choose English, Spanish or French in <strong>Settings → Speech</strong>. Spanish and French keep your words as spoken. English cleanup and vocabulary settings stay saved until you switch back.</p>
         </details>
         <details><summary>What happens to my recording?</summary>
-          <p>The app sends your recording through the TritonAI Gateway to a UC-hosted speech model. Voice editing also sends your selected text and request. Dictation keeps no transcript history. Only dictate your own speech and use information your Gateway approval covers. Read the <a href="/developer-apis/dictation-privacy.html">Privacy Statement</a>.</p>
+          <p>The app sends your recording through the TritonAI Gateway to a UC-hosted speech model. Dictation keeps no transcript history. Only dictate your own speech and use information your Gateway approval covers. Read the <a href="/developer-apis/dictation-privacy.html">Privacy Statement</a>.</p>
         </details>
         <details><summary>How do I update the app?</summary>
           <p>Choose <strong>Settings → About &amp; updates → Check for updates</strong>. If an update is available, choose <strong>Download and Install</strong>. See the <a href="/developer-apis/dictation-release-notes.html">release notes</a> for recent changes.</p>

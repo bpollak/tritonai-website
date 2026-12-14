@@ -27,13 +27,13 @@ bannerMode: abstract
 <a href="#dictation-data-heading">Data limits</a>
 <a href="#dictation-choices-heading">Your choices</a>
 </nav>
-<p class="hub-lede">TritonAI Dictation turns your speech into text. It sends your recording to the TritonAI Gateway for transcription. Optional voice editing also sends the text you select and your editing request. The app keeps no transcript history.</p>
+<p class="hub-lede">TritonAI Dictation turns your speech into text. It sends your recording to the TritonAI Gateway for transcription. The app keeps no transcript history.</p>
 <p>This statement describes how the pilot app works today. It will be updated when the app changes. See the <a href="/developer-apis/dictation-terms.html">Terms of Use</a> for the conditions of the pilot.</p>
 </div>
 <div class="col-md-4">
 <aside class="hub-note-card">
 <strong>In short</strong>
-<span>No transcript history. No analytics or advertising. Voice editing is off by default. If you use it, the Gateway receives the selected passage and your request.</span>
+<span>No transcript history. No analytics or advertising. Version 0.3.26 skips highlighted text.</span>
 </aside>
 </div>
 </div>
@@ -51,14 +51,14 @@ bannerMode: abstract
 <article class="panel panel-default hub-action-card">
 <span class="glyphicon glyphicon-volume-up" aria-hidden="true"></span>
 <h3>Your recording</h3>
-<p>When you stop a dictation or voice editing request, the app sends the audio clip to a UC-hosted speech-to-text model through the Gateway. The request includes your chosen speech language. The recording limit is one minute. In Settings, you can choose to record for up to five minutes. If you reach either limit, the app asks you to confirm before sending the clip. Canceling before you stop sends no audio. Canceling after you stop cannot recall a clip that was already sent.</p>
+<p>When you finish dictating, the app sends the audio clip to a UC-hosted speech-to-text model through the Gateway. The request includes your chosen speech language. The recording limit is one minute. In Settings, you can choose to record for up to five minutes. If you reach either limit, the app asks you to confirm before sending the clip. Canceling before you stop sends no audio. Canceling after you stop cannot recall a clip that was already sent.</p>
 </article>
 </div>
 <div class="col-md-4">
 <article class="panel panel-default hub-action-card">
 <span class="glyphicon glyphicon-pencil" aria-hidden="true"></span>
 <h3>The transcript, for cleanup</h3>
-<p>In English, AI cleanup is on by default for Dictate here. The keyboard shortcut skips it by default. When cleanup is on, Dictation may send plain, unpunctuated text to a second UC-hosted model to decide whether to capitalize the first letter and add a period. Dictation skips this request if the text contains punctuation or numbers. Turning off AI cleanup skips this step. Voice editing is a separate choice.</p>
+<p>In English, AI cleanup is on by default for Dictate here. The keyboard shortcut skips it by default. When cleanup is on, Dictation may send plain, unpunctuated text to a second UC-hosted model to decide whether to capitalize the first letter and add a period. Dictation skips this request if the text contains punctuation or numbers. Turning off AI cleanup skips this step.</p>
 </article>
 </div>
 <div class="col-md-4">
@@ -69,9 +69,9 @@ bannerMode: abstract
 </article>
 </div>
 </div>
-<h3>Voice editing</h3>
-<p>Voice editing is off by default. If you turn it on, using your editing key in another app reads the passage you selected in an editable field and starts recording your request. Tap the same key again to stop. You can change that key in Speech &amp; editing. Dictation sends the recording to the speech model, then sends your selected passage and transcribed request to a second UC-hosted model through the Gateway. This happens even when AI cleanup is off.</p>
-<p>By default, Dictation replaces the selected text in the original app after it checks that the field and selection still match. Use that app’s Undo command to restore the original if the editor supports it. Turn on <strong>Review before replacing</strong> in Settings under Speech &amp; editing to check each edit first. Choosing Try again records another instruction and sends the selection again when you stop. Cancel discards the review but cannot recall a request already sent. Dictation clears the selection and edit from its working memory after a successful replacement. It holds a pending review or an edit it could not confirm for up to two minutes. It saves no edit history. Use only information your Gateway approval covers.</p>
+<h3>Earlier versions with voice editing</h3>
+<p>Version 0.3.26 removes voice editing, even if you had it turned on. It does not send highlighted text to the Gateway for editing.</p>
+<p>In versions 0.3.22 through 0.3.25, voice editing was optional. Using the editing shortcut read your selection and recorded your request. Finishing the recording sent the audio to the speech model, then sent the selected text and transcribed request to a second UC-hosted model through the Gateway, even with AI cleanup off. A retry sent the selection again. Canceling could not recall a request already sent. Pending edits stayed in memory for up to two minutes. Update to remove this feature.</p>
 <p>Before it sends anything, the app checks its connection and the UC-hosted routes: when it starts, when you connect, and each time you begin recording. These checks carry your Gateway key but no audio or text. One of them reads the Gateway's public model list without a key. Requests that carry your recording or transcript include your key so the Gateway can check your access.</p>
 <p>Requests use encrypted HTTPS. Redirects and automatic fallback to other models are turned off. If the app cannot verify the UC-hosted speech route, it does not send your recording. If it cannot verify the cleanup route, it keeps the original transcript and skips cleanup.</p>
 <h3 id="dictation-gateway-heading">After the Gateway receives a request</h3>
@@ -108,21 +108,21 @@ bannerMode: abstract
 <article class="panel panel-default hub-action-card">
 <span class="glyphicon glyphicon-record" aria-hidden="true"></span>
 <h3>Microphone</h3>
-<p>Used only while you dictate, record an editing request or run a microphone check. The app follows your system's default input and does not listen at other times.</p>
+<p>Used only while you dictate or run a microphone check. The app follows your system's default input and does not listen at other times.</p>
 </article>
 </div>
 <div class="col-sm-6 col-md-3">
 <article class="panel panel-default hub-action-card">
 <span class="glyphicon glyphicon-edit" aria-hidden="true"></span>
 <h3>Text fields</h3>
-<p>Insertion at the cursor is on by default. On a Mac it works only after you allow Accessibility access. When it is on, the app uses macOS Accessibility or Windows UI Automation to find the field you are in, check that it can be edited, and insert your text. Ordinary dictation checks the cursor position and whether text is selected. Only the voice editing shortcut reads the selected text. Before replacing it, Dictation checks the field and selection again. It skips password and read-only fields.</p>
+<p>Insertion at the cursor is on by default. On a Mac it works only after you allow Accessibility access. When it is on, the app uses macOS Accessibility or Windows UI Automation to find the field you are in, check that it can be edited, and insert your text. Dictation checks the cursor position and skips highlighted text, password fields and read-only fields.</p>
 </article>
 </div>
 <div class="col-sm-6 col-md-3">
 <article class="panel panel-default hub-action-card">
 <span class="glyphicon glyphicon-hand-up" aria-hidden="true"></span>
 <h3>Keyboard shortcut</h3>
-<p>The app watches for your dictation shortcut, the optional voice editing shortcut and, while you dictate from another app, for Escape so you can cancel. On a Mac it also checks which modifier keys (Option, Command, Control, Shift, Fn) are held and counts key presses, so it can cancel when you start typing. On Windows it checks whether a modifier key or mouse button is held, and when the last keyboard or mouse input happened, to avoid inserting into the wrong place. It does not see or record which other keys you type. The one exception is the key you press in Settings when you choose a new shortcut.</p>
+<p>The app watches for your dictation shortcut and, while you dictate from another app, for Escape so you can cancel. On a Mac it also checks which modifier keys (Option, Command, Control, Shift, Fn) are held and counts key presses, so it can cancel when you start typing. On Windows it checks whether a modifier key or mouse button is held, and when the last keyboard or mouse input happened, to avoid inserting into the wrong place. It does not see or record which other keys you type. The one exception is the key you press in Settings when you choose a new shortcut.</p>
 </article>
 </div>
 <div class="col-sm-6 col-md-3">
@@ -167,7 +167,7 @@ bannerMode: abstract
 <ul>
 <li>Press Escape to cancel a recording before any audio is sent.</li>
 <li>Choose Clear to remove a transcript from the app right away.</li>
-<li>Turn off AI cleanup to skip the cleanup request. To stop sharing selected text, open Settings, choose Speech &amp; editing, turn off Voice editing and choose Save settings.</li>
+<li>Turn off AI cleanup to skip the cleanup request. If you use an earlier version with voice editing, turn it off under Speech &amp; editing or update Dictation.</li>
 <li>To delete a saved spelling, open Vocabulary, choose Remove next to the phrase, then choose Save settings.</li>
 <li>To remove a custom format, open Settings, choose App formatting, select the app, choose Use writing style and select Save settings.</li>
 <li>To remove the startup entry, open Settings, choose Setup &amp; diagnostics, turn off Launch at login and select Save settings. Do this before removing the app.</li>

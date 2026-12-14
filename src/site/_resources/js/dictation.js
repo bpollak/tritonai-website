@@ -76,13 +76,9 @@
   function changePlatform(button) {
     select(platforms, button);
     const mac = button.dataset.os === "mac";
-    for (const [type, key] of Object.entries(mac
-      ? {talk:"Right Option", edit:"Right Command"}
-      : {talk:"F8", edit:"F9"})) {
-      const keycap = document.createElement("kbd");
-      keycap.textContent = key;
-      document.querySelector('[data-key="' + type + '"]').replaceChildren(keycap, mac ? " on Mac" : " on Windows");
-    }
+    const keycap = document.createElement("kbd");
+    keycap.textContent = mac ? "Right Option" : "F8";
+    document.querySelector('[data-key="talk"]').replaceChildren(keycap, mac ? " on Mac" : " on Windows");
   }
   for (const button of platforms.querySelectorAll("button")) {
     button.addEventListener("click", () => changePlatform(button));
