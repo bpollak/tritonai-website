@@ -1,2 +1,2 @@
-Mirrored from https://github.com/bpollak/harness-chat at d46c8ec.
+Mirrored from https://github.com/bpollak/harness-chat at 46c0ce8.
 Do not edit here. Edit the source and run: npm run sync:harness-chat
