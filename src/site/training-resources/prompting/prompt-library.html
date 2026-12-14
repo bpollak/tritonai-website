@@ -333,6 +333,106 @@
         
     
 
+<h2>TritonAI Harness Workflows</h2>
+<p>These workflows run in TritonAI Harness. Each one combines step-by-step prompts with files and scheduled automations, so you set up once and the Harness keeps working.</p>
+                                            <div class="drawer-wrapper">
+                    <div class="drawer dark-theme">
+                                                                <h2>
+            <a href="#">TritonAI Harness Email Assistant</a>
+        </h2>
+                <div>
+            <p><strong>Purpose</strong></p>
+<p>You give it four prompts. The Harness keeps two files and two Automations. You get drafts.</p>
+<p><strong>How it works</strong></p>
+<ul>
+<li>You set up the prompts once, in a Harness project folder.</li>
+<li>The Harness keeps voice-guide.md for tone, greetings, and rules, and context.md for people, projects, and commitments.</li>
+<li>Two Automations run on a schedule: weekday morning drafts and a Friday context refresh.</li>
+<li>You review and send every draft. Nothing sends itself.</li>
+</ul>
+<p><strong>Before you start</strong></p>
+<p>You need a Harness project folder with access to your Outlook email and calendar.</p>
+<p><strong>Prompt 1: Learn my voice</strong></p>
+<p>Run once, in a new chat in your project folder.</p>
+<blockquote id="harness-email-prompt-1">
+<p>I want you to learn how I write emails so you can draft replies that sound like me.</p>
+<p>Go to my Outlook Sent Items and read my 50 most recent emails. Skip one-line replies, forwards, and meeting responses, and ignore any quoted text below my reply.</p>
+<p>Then create a file called voice-guide.md in this folder with these sections:</p>
+<ul>
+<li>My overall tone</li>
+<li>How I open and close emails (greetings and sign-offs)</li>
+<li>How long my emails usually are and how I structure them</li>
+<li>Words and phrases I use often</li>
+<li>Things I never do</li>
+<li>How my tone changes depending on who I&#8217;m writing to (leadership, my team, peers, people outside UC San Diego)</li>
+<li>Rules: leave this section with a few starter rules I can edit, such as &#8220;Never draft replies about personnel or HR matters&#8221;</li>
+</ul>
+<p>Describe patterns. Don&#8217;t copy my emails into the file. When you&#8217;re done, show me the guide and ask me 2 or 3 questions to check you got it right.</p>
+</blockquote>
+<p><button type="button" class="btn btn-default btn-sm copy-prompt" data-copy-target="harness-email-prompt-1" aria-live="polite">Copy prompt</button></p>
+<p><strong>Prompt 2: Learn my work</strong></p>
+<p>Run once, in the same project folder.</p>
+<blockquote id="harness-email-prompt-2">
+<p>Now I want you to learn who I work with and what I&#8217;m working on.</p>
+<p>Look at my Outlook email from the last 60 days and my calendar for the next 30 days. Create a file called context.md in this folder with these sections:</p>
+<ul>
+<li>About me: my role and what I&#8217;m responsible for</li>
+<li>Key people: name, their role, how I work with them, and how I address them</li>
+<li>Active projects: what each is and where it stands</li>
+<li>Open commitments: what I&#8217;ve promised others and by when, and what others owe me</li>
+<li>Recurring meetings</li>
+</ul>
+<p>If I&#8217;ve attached my job description, resume, or bio, use it for the About me section.</p>
+<p>Keep it short enough to scan in two minutes. When you&#8217;re done, show me the file and point out anything you weren&#8217;t sure about.</p>
+</blockquote>
+<p><button type="button" class="btn btn-default btn-sm copy-prompt" data-copy-target="harness-email-prompt-2" aria-live="polite">Copy prompt</button></p>
+<p>Optional: point the Harness to a folder of meeting notes or transcripts for more context.</p>
+<p><strong>Prompt 3: Draft my replies</strong></p>
+<p>Creates an Automation that runs weekdays at 8:30am. The text after the divider is what the Automation runs each time. You can change the time to fit your schedule.</p>
+<blockquote id="harness-email-prompt-3">
+<p>Set up an Automation in this folder that runs every weekday at 8:30am, using the instructions below. Don&#8217;t run it now. Just create it and confirm the schedule.</p>
+<hr>
+<p>Every weekday morning, check my Outlook inbox for emails received since your last run (on Mondays, include the weekend).</p>
+<p>Before you start, read voice-guide.md and context.md in this folder.</p>
+<p>For each email that needs a reply from me:</p>
+<ul>
+<li>Draft a reply in my voice and save it as a reply in my Outlook Drafts folder</li>
+<li>If you need a fact you don&#8217;t have, put it in [brackets] instead of guessing</li>
+<li>Never send anything. I review and send everything myself</li>
+</ul>
+<p>Don&#8217;t draft replies for:</p>
+<ul>
+<li>Newsletters, automated messages, or emails where I&#8217;m only cc&#8217;d</li>
+<li>Anything covered by the Rules section of my voice guide</li>
+</ul>
+<p>Then give me a short summary with four lists:</p>
+<ol>
+<li>Drafts ready for my review</li>
+<li>Emails that need a decision from me before anyone can reply</li>
+<li>FYI only, no reply needed</li>
+<li>Commitments from context.md that are due this week</li>
+</ol>
+</blockquote>
+<p><button type="button" class="btn btn-default btn-sm copy-prompt" data-copy-target="harness-email-prompt-3" aria-live="polite">Copy prompt</button></p>
+<p><strong>Prompt 4: Keep it current</strong></p>
+<p>Creates an Automation that runs Fridays at 3:00pm. The text after the divider is what the Automation runs each time. You can change the time to fit your schedule.</p>
+<blockquote id="harness-email-prompt-4">
+<p>Set up an Automation in this folder that runs every Friday at 3:00pm, using the instructions below. Don&#8217;t run it now. Just create it and confirm the schedule.</p>
+<hr>
+<p>Every Friday afternoon, update context.md in this folder.</p>
+<p>Look at my Outlook email from the past 7 days and my calendar for the next 14 days.</p>
+<ul>
+<li>Add new people, projects, and commitments</li>
+<li>Mark commitments as done if my email shows they were completed</li>
+<li>Remove projects that have had no activity in 30 days</li>
+</ul>
+<p>Don&#8217;t change voice-guide.md.</p>
+<p>At the top of context.md, add a short &#8220;Last updated&#8221; note listing what changed.</p>
+</blockquote>
+<p><button type="button" class="btn btn-default btn-sm copy-prompt" data-copy-target="harness-email-prompt-4" aria-live="polite">Copy prompt</button></p>
+        </div>
+                                                </div>
+                </div>
                             <h2>Informational Prompts</h2>
 <p>These prompts help you analyze, explain, structure, or extract information in a clear, accurate format. Use them when you want TritonGPT to retrieve, classify, or transform information, not invent new content.</p>
                                             <div class="drawer-wrapper">
@@ -611,106 +711,6 @@
                                                 </div>
                 </div>
 
-<h2>TritonAI Harness Workflows</h2>
-<p>These workflows run in TritonAI Harness. Each one combines step-by-step prompts with files and scheduled automations, so you set up once and the Harness keeps working.</p>
-                                            <div class="drawer-wrapper">
-                    <div class="drawer dark-theme">
-                                                                <h2>
-            <a href="#">TritonAI Harness Email Assistant</a>
-        </h2>
-                <div>
-            <p><strong>Purpose</strong></p>
-<p>You give it four prompts. The Harness keeps two files and two Automations. You get drafts.</p>
-<p><strong>How it works</strong></p>
-<ul>
-<li>You set up the prompts once, in a Harness project folder.</li>
-<li>The Harness keeps voice-guide.md for tone, greetings, and rules, and context.md for people, projects, and commitments.</li>
-<li>Two Automations run on a schedule: weekday morning drafts and a Friday context refresh.</li>
-<li>You review and send every draft. Nothing sends itself.</li>
-</ul>
-<p><strong>Before you start</strong></p>
-<p>You need a Harness project folder with access to your Outlook email and calendar.</p>
-<p><strong>Prompt 1: Learn my voice</strong></p>
-<p>Run once, in a new chat in your project folder.</p>
-<blockquote id="harness-email-prompt-1">
-<p>I want you to learn how I write emails so you can draft replies that sound like me.</p>
-<p>Go to my Outlook Sent Items and read my 50 most recent emails. Skip one-line replies, forwards, and meeting responses, and ignore any quoted text below my reply.</p>
-<p>Then create a file called voice-guide.md in this folder with these sections:</p>
-<ul>
-<li>My overall tone</li>
-<li>How I open and close emails (greetings and sign-offs)</li>
-<li>How long my emails usually are and how I structure them</li>
-<li>Words and phrases I use often</li>
-<li>Things I never do</li>
-<li>How my tone changes depending on who I&#8217;m writing to (leadership, my team, peers, people outside UC San Diego)</li>
-<li>Rules: leave this section with a few starter rules I can edit, such as &#8220;Never draft replies about personnel or HR matters&#8221;</li>
-</ul>
-<p>Describe patterns. Don&#8217;t copy my emails into the file. When you&#8217;re done, show me the guide and ask me 2 or 3 questions to check you got it right.</p>
-</blockquote>
-<p><button type="button" class="btn btn-default btn-sm copy-prompt" data-copy-target="harness-email-prompt-1" aria-live="polite">Copy prompt</button></p>
-<p><strong>Prompt 2: Learn my work</strong></p>
-<p>Run once, in the same project folder.</p>
-<blockquote id="harness-email-prompt-2">
-<p>Now I want you to learn who I work with and what I&#8217;m working on.</p>
-<p>Look at my Outlook email from the last 60 days and my calendar for the next 30 days. Create a file called context.md in this folder with these sections:</p>
-<ul>
-<li>About me: my role and what I&#8217;m responsible for</li>
-<li>Key people: name, their role, how I work with them, and how I address them</li>
-<li>Active projects: what each is and where it stands</li>
-<li>Open commitments: what I&#8217;ve promised others and by when, and what others owe me</li>
-<li>Recurring meetings</li>
-</ul>
-<p>If I&#8217;ve attached my job description, resume, or bio, use it for the About me section.</p>
-<p>Keep it short enough to scan in two minutes. When you&#8217;re done, show me the file and point out anything you weren&#8217;t sure about.</p>
-</blockquote>
-<p><button type="button" class="btn btn-default btn-sm copy-prompt" data-copy-target="harness-email-prompt-2" aria-live="polite">Copy prompt</button></p>
-<p>Optional: point the Harness to a folder of meeting notes or transcripts for more context.</p>
-<p><strong>Prompt 3: Draft my replies</strong></p>
-<p>Creates an Automation that runs weekdays at 8:30am. The text after the divider is what the Automation runs each time. You can change the time to fit your schedule.</p>
-<blockquote id="harness-email-prompt-3">
-<p>Set up an Automation in this folder that runs every weekday at 8:30am, using the instructions below. Don&#8217;t run it now. Just create it and confirm the schedule.</p>
-<hr>
-<p>Every weekday morning, check my Outlook inbox for emails received since your last run (on Mondays, include the weekend).</p>
-<p>Before you start, read voice-guide.md and context.md in this folder.</p>
-<p>For each email that needs a reply from me:</p>
-<ul>
-<li>Draft a reply in my voice and save it as a reply in my Outlook Drafts folder</li>
-<li>If you need a fact you don&#8217;t have, put it in [brackets] instead of guessing</li>
-<li>Never send anything. I review and send everything myself</li>
-</ul>
-<p>Don&#8217;t draft replies for:</p>
-<ul>
-<li>Newsletters, automated messages, or emails where I&#8217;m only cc&#8217;d</li>
-<li>Anything covered by the Rules section of my voice guide</li>
-</ul>
-<p>Then give me a short summary with four lists:</p>
-<ol>
-<li>Drafts ready for my review</li>
-<li>Emails that need a decision from me before anyone can reply</li>
-<li>FYI only, no reply needed</li>
-<li>Commitments from context.md that are due this week</li>
-</ol>
-</blockquote>
-<p><button type="button" class="btn btn-default btn-sm copy-prompt" data-copy-target="harness-email-prompt-3" aria-live="polite">Copy prompt</button></p>
-<p><strong>Prompt 4: Keep it current</strong></p>
-<p>Creates an Automation that runs Fridays at 3:00pm. The text after the divider is what the Automation runs each time. You can change the time to fit your schedule.</p>
-<blockquote id="harness-email-prompt-4">
-<p>Set up an Automation in this folder that runs every Friday at 3:00pm, using the instructions below. Don&#8217;t run it now. Just create it and confirm the schedule.</p>
-<hr>
-<p>Every Friday afternoon, update context.md in this folder.</p>
-<p>Look at my Outlook email from the past 7 days and my calendar for the next 14 days.</p>
-<ul>
-<li>Add new people, projects, and commitments</li>
-<li>Mark commitments as done if my email shows they were completed</li>
-<li>Remove projects that have had no activity in 30 days</li>
-</ul>
-<p>Don&#8217;t change voice-guide.md.</p>
-<p>At the top of context.md, add a short &#8220;Last updated&#8221; note listing what changed.</p>
-</blockquote>
-<p><button type="button" class="btn btn-default btn-sm copy-prompt" data-copy-target="harness-email-prompt-4" aria-live="polite">Copy prompt</button></p>
-        </div>
-                                                </div>
-                </div>
 
                                         
 
