@@ -20,7 +20,7 @@ relatedSlides: []
       <h3>AI Town Hall</h3>
       <p>Campus staff demonstrate how they use AI in everyday work and share steps you can try.</p>
       <p><a class="btn btn-primary" href="https://ucsd.zoom.us/webinar/register/WN_Xm4nPvW1R2KB1iUm4GTonQ#/registration">Register for AI Town Hall</a></p>
-      <p><a class="btn btn-primary" href="https://mediaspace.ucsd.edu/media/Campus+AI+Town+Hall+-+December+12%2C+2026/1_cvdgol0t">Watch the Campus AI Town Hall recording</a></p>
+      <p><a class="btn btn-primary" href="https://mediaspace.ucsd.edu/media/Campus+AI+Town+Hall+-+December+12%2C+2026/1_cvdgol0t">Watch the Dec. 14 AI Town Hall recording</a></p>
     </div>
   </article>
   <article class="panel panel-default event-archive-card" data-event-until="2027-01-19T16:00:00-08:00">
@@ -57,7 +57,7 @@ relatedSlides: []
       <p class="event-date">Nov. 12, 2026</p>
       <h3>Campus AI Town Hall</h3>
       <p>A campus conversation on where AI stands and where UC San Diego is headed with it. The session covered how the AI industry got to this point, what supported tools such as TritonGPT and TritonAI Harness do today, and what comes next.</p>
-      <p><a class="btn btn-primary" href="https://mediaspace.ucsd.edu/media/Campus+AI+Town+Hall+-+November+12%2C+2026/1_3tieaopp">Watch the Campus AI Town Hall recording</a></p>
+      <p><a class="btn btn-primary" href="https://mediaspace.ucsd.edu/media/Campus+AI+Town+Hall+-+November+12%2C+2026/1_3tieaopp">Watch the Nov. 12 Campus AI Town Hall recording</a></p>
     </div>
   </article>
   <article class="panel panel-default event-archive-card">
