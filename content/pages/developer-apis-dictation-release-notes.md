@@ -27,6 +27,15 @@ bannerMode: abstract
 </section>
 
 <!-- DICTATION_RELEASES -->
+<section class="hub-section legal-text legal-text-body" aria-labelledby="dictation-0-3-31">
+<p class="home-kicker">Version 0.3.31 · December 15, 2026</p>
+<h2 id="dictation-0-3-31">Microphone startup and text delivery</h2>
+<ul>
+<li>On Mac, Dictation gets ready for your next Bluetooth recording without keeping the headset microphone on.</li>
+<li>For longer recordings, Dictation can reuse its connection to TritonAI when it checks where to send your audio.</li>
+</ul>
+</section>
+
 <section class="hub-section legal-text legal-text-body" aria-labelledby="dictation-0-3-30">
 <p class="home-kicker">Version 0.3.30 · December 15, 2026</p>
 <h2 id="dictation-0-3-30">Automatic Instant Start</h2>
