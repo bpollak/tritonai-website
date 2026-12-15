@@ -3,7 +3,7 @@ title: TritonAI Dictation Release Notes
 path: /developer-apis/dictation-release-notes.html
 description: See what changed in TritonAI Dictation for Mac and Windows and learn how to update the pilot app.
 eyebrow: Build with TritonAI
-lastReviewed: 2026-12-14
+lastReviewed: 2026-12-15
 audiences: [staff, faculty, researchers]
 owner: TritonAI
 source: https://github.com/bpollak/tritonai-dictation/releases
@@ -27,6 +27,17 @@ bannerMode: abstract
 </section>
 
 <!-- DICTATION_RELEASES -->
+<section class="hub-section legal-text legal-text-body" aria-labelledby="dictation-0-3-30">
+<p class="home-kicker">Version 0.3.30 · December 15, 2026</p>
+<h2 id="dictation-0-3-30">Automatic Instant Start</h2>
+<ul>
+<li>Your mic can stay on for up to 15 minutes after you start dictating or open the connected Mac app with mic access. Dictation discards idle audio. Choose Mic on to pause Instant Start until you quit.</li>
+<li>On Mac, Dictation can briefly hold audio in memory while it checks your dictation shortcut. If the shortcut starts a recording, those first sounds are included. Otherwise, Dictation discards them.</li>
+<li>Hold your shortcut and start speaking as soon as the timer appears. Dictation waits for audio from your microphone before showing the timer.</li>
+<li>Dictation remembers the microphone you choose on this computer. If it’s missing, reconnect it or choose another one. Select System default to clear your choice.</li>
+</ul>
+</section>
+
 <section class="hub-section legal-text legal-text-body" aria-labelledby="dictation-0-3-28">
 <p class="home-kicker">Version 0.3.28 · December 14, 2026</p>
 <h2 id="dictation-0-3-28">Faster startup on Mac</h2>

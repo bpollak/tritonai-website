@@ -5,9 +5,9 @@ summary: Hold a key, speak, and your words appear at the cursor on a Mac or Wind
 buildPath: TritonAI program pilot
 status: Pilot
 owner: TritonAI program
-lastReviewed: 2026-12-14
+lastReviewed: 2026-12-15
 audiences: [staff, faculty, researchers]
-source: TritonAI Dictation public pilot release notes and setup instructions, reviewed December 13, 2026
+source: TritonAI Dictation public pilot release notes and setup instructions, reviewed December 15, 2026
 measurementPeriod: Public pilot releases, December 2026
 dataClassification: Public description; the app sends dictated audio and text only to the TritonAI Gateway and requests UC-hosted models with cloud fallback turned off. Use follows the data limits of your Gateway approval.
 canonicalUrl: /use-cases/tritonai-dictation.html
@@ -66,15 +66,15 @@ A lot of everyday writing starts as something you could say out loud: notes afte
 Open **Settings → Setup & diagnostics** and select **Choose a microphone or run checks**.
 
 1. Choose **Check connection** to verify that your Gateway key has access to speech recognition and AI cleanup. If you do not have a saved connection, choose **Connect**.
-2. Choose a microphone or keep the system default. Your choice lasts until you quit. **Check mic** shows the input level for up to ten seconds without saving or sending audio.
+2. Choose a microphone. Dictation remembers it on this computer. If it’s missing, reconnect it or choose another one. Select **System default** to clear your choice. **Check mic** shows the input level for up to ten seconds without saving or sending audio.
 3. Try the shortcut shown in the window. Look for **Detected**. The shortcut will not record while Setup is open.
 4. To try a sample sentence, choose **Test insertion**. Click in a blank text field in another app and use your shortcut within 30 seconds. Check the field, then choose **Done** in Dictation.
 
 **How to dictate**
 
 1. Click in a text field in the application where you are working.
-2. Hold the shortcut. It is Right Option on a Mac and F8 on Windows unless you change it. On a Mac, **Starting** means the microphone is getting ready. Keep holding the key.
-3. When the timer appears, start speaking. Release the key when you finish. Your words appear at your cursor.
+2. Hold the shortcut. It is Right Option on a Mac and F8 on Windows unless you change it. Keep holding it while the microphone gets ready.
+3. When the timer appears, your microphone is ready. Start speaking. Release the key when you finish. Your words appear at your cursor.
 
 Allow microphone access when prompted. To insert text in another app, turn on **Insert at the cursor in other apps** in Settings. On a Mac, allow Dictation in **System Settings → Privacy & Security → Accessibility**. Setup includes links to the permission settings.
 
@@ -82,13 +82,23 @@ To change the shortcut shown below **Dictate here**, open **Settings → Dictati
 
 Review your words where you typed them. Dictation never sends the message for you. It skips password fields, read-only fields and highlighted text. If the app cannot confirm insertion, it keeps your transcript for review for up to two minutes. Choose **Dictate here** to record in the Dictation window.
 
+**Why the microphone light stays on**
+
+Instant Start keeps your microphone ready so you can start speaking sooner. When you start dictating, the mic can stay on for up to 15 minutes, even while you use other apps. On a Mac, opening Dictation can also turn on the mic if you’re connected and have already allowed microphone access. Launch at login leaves the mic off.
+
+On Mac, only built-in and USB microphones stay on between recordings. On Windows, a Bluetooth headset may sound different while the mic is on. Keeping the microphone on can use more battery.
+
+Dictation discards idle audio. On a Mac, if you press a shortcut key like Right Option while the mic is ready, Dictation briefly holds audio in memory as it checks the shortcut. It includes those sounds in your recording if the shortcut starts one. Otherwise, it discards them.
+
+To pause Instant Start, select **Mic on** in the main window or **Pause until quit** in **Settings → Setup & diagnostics**. It stays paused until you quit Dictation. If you’re already recording, choose **Stop** to finish or **Cancel** to discard it.
+
 **Choose how Dictation writes**
 
 Open **Settings**. Choose a section on the left, or use the menu at the top if your window is small.
 
 - **Dictation** lets you choose a key and decide whether to hold it down or press it twice. Turn on **Insert at the cursor in other apps** to put text where you are typing.
 - **Speech** lets you choose the language you speak.
-- **Writing style** shows a sample sentence as you change each option. **Remove filler words** drops sounds like “um.” **Remove false starts** changes “we should, we should go” to “we should go.” The preview uses an example on your device and leaves your microphone off.
+- **Writing style** shows a sample sentence as you change each option. **Remove filler words** drops sounds like “um.” **Remove false starts** changes “we should, we should go” to “we should go.” The preview uses an example on your device and doesn’t need microphone access.
 - **App formatting** lets you choose a different writing style for each supported app.
 - **Vocabulary** lets you teach Dictation how to spell names and phrases.
 - **Text shortcuts** lets you save a message and insert it by saying a few words.

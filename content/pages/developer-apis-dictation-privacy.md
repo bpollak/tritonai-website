@@ -3,10 +3,10 @@ title: TritonAI Dictation Privacy Statement
 path: /developer-apis/dictation-privacy.html
 description: What TritonAI Dictation records, what it sends to the TritonAI Gateway, what it keeps on your computer, and the permissions it uses.
 eyebrow: Build with TritonAI
-lastReviewed: 2026-12-13
+lastReviewed: 2026-12-15
 audiences: [staff, faculty, researchers]
 owner: TritonAI
-source: "TritonAI Dictation pilot source code and public setup instructions reviewed December 13, 2026; TritonAI Harness Privacy Statement for Gateway handling"
+source: "TritonAI Dictation pilot source code and public setup instructions reviewed December 15, 2026; TritonAI Harness Privacy Statement for Gateway handling"
 canonicalUrl: /developer-apis/dictation-privacy.html
 relatedSlides: [platform-architecture]
 landingHub: true
@@ -87,7 +87,7 @@ bannerMode: abstract
 <div class="row hub-number-grid hub-number-grid-light">
 <div class="col-sm-6 col-md-3"><article><span>01</span><h3>Recordings</h3><p>Audio is held in memory while you dictate and while it is transcribed. The app does not save recordings to disk. If a clip reaches the recording limit or a send fails, the app holds it for up to 60 seconds while you decide, then discards it. Retry sends the clip again. A microphone check measures the level on your computer and is not kept or sent.</p></article></div>
 <div class="col-sm-6 col-md-3"><article><span>02</span><h3>Transcripts</h3><p>The app keeps no transcript history. A finished result stays in the app for up to two minutes and is cleared when you choose Clear or close the window.</p></article></div>
-<div class="col-sm-6 col-md-3"><article><span>03</span><h3>Settings</h3><p>Dictation saves your preferences and connection choice in its settings folder. Custom spellings, text shortcut names and their messages are saved as plain text on this device. These files contain no recordings, transcript history or microphone names.</p></article></div>
+<div class="col-sm-6 col-md-3"><article><span>03</span><h3>Settings</h3><p>Dictation saves your preferences and connection choice in its settings folder. Custom spellings, text shortcut names and their messages are saved as plain text on this device. If you choose a microphone, Dictation saves its name in plain text on this computer. Select <strong>System default</strong> in the microphone list to clear the saved name. These files contain no recordings or transcript history.</p></article></div>
 <div class="col-sm-6 col-md-3"><article><span>04</span><h3>Gateway key</h3><p>A key you enter is stored in the macOS Keychain or Windows Credential Manager. On a Mac the app can instead read an existing campus key file that only your account can open. On a new Mac installation, if that file exists, Dictation uses it automatically the first time it opens. It does not copy or change that file.</p></article></div>
 </div>
 <p>Dictation organizes AI prompts on this device without sending an extra request. In English it also applies spellings, spoken corrections and text shortcuts on this device. It never sends your vocabulary list, shortcut list or saved messages to the Gateway. Words you speak can still be part of the audio and transcript sent for processing. Avoid saving sensitive information in your vocabulary or text shortcuts.</p>
@@ -108,7 +108,7 @@ bannerMode: abstract
 <article class="panel panel-default hub-action-card">
 <span class="glyphicon glyphicon-record" aria-hidden="true"></span>
 <h3>Microphone</h3>
-<p>Used only while you dictate or run a microphone check. The app follows your system's default input and does not listen at other times.</p>
+<p>Dictation uses your microphone when you dictate or check the sound level. Instant Start can also keep it on between recordings. Dictation uses your system’s default microphone unless you choose one. If your chosen microphone is unavailable, reconnect it or choose another one.</p>
 </article>
 </div>
 <div class="col-sm-6 col-md-3">
@@ -133,6 +133,11 @@ bannerMode: abstract
 </article>
 </div>
 </div>
+<h3>When Instant Start is on</h3>
+<p>Starting with version 0.3.30, Instant Start works automatically. When you start dictating, your microphone can stay on for up to 15 minutes, even while you use other apps. On a Mac, opening Dictation can also turn on the microphone if the app is connected to the Gateway and already has microphone access. Launch at login leaves the microphone off.</p>
+<p>On a Mac, only built-in and USB microphones stay on between recordings. The microphone light may stay on. Dictation checks that the microphone is responding and discards idle audio without saving or sending it.</p>
+<p>On a Mac, if the microphone is ready and you press a shortcut key like Right Option, Dictation briefly holds audio in memory while it checks the shortcut. If the shortcut starts a recording, those first sounds become part of it. Otherwise, Dictation discards them. Only finished recordings go to the TritonAI Gateway.</p>
+<p>To pause Instant Start, select <strong>Mic on</strong> in the main window or <strong>Pause until quit</strong> in <strong>Settings → Setup &amp; diagnostics</strong>. It stays paused until you quit Dictation. If you’re recording when you pause or the 15 minutes end, choose <strong>Stop</strong> to finish or <strong>Cancel</strong> to discard the recording.</p>
 </section>
 
 <section class="hub-section" aria-labelledby="dictation-data-heading">
@@ -181,7 +186,7 @@ bannerMode: abstract
 <aside class="hub-quote-card deletion-quote-card">
 <span class="glyphicon glyphicon-time" aria-hidden="true"></span>
 <h3>Last updated</h3>
-<p>December 13, 2026. This statement changes when the app does. The date here shows the latest revision.</p>
+<p>December 15, 2026. This statement changes when the app does. The date here shows the latest revision.</p>
 </aside>
 </div>
 </div>
