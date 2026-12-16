@@ -27,6 +27,15 @@ bannerMode: abstract
 </section>
 
 <!-- DICTATION_RELEASES -->
+<section class="hub-section legal-text legal-text-body" aria-labelledby="dictation-0-3-34">
+<p class="home-kicker">Version 0.3.34 · December 16, 2026</p>
+<h2 id="dictation-0-3-34">Clearer Mac Login Items label</h2>
+<ul>
+<li>Enabling Launch at login on Mac now links the login item to TritonAI Dictation, so System Settings and background-item notifications show TritonAI Dictation instead of the developer name.</li>
+<li>Toggling Launch at login automatically cleans up the older unassociated Mac login item from earlier versions.</li>
+</ul>
+</section>
+
 <section class="hub-section legal-text legal-text-body" aria-labelledby="dictation-0-3-33">
 <p class="home-kicker">Version 0.3.33 · December 16, 2026</p>
 <h2 id="dictation-0-3-33">Faster Right Option start, longer recordings and cleaner transcripts</h2>
