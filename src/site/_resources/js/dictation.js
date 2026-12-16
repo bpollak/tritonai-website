@@ -95,19 +95,29 @@
       button.setAttribute("aria-pressed", String(button === choice));
     }
   }
-  const platforms = document.querySelector(".switch");
-  platforms.hidden = false;
-  function changePlatform(button) {
-    select(platforms, button);
-    const mac = button.dataset.os === "mac";
+  // Every Mac and Windows switch on the page stays in step. Without
+  // JavaScript the page shows both platforms.
+  const platforms = [...document.querySelectorAll(".switch")];
+  function changePlatform(os) {
+    const mac = os === "mac";
+    for (const group of platforms) select(group, group.querySelector(`[data-os="${os}"]`));
     const keycap = document.createElement("kbd");
     keycap.textContent = mac ? "Right Option" : "F8";
     document.querySelector('[data-key="talk"]').replaceChildren(keycap, mac ? " on Mac" : " on Windows");
+    for (const item of document.querySelectorAll("[data-mac][data-win]")) {
+      item.textContent = mac ? item.dataset.mac : item.dataset.win;
+    }
+    for (const item of document.querySelectorAll("[data-only]")) item.hidden = item.dataset.only !== os;
+    const systems = document.querySelector("#setup .systems");
+    if (systems) systems.dataset.os = os;
   }
-  for (const button of platforms.querySelectorAll("button")) {
-    button.addEventListener("click", () => changePlatform(button));
+  for (const group of platforms) {
+    group.hidden = false;
+    for (const button of group.querySelectorAll("button")) {
+      button.addEventListener("click", () => changePlatform(button.dataset.os));
+    }
   }
-  changePlatform(platforms.querySelector('[data-os="mac"]'));
+  changePlatform(/Windows/i.test(navigator.userAgent) ? "win" : "mac");
 
   const requests = document.querySelector(".requests");
   requests.hidden = false;

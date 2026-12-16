@@ -54,7 +54,7 @@
           <svg class="bars" viewBox="0 0 161 40" width="161" height="40"><path d="M3 18v4m7-9v14m7-18v22m7-16v10m7-20v30m7-24v18m7-14v10m7-7v4m7-10v16m7-25v34m7-27v20m7-15v10m7-18v26m7-29v32m7-24v16m7-11v6m7-9v12m7-17v22m7-26v30m7-23v16m7-12v8m7-6v4m7-5v6"/></svg>
         </div>
         <img class="friend" src="/_images/dictation/listening.png" width="480" height="480" alt="">
-        <figcaption id="demo-status" role="status">Sample email · No microphone needed</figcaption>
+        <figcaption id="demo-status" role="status"></figcaption>
       </figure>
     </div>
   </section>
@@ -63,7 +63,7 @@
     <div class="wrap">
       <div class="row">
         <div><p class="kicker">How it works</p><h2 id="how-title">From speech to text</h2></div>
-        <div class="switch" role="group" aria-label="Show the default shortcut for" hidden>
+        <div class="switch" role="group" aria-label="Show instructions for" hidden>
           <button type="button" aria-pressed="true" data-os="mac">Mac</button>
           <button type="button" aria-pressed="false" data-os="win">Windows</button>
         </div>
@@ -114,30 +114,36 @@
   </section>
 
   <section id="setup" class="band" aria-labelledby="setup-title">
-    <div class="wrap split">
+    <div class="wrap split setup">
       <div>
         <p class="kicker">Setup</p>
         <h2 id="setup-title">Get TritonAI Dictation</h2>
         <p>The pilot is for UC San Diego employees and students with a <a href="/developer-apis/start.html#request-access">TritonAI Gateway key</a>. Use <a href="/developer-apis/harness.html">TritonAI Harness</a> to install Dictation. After that, it runs on its own.</p>
-        <ul class="systems">
-          <li><strong>Mac</strong> You need Apple silicon and macOS 13 or later. The app is signed and notarized.</li>
-          <li><strong>Windows</strong> You need Windows x64 with WebView2. The pilot is unsigned. If your computer blocks it, leave its protections in place.</li>
-        </ul>
-      </div>
-      <div class="install">
-        <h3>Set it up in TritonAI Harness</h3>
+        <div class="switch" role="group" aria-label="Show setup steps for" hidden>
+          <button type="button" aria-pressed="true" data-os="mac">Mac</button>
+          <button type="button" aria-pressed="false" data-os="win">Windows</button>
+        </div>
         <ol class="enable">
           <li>Open TritonAI Harness on the computer where you want to dictate.</li>
-          <li>Start a new chat and paste the prompt below.</li>
+          <li>Start a new chat and paste the setup prompt.</li>
           <li>Approve the steps Harness asks about. It adds the install skill, then downloads, checks and opens Dictation.</li>
           <li>Dictation connects with the key your Harness already uses, so you don’t enter one. Harness does this again whenever it installs or updates Dictation.</li>
-          <li>Allow microphone access when asked. On a Mac, also allow Accessibility so Dictation can type in other apps.</li>
+          <li data-mac="Allow microphone access when asked. Then allow Accessibility so Dictation can type in other apps." data-win="Allow microphone access if Windows asks. Then click a text field and hold F8 to dictate.">Allow microphone access when asked. On a Mac, also allow Accessibility so Dictation can type in other apps.</li>
         </ol>
+      </div>
+      <div class="install">
+        <h3>Paste this into TritonAI Harness</h3>
         <p id="prompt">Add the personal skill from https://github.com/bpollak/tritonai-dictation/tree/main/skills/install-tritonai-dictation to my Harness. Install TritonAI Dictation and open it.</p>
         <button id="copy" class="action gold" type="button" hidden><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M4 16H3V3h13v1"/></svg>Copy prompt</button>
         <span id="copied" role="status"></span>
         <p class="fine">Keep your key out of chat. To enter a key yourself, ask Harness to install without your key. To test your microphone and shortcut, go to <strong>Settings → Setup &amp; diagnostics</strong> and select <strong>Choose a microphone or run checks</strong>.</p>
       </div>
+    </div>
+    <div class="wrap">
+      <ul class="systems">
+        <li data-only="mac"><strong>Mac</strong> You need Apple silicon and macOS 13 or later. The app is signed and notarized.</li>
+        <li data-only="win"><strong>Windows</strong> You need Windows x64 with WebView2. The pilot is unsigned. If your computer blocks it, leave its protections in place.</li>
+      </ul>
     </div>
   </section>
 

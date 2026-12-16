@@ -106,9 +106,16 @@ mark { background:#dceffe; color:inherit; }
 .install h3 { font-size:1.5rem; text-wrap:balance; }
 #prompt { background:#14385d; padding:16px; border-radius:10px; margin:20px 0; overflow-wrap:anywhere; user-select:all; font-size:1rem; }
 .install .fine { margin-top:20px; }
-.enable { margin:18px 0 0; padding-left:1.25em; color:#dbe8f5; }
-.enable li { margin-top:8px; padding-left:4px; }
-.enable strong { color:white; }
+#setup .split { align-items:stretch; }
+#setup .install { display:flex; flex-direction:column; justify-content:center; }
+.enable { list-style:none; counter-reset:step; padding:0; margin-top:28px; color:var(--muted); }
+.enable li { counter-increment:step; position:relative; min-height:32px; padding:4px 0 0 48px; }
+.enable li+li { margin-top:16px; }
+.enable li::before { content:counter(step); position:absolute; left:0; top:0; display:grid; place-items:center; width:32px; height:32px; border-radius:50%; background:#e3eef8; color:var(--navy); font-weight:700; font-size:.95rem; }
+#setup .systems { display:grid; grid-template-columns:1fr 1fr; gap:0 8%; margin-top:48px; }
+#setup .systems li { padding:18px 0 0; }
+#setup .systems[data-os] { grid-template-columns:1fr; }
+#setup .switch { display:inline-flex; margin-top:24px; }
 #copied { display:block; }
 #copied:not(:empty) { margin-top:12px; }
 #faq .split { align-items:start; }
@@ -145,6 +152,8 @@ footer a:hover { text-decoration:underline; text-decoration-color:var(--gold); }
   .bar { min-height:64px; gap:0; }
   header { position:relative; }
   .intro,.split,.steps { grid-template-columns:1fr; gap:35px; }
+  #setup .systems { grid-template-columns:1fr; margin-top:35px; }
+  #setup .systems li { padding:14px 0; }
   .intro { padding:50px 0 34px; }
   .intro-text,.fine { max-width:100%; }
   .band { padding:54px 0; }
