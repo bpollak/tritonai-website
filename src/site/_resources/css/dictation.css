@@ -177,12 +177,16 @@ details p { padding:0 0 20px; color:var(--muted); max-width:40em; }
 .jump-link:hover { background:#ffffff24; text-decoration:none; }
 .doc-band { padding:clamp(44px,5vw,72px) 0; }
 .doc-prose { max-width:46em; }
+/* Keep reading columns on the page's left edge instead of letting .wrap center them */
+.wrap.doc-prose { max-width:none; }
+.wrap.doc-prose>* { max-width:782px; } /* 46em at the 17px body size, so headings share the paragraph measure */
 .doc-prose h2 { font-size:clamp(1.55rem,2.4vw,2rem); margin-bottom:14px; }
 .doc-prose h2:not(:first-child) { margin-top:2.2em; }
 .doc-prose h3 { font-size:1.18rem; margin-top:1.7em; margin-bottom:8px; color:var(--navy); }
 .doc-prose p { color:var(--ink); }
 .doc-prose ul,.doc-prose ol { margin-top:.8em; padding-left:1.35em; color:var(--ink); }
 .doc-prose li+li { margin-top:.45em; }
+.doc-prose :is(ul,ol)+p { margin-top:1em; }
 .doc-prose code { padding:2px 6px; border-radius:6px; background:#eaf2f9; color:var(--navy); font-size:.9em; overflow-wrap:anywhere; }
 .doc-lede { font-size:1.16rem; line-height:1.55; color:var(--ink); }
 .doc-muted { color:var(--muted); }
@@ -204,7 +208,7 @@ details p { padding:0 0 20px; color:var(--muted); max-width:40em; }
 .doc-card p { color:var(--muted); font-size:.96rem; }
 .doc-card-num { display:inline-block; margin-bottom:12px; padding:3px 10px; border-radius:20px; background:#e6f1fa; color:var(--navy); font-size:.8rem; font-weight:750; letter-spacing:.06em; }
 .doc-card svg { width:40px; height:40px; padding:8px; border-radius:12px; background:#fff3c2; color:#7a5a00; margin-bottom:14px; }
-.doc-notes { margin-top:28px; max-width:48em; }
+.doc-notes { margin-top:28px; max-width:46em; }
 .doc-notes h3 { margin-top:1.5em; margin-bottom:8px; color:var(--navy); }
 .doc-notes p { color:var(--ink); }
 .doc-notes code { padding:2px 6px; border-radius:6px; background:#eaf2f9; color:var(--navy); font-size:.9em; overflow-wrap:anywhere; }
@@ -214,7 +218,7 @@ details p { padding:0 0 20px; color:var(--muted); max-width:40em; }
 .doc-link-card strong { color:var(--blue); font-size:1.02rem; }
 .doc-link-card:hover strong { text-decoration:underline; }
 .doc-link-card span { color:var(--muted); font-size:.93rem; font-weight:400; }
-.release-list { display:grid; gap:20px; max-width:50em; }
+.release-list { display:grid; gap:20px; max-width:46em; }
 .release-entry { padding:26px 28px; background:white; border:1px solid var(--line); border-radius:var(--radius); box-shadow:0 1px 2px #082c5010,0 8px 24px #082c5008; }
 .release-entry .kicker { margin-bottom:8px; }
 .release-entry h2 { font-size:clamp(1.3rem,2vw,1.6rem); margin-bottom:12px; color:var(--navy); }
