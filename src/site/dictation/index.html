@@ -40,7 +40,7 @@
           <a class="button gold" href="#setup">Set up with Harness</a>
           <button type="button" class="button ghost" id="play" hidden>
             <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M6 3.7v16.6L20 12z"/></svg>
-            <span>Play the demo</span>
+            <span>Try the email demo</span>
           </button>
         </div>
         <p class="note">For UC San Diego employees and students with a <a href="/developer-apis/start.html#request-access">TritonAI Gateway key</a>. Installs through <a href="/developer-apis/harness.html">TritonAI Harness</a>.</p>
@@ -58,7 +58,7 @@
           <svg class="bars" viewBox="0 0 161 40" width="161" height="40"><path d="M3 18v4m7-9v14m7-18v22m7-16v10m7-20v30m7-24v18m7-14v10m7-7v4m7-10v16m7-25v34m7-27v20m7-15v10m7-18v26m7-29v32m7-24v16m7-11v6m7-9v12m7-17v22m7-26v30m7-23v16m7-12v8m7-6v4m7-5v6"/></svg>
         </div>
         <img class="mascot" src="/_images/dictation/listening.png" width="480" height="480" alt="">
-        <figcaption id="demo-status" role="status"></figcaption>
+        <figcaption><span id="demo-status" role="status"></span></figcaption>
       </figure>
     </div>
   </section>
@@ -71,12 +71,62 @@
     </ul>
   </section>
 
-  <section id="how" class="band" aria-labelledby="how-title">
-    <div class="wrap">
-      <div class="heading">
-        <p class="kicker">How it works</p>
-        <h2 id="how-title">From speech to text in three steps</h2>
+  <section id="how" aria-labelledby="how-title">
+    <div class="film navy">
+      <div class="wrap">
+        <div class="split walkthrough">
+          <div>
+            <p class="kicker">How it works</p>
+            <h2 id="how-title">See Dictation in action</h2>
+            <p id="video-description">Watch Dictation remove a filler word from an email, write a chat reply and fill in a form with a saved shortcut.</p>
+            <div class="video-actions">
+              <button class="button gold" type="button" id="play-video" aria-controls="one-key" hidden>
+                <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M6 3.7v16.6L20 12z" fill="currentColor"/></svg>
+                <span>Play video</span>
+              </button>
+              <span id="video-length">36 seconds</span>
+              <div id="video-options" hidden>
+                <button type="button" id="video-sound" aria-label="Mute" title="Mute">
+                  <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M3 9v6h4l5 4V5L7 9z"/><path class="audible" d="M16 8a6 6 0 0 1 0 8m3-11a10 10 0 0 1 0 14"/><path class="silent" d="m16 9 6 6m0-6-6 6"/></svg>
+                </button>
+                <button type="button" id="video-captions" aria-label="English captions" title="English captions" aria-pressed="true">CC</button>
+                <button type="button" id="video-full" aria-label="Full screen" title="Full screen" hidden>
+                  <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M4 9V4h5m6 0h5v5m0 6v5h-5m-6 0H4v-5"/></svg>
+                </button>
+              </div>
+            </div>
+            <div id="video-time" hidden>
+              <input id="video-seek" type="range" min="0" max="36" step="0.1" value="0" aria-label="Video position">
+              <span aria-hidden="true">0:00 / 0:36</span>
+            </div>
+            <p id="video-error" role="status" hidden>Can’t play the video here? <a href="/_files/dictation/one-key.mp4">Open the video directly</a> or read the transcript below.</p>
+          </div>
+          <video id="one-key" width="1920" height="1080" controls playsinline muted preload="none" data-playback="manual"
+            poster="/_images/dictation/one-key.jpg" aria-labelledby="how-title" aria-describedby="video-description" aria-details="video-transcript">
+            <source src="/_files/dictation/one-key.mp4" type="video/mp4">
+            <track kind="captions" src="/_files/dictation/one-key.vtt" srclang="en" label="English" default>
+          </video>
+        </div>
+        <details id="video-transcript">
+          <summary>Read the video transcript</summary>
+          <p><strong>Narrator</strong> How much can you write with just one key? Meet TritonAI Dictation. Click where you want to write, then hold your shortcut and speak.</p>
+          <p><em>On screen</em> The Mac app shows the Dictate here button. A cursor appears in an email. The shortcut is Right Option on Mac or F8 on Windows.</p>
+          <p><strong>Speaker</strong> “Hey Maya, could we, um, move the workshop to Friday?”</p>
+          <p><strong>Narrator</strong> When you let go, your words appear right there.</p>
+          <p><em>On screen</em> The email reads “Hey Maya, could we move the workshop to Friday?”</p>
+          <p><strong>Narrator</strong> Reply in chat.</p>
+          <p><strong>Speaker</strong> “Friday at ten works for me.”</p>
+          <p><em>On screen</em> The reply appears in the chat box, ready to send.</p>
+          <p><strong>Narrator</strong> Try a shortcut for something you write all the time.</p>
+          <p><strong>Speaker</strong> “Insert workshop details.”</p>
+          <p><strong>Narrator</strong> Three words, and there’s your whole paragraph.</p>
+          <p><em>On screen</em> The event description fills in with “Join us Friday at 10 a.m. in the library. Bring your laptop and a project you’d like to work on.”</p>
+          <p><strong>Narrator</strong> Less typing. More time for your ideas. TritonAI Dictation, from UC San Diego.</p>
+          <p><em>On screen</em> The music fades as the address tritonai.ucsd.edu/dictation appears.</p>
+        </details>
       </div>
+    </div>
+    <div class="wrap">
       <ol class="steps">
         <li>
           <span class="step-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 4l7 17 2.5-7.5L21 11z"/></svg></span>

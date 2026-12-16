@@ -84,6 +84,81 @@
     for (const image of mascots) observer.observe(image);
   }
 
+  // Leave native controls in place until the inline controls are ready.
+  const video = get("one-key");
+  if (video && video.canPlayType("video/mp4")) {
+    const button = get("play-video");
+    const sound = get("video-sound");
+    const captions = get("video-captions");
+    const full = get("video-full");
+    const seek = get("video-seek");
+    const track = video.querySelector("track").track;
+    const error = get("video-error");
+
+    function updatePlayback() {
+      const playLabel = video.ended ? "Replay" : video.currentTime ? "Resume" : "Play video";
+      button.querySelector("span").textContent = video.paused ? playLabel : "Pause video";
+      button.querySelector("path").setAttribute("d", video.paused ? "M6 3.7v16.6L20 12z" : "M5 4h4v16H5zM15 4h4v16h-4z");
+      sound.classList.toggle("muted", video.muted);
+      sound.title = video.muted ? "Unmute" : "Mute";
+      sound.setAttribute("aria-label", sound.title);
+      captions.setAttribute("aria-pressed", String(track.mode === "showing"));
+    }
+
+    async function togglePlayback() {
+      if (!video.paused) return video.pause();
+      if (get("video-options").hidden) video.muted = false;
+      try {
+        await video.play();
+      } catch (cause) {
+        if (cause.name !== "AbortError") error.hidden = false;
+      }
+    }
+
+    button.addEventListener("click", togglePlayback);
+    video.addEventListener("click", () => { if (!video.controls) togglePlayback(); });
+    video.addEventListener("playing", () => {
+      video.classList.remove("poster");
+      error.hidden = true;
+      get("video-length").hidden = true;
+      get("video-options").hidden = false;
+      get("video-time").hidden = false;
+      const bounds = video.getBoundingClientRect();
+      if (bounds.bottom > innerHeight || bounds.top < 80) video.scrollIntoView({block:"center"});
+    });
+    for (const media of [video, video.querySelector("source")]) {
+      media.addEventListener("error", () => { error.hidden = false; });
+    }
+    for (const event of ["play", "pause", "ended", "volumechange"]) video.addEventListener(event, updatePlayback);
+    sound.addEventListener("click", () => { video.muted = !video.muted; });
+    captions.addEventListener("click", () => {
+      track.mode = track.mode === "showing" ? "hidden" : "showing";
+      updatePlayback();
+    });
+    video.textTracks.addEventListener("change", updatePlayback);
+    seek.addEventListener("input", () => { video.currentTime = seek.valueAsNumber; });
+    video.addEventListener("timeupdate", () => {
+      const now = Math.floor(video.currentTime);
+      seek.value = video.currentTime;
+      seek.setAttribute("aria-valuetext", now + " of 36 seconds");
+      get("video-time").querySelector("span").textContent = "0:" + String(now).padStart(2, "0") + " / 0:36";
+    });
+
+    if (document.fullscreenEnabled && video.requestFullscreen) {
+      full.hidden = false;
+      full.addEventListener("click", async () => {
+        try { await video.requestFullscreen(); } catch { full.hidden = true; }
+      });
+      video.addEventListener("fullscreenchange", () => { video.controls = document.fullscreenElement === video; });
+    } else if (video.webkitEnterFullscreen) {
+      full.hidden = false;
+      full.addEventListener("click", () => video.webkitEnterFullscreen());
+    }
+    button.hidden = false;
+    video.controls = false;
+    video.classList.add("poster");
+  }
+
   // Silent demo
   const play = get("play");
   const letter = get("letter");
@@ -99,7 +174,7 @@
       letter.textContent = sample;
       demo.classList.remove("playing");
       status.textContent = "Draft ready for review · Nothing sent";
-      label.textContent = "Replay the demo";
+      label.textContent = "Replay email demo";
     }
     play.hidden = false;
     play.addEventListener("click", () => {
@@ -116,7 +191,7 @@
         }
         return;
       }
-      label.textContent = "Finish the demo";
+      label.textContent = "Finish email demo";
       status.textContent = "Holding the shortcut";
       demo.classList.add("playing");
       let tick = 0;
