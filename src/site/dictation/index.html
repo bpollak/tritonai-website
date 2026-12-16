@@ -13,103 +13,167 @@
 <div id="uc-emergency"></div>
 <header>
   <div class="wrap bar">
-    <a class="brand" href="#top"><img width="38" height="38" src="/_images/dictation/mark.svg" alt="">TritonAI Dictation</a>
-    <div class="switch platform" role="group" aria-label="Show instructions for" hidden>
-      <button type="button" aria-pressed="true" data-os="mac">Mac</button>
-      <button type="button" aria-pressed="false" data-os="win">Windows</button>
-    </div>
-    <button type="button" id="menu" aria-expanded="false" aria-controls="sections" hidden>Menu <svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M2 5h16M2 10h16M2 15h16"/></svg></button>
+    <a class="brand" href="#top"><img width="36" height="36" src="/_images/dictation/mark.svg" alt="">TritonAI Dictation</a>
     <nav id="sections" aria-label="Dictation">
       <a href="#how">How it works</a>
-      <a href="#examples">Examples</a>
+      <a href="#features">Features</a>
       <a href="#setup">Setup</a>
       <a href="#faq">FAQ</a>
       <a href="/use-cases/tritonai-dictation.html">Guide</a>
-      <a href="/" class="return">TritonAI <span aria-hidden="true">↗</span></a>
     </nav>
+    <div class="switch" role="group" aria-label="Show instructions for" hidden>
+      <button type="button" aria-pressed="true" data-os="mac">Mac</button>
+      <button type="button" aria-pressed="false" data-os="win">Windows</button>
+    </div>
+    <button type="button" id="menu" aria-expanded="false" aria-controls="sections" hidden><span>Menu</span><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M2 5h16M2 10h16M2 15h16"/></svg></button>
   </div>
 </header>
 <main id="main-content" tabindex="-1">
   <section class="hero" aria-labelledby="hero-title">
-    <div class="wrap intro">
-      <div>
-        <p class="pilot">UC San Diego <span>·</span> Desktop pilot</p>
-        <h1 id="hero-title">Write with<br>your <span>voice.</span></h1>
-        <p class="intro-text">Click where you want to write, hold a key and speak. Your words appear at your cursor in emails, chats and documents on Mac and Windows.</p>
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="pill">UC San Diego <span aria-hidden="true">·</span> Desktop pilot</p>
+        <h1 id="hero-title">Write with your <span>voice.</span></h1>
+        <p class="hero-text">Click where you want to write, hold <span data-key><kbd>Right Option</kbd> on Mac or <kbd>F8</kbd> on Windows</span> and speak. Release the key and your words appear at the cursor.</p>
         <div class="actions">
-          <a class="action gold" href="#setup">Get Dictation <span aria-hidden="true">↓</span></a>
-          <button type="button" class="action play" id="play" hidden>
-            <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M6 3.7v16.6L20 12z"/></svg>
-            <span>Play silent demo</span>
+          <a class="button gold" href="#setup">Set up with Harness</a>
+          <button type="button" class="button ghost" id="play" hidden>
+            <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M6 3.7v16.6L20 12z"/></svg>
+            <span>Play the demo</span>
           </button>
         </div>
-        <p class="fine">Requires <a href="/developer-apis/harness.html">TritonAI Harness</a> for installation and your own <a href="/developer-apis/start.html#request-access">Gateway key</a>.</p>
+        <p class="note">For UC San Diego employees and students with a <a href="/developer-apis/start.html#request-access">TritonAI Gateway key</a>. Installs through <a href="/developer-apis/harness.html">TritonAI Harness</a>.</p>
       </div>
       <figure id="demo" aria-label="Example of a dictated email">
-        <div class="mail">
+        <div class="window">
           <div class="titlebar"><span class="lights" aria-hidden="true"></span>New message</div>
           <div class="draft">
-            <div class="subject"><span>Subject</span> Friday’s meeting</div>
+            <p class="subject"><span>Subject</span> Friday’s meeting</p>
             <p id="letter">Hi Maya,<br><br>Could you send me the slides before our meeting on Friday?</p>
           </div>
         </div>
-        <div class="sound" aria-hidden="true">
+        <div class="listening" aria-hidden="true">
           <svg viewBox="0 0 24 24" width="22" height="22"><rect x="9" y="2" width="6" height="13" rx="3"/><path d="M5 10v2a7 7 0 0 0 14 0v-2M12 19v3"/></svg>
           <svg class="bars" viewBox="0 0 161 40" width="161" height="40"><path d="M3 18v4m7-9v14m7-18v22m7-16v10m7-20v30m7-24v18m7-14v10m7-7v4m7-10v16m7-25v34m7-27v20m7-15v10m7-18v26m7-29v32m7-24v16m7-11v6m7-9v12m7-17v22m7-26v30m7-23v16m7-12v8m7-6v4m7-5v6"/></svg>
         </div>
-        <img class="friend" src="/_images/dictation/listening.png" width="480" height="480" alt="">
+        <img class="mascot" src="/_images/dictation/listening.png" width="480" height="480" alt="">
         <figcaption id="demo-status" role="status"></figcaption>
       </figure>
     </div>
   </section>
 
+  <section class="facts" aria-label="At a glance">
+    <ul class="wrap">
+      <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg><span><strong>Any app</strong> Email, chat, documents and forms</span></li>
+      <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/></svg><span><strong>UC-hosted speech</strong> Through the TritonAI Gateway</span></li>
+      <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M10 11v6M14 11v6M6 7l1 13h10l1-13M9 7V4h6v3"/></svg><span><strong>No history</strong> Results clear after two minutes</span></li>
+    </ul>
+  </section>
+
   <section id="how" class="band" aria-labelledby="how-title">
     <div class="wrap">
-      <div class="row">
-        <div><p class="kicker">How it works</p><h2 id="how-title">From speech to text</h2></div>
+      <div class="heading">
+        <p class="kicker">How it works</p>
+        <h2 id="how-title">From speech to text in three steps</h2>
       </div>
       <ol class="steps">
         <li>
-          <svg viewBox="0 0 36 36" aria-hidden="true"><path d="M12 8H6a3 3 0 0 0-3 3v14a3 3 0 0 0 3 3h6m12 0h6a3 3 0 0 0 3-3V11a3 3 0 0 0-3-3h-6M13 3h10m-5 0v30m-5 0h10"/></svg>
+          <span class="step-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 4l7 17 2.5-7.5L21 11z"/></svg></span>
           <h3>Click where you want to write</h3>
-          <p>Place your cursor in a message, document or other text field. Leave the field open.</p>
+          <p>Place your cursor in a message, document or form. Leave the field open.</p>
         </li>
         <li>
-          <svg viewBox="0 0 36 36" aria-hidden="true"><path d="M3 16v4m6-10v16m6-22v28m6-23v18m6-14v10m6-8v6"/></svg>
+          <span class="step-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="9" y="2" width="6" height="13" rx="3"/><path d="M5 10v2a7 7 0 0 0 14 0v-2M12 19v3"/></svg></span>
           <h3>Hold a key and speak</h3>
-          <p>Hold <span data-key="talk"><kbd>Right Option</kbd> on Mac or <kbd>F8</kbd> on Windows</span> while you talk. Release it when you finish.</p>
+          <p>Hold <span data-key><kbd>Right Option</kbd> on Mac or <kbd>F8</kbd> on Windows</span> while you talk. The microphone is usually ready the moment you press.</p>
         </li>
         <li>
-          <svg viewBox="0 0 36 36" aria-hidden="true"><path d="M25 5H7a3 3 0 0 0-3 3v20a3 3 0 0 0 3 3h18a3 3 0 0 0 3-3v-7M11 17l6 6L33 7"/></svg>
-          <h3>Your words appear at your cursor</h3>
-          <p>Read your text in the app you’re using. You decide when to send it. To practice in the Dictation window, choose <strong>Dictate here</strong>.</p>
+          <span class="step-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg></span>
+          <h3>Release to insert</h3>
+          <p>Your words appear at the cursor. You decide when to send. To review first, choose <strong>Dictate here</strong> in the app.</p>
         </li>
       </ol>
     </div>
   </section>
 
-  <section id="examples" class="band pale" aria-labelledby="example-title">
+  <section id="features" class="band pale" aria-labelledby="features-title">
+    <div class="wrap">
+      <div class="heading">
+        <p class="kicker">Features</p>
+        <h2 id="features-title">What Dictation does with your words</h2>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg>
+          <h3>Ready when you are</h3>
+          <p>Instant Start keeps the microphone ready for 15 minutes after you dictate, so your first word is captured. Idle audio is discarded.</p>
+        </article>
+        <article class="card">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16zM13 7l4 4"/></svg>
+          <h3>Cleaner text</h3>
+          <p>Remove filler sounds and false starts. Say “Tuesday, actually Wednesday” and Dictation keeps Wednesday.</p>
+        </article>
+        <article class="card">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M8 13h8M8 16h5"/></svg>
+          <h3>Formatting by app</h3>
+          <p>Choose email, chat or document formatting, or let Dictation pick one for Outlook, Teams, Word and other apps.</p>
+        </article>
+        <article class="card">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19V5a2 2 0 0 1 2-2h12v16H6a2 2 0 0 0-2 2zM8 7h6"/></svg>
+          <h3>Your spellings</h3>
+          <p>Teach Dictation names and terms it gets wrong. Turn on UC San Diego spellings for TritonGPT, UCPath and more.</p>
+        </article>
+        <article class="card">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 6h14M5 12h9M5 18h6M17 15l3 3-3 3"/></svg>
+          <h3>Voice commands and shortcuts</h3>
+          <p>Say punctuation, new lines and bullets. Save a message and insert it by saying “insert” and its name.</p>
+        </article>
+        <article class="card">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg>
+          <h3>Three languages</h3>
+          <p>Speak English, Spanish or French. Dictation writes in the language you speak.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="examples" class="band" aria-labelledby="example-title">
     <div class="wrap split">
       <div>
-        <p class="kicker">Examples</p>
-        <h2 id="example-title">Dictate in three languages</h2>
-        <p>Choose English, Spanish or French in <strong>Settings → Speech</strong>. Select <strong>Save settings</strong>, then speak in that language.</p>
-        <p>Try the examples here to see how a message looks in each language. Dictation writes what you say in the language you speak.</p>
+        <p class="kicker">Example</p>
+        <h2 id="example-title">One request in three languages</h2>
+        <p>Choose English, Spanish or French in <strong>Settings → Speech</strong> and save. Try the buttons to see how the same request looks in each language.</p>
         <a class="more" href="/use-cases/tritonai-dictation.html">Read the Dictation guide <span aria-hidden="true">→</span></a>
       </div>
-      <div class="edit">
-        <p class="label">Sample email</p>
-        <p>Ask a colleague for the slides before Friday’s meeting.</p>
-        <div role="group" aria-label="Choose a sample language" class="requests" hidden>
+      <div class="sample">
+        <p class="tag">You ask</p>
+        <p class="ask">Ask a colleague for the slides before Friday’s meeting.</p>
+        <div role="group" aria-label="Choose a sample language" class="choices" hidden>
           <button type="button" aria-pressed="true">English</button>
           <button type="button" aria-pressed="false" hidden>Spanish</button>
           <button type="button" aria-pressed="false" hidden>French</button>
         </div>
         <div class="result" aria-live="polite" aria-atomic="true">
-          <p class="label">At your cursor</p>
+          <p class="tag">At your cursor</p>
           <p id="suggestion">Could you send me the slides before our meeting on Friday?</p>
         </div>
       </div>
+    </div>
+  </section>
+
+  <section class="band navy privacy" aria-labelledby="privacy-title">
+    <div class="wrap split">
+      <div>
+        <p class="kicker">Privacy</p>
+        <h2 id="privacy-title">Built for campus work</h2>
+        <p>Recordings go through the TritonAI Gateway to UC-hosted speech models. Read the <a href="/developer-apis/dictation-privacy.html">Privacy Statement</a> for the details.</p>
+      </div>
+      <ul class="checks">
+        <li>Only finished recordings leave your computer.</li>
+        <li>Dictation keeps no transcript history.</li>
+        <li>Your vocabulary and saved messages stay on your computer.</li>
+        <li>The microphone turns off when you lock your computer or quit.</li>
+      </ul>
     </div>
   </section>
 
@@ -118,54 +182,55 @@
       <div>
         <p class="kicker">Setup</p>
         <h2 id="setup-title">Get TritonAI Dictation</h2>
-        <p>The pilot is for UC San Diego employees and students with a <a href="/developer-apis/start.html#request-access">TritonAI Gateway key</a>. Use <a href="/developer-apis/harness.html">TritonAI Harness</a> to install Dictation. After that, it runs on its own.</p>
-        <ol class="enable">
+        <p>Use <a href="/developer-apis/harness.html">TritonAI Harness</a> to install Dictation. After that, it runs on its own and offers each update when it’s ready.</p>
+        <ol class="numbered">
           <li>Open TritonAI Harness on the computer where you want to dictate.</li>
           <li>Start a new chat and paste the setup prompt.</li>
           <li>Approve the steps Harness asks about. It adds the install skill, then downloads, checks and opens Dictation.</li>
           <li>Dictation connects with the key your Harness already uses, so you don’t enter one. Harness does this again whenever it installs or updates Dictation.</li>
           <li data-mac="Allow microphone access when asked. Then allow Accessibility so Dictation can type in other apps." data-win="Allow microphone access if Windows asks. Then click a text field and hold F8 to dictate.">Allow microphone access when asked. On a Mac, also allow Accessibility so Dictation can type in other apps.</li>
         </ol>
+        <p class="requirement" data-only="mac"><strong>Mac</strong> Apple silicon and macOS 13 or later. The app is signed and notarized.</p>
+        <p class="requirement" data-only="win"><strong>Windows</strong> Windows x64 with WebView2. The pilot is unsigned. If your computer blocks it, leave its protections in place.</p>
       </div>
       <div class="install">
         <h3>Paste this into TritonAI Harness</h3>
         <p id="prompt">Add the personal skill from https://github.com/bpollak/tritonai-dictation/tree/main/skills/install-tritonai-dictation to my Harness. Install TritonAI Dictation and open it.</p>
-        <button id="copy" class="action gold" type="button" hidden><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M4 16H3V3h13v1"/></svg>Copy prompt</button>
+        <button id="copy" class="button gold" type="button" hidden><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M4 16H3V3h13v1"/></svg>Copy prompt</button>
         <span id="copied" role="status"></span>
-        <p class="fine">Keep your key out of chat. To enter a key yourself, ask Harness to install without your key. To test your microphone and shortcut, go to <strong>Settings → Setup &amp; diagnostics</strong> and select <strong>Choose a microphone or run checks</strong>.</p>
+        <p class="note">Keep your key out of chat. To enter a key yourself, ask Harness to install without your key. To test your microphone and shortcut, go to <strong>Settings → Setup &amp; diagnostics</strong> and select <strong>Choose a microphone or run checks</strong>.</p>
       </div>
-    </div>
-    <div class="wrap">
-      <ul class="systems">
-        <li data-only="mac"><strong>Mac</strong> You need Apple silicon and macOS 13 or later. The app is signed and notarized.</li>
-        <li data-only="win"><strong>Windows</strong> You need Windows x64 with WebView2. The pilot is unsigned. If your computer blocks it, leave its protections in place.</li>
-      </ul>
     </div>
   </section>
 
   <section id="faq" class="band pale" aria-labelledby="faq-title">
-    <div class="wrap split">
-      <div><p class="kicker">FAQ</p><h2 id="faq-title">Common questions</h2>
-        <img class="writing" src="/_images/dictation/writing.png" loading="lazy" width="480" height="480" alt="">
-      </div>
+    <div class="wrap split faq">
       <div>
+        <p class="kicker">FAQ</p>
+        <h2 id="faq-title">Common questions</h2>
+        <img class="mascot-small" src="/_images/dictation/writing.png" loading="lazy" width="480" height="480" alt="">
+      </div>
+      <div class="questions">
         <details><summary>Where can I use Dictation?</summary>
           <p>Use it in email, chat, documents and other editable fields. Click where you want your words to appear and leave the text unselected. Dictation skips password fields and read-only fields. Some editors block insertion.</p>
         </details>
         <details><summary>How do I type into another app?</summary>
-          <p>In Dictation settings, turn on <strong>Insert at the cursor in other apps</strong>. <span data-only="mac">On a Mac, allow Accessibility access when prompted, then choose <strong>Hide to menu bar</strong>.</span> <span data-only="win">On Windows, choose <strong>Hide to system tray</strong>.</span> Click a text field and hold <span data-key="faq"><kbd>Right Option</kbd> on Mac or <kbd>F8</kbd> on Windows</span> while you speak.</p>
+          <p>In Dictation settings, turn on <strong>Insert at the cursor in other apps</strong>. <span data-only="mac">On a Mac, allow Accessibility access when prompted, then choose <strong>Hide to menu bar</strong>.</span> <span data-only="win">On Windows, choose <strong>Hide to system tray</strong>.</span> Click a text field and hold <span data-key><kbd>Right Option</kbd> on Mac or <kbd>F8</kbd> on Windows</span> while you speak.</p>
+        </details>
+        <details><summary>Do I need to enter a key?</summary>
+          <p>No. When Harness installs or updates Dictation, it connects Dictation with the key your Harness already uses. If Dictation ever shows <strong>Setup needed</strong>, choose <strong>Connect</strong> and enter your own <a href="/developer-apis/start.html#request-access">TritonAI Gateway key</a>.</p>
+        </details>
+        <details><summary>Why does the microphone light stay on?</summary>
+          <p>Instant Start keeps the microphone ready for 15 minutes after your last dictation, so the start of your sentence is captured. Dictation discards idle audio. To turn the microphone off sooner, lock your computer, choose <strong>Cancel and clear</strong> in the Dictation menu or quit Dictation.</p>
         </details>
         <details><summary>Can I change the shortcut?</summary>
-          <p>Yes. Open <strong>Settings → Dictation</strong>, choose a key and select <strong>Save settings</strong>.</p>
-        </details>
-        <details><summary>Which languages can I speak?</summary>
-          <p>Choose English, Spanish or French in <strong>Settings → Speech</strong>. Spanish and French keep your words as spoken. English cleanup and vocabulary settings stay saved until you switch back.</p>
+          <p>Yes. Open <strong>Settings → Dictation</strong>, choose a key and select <strong>Save settings</strong>. You can hold the key while you talk or press it once to start and again to stop.</p>
         </details>
         <details><summary>What happens to my recording?</summary>
           <p>The app sends your recording through the TritonAI Gateway to a UC-hosted speech model. Dictation keeps no transcript history. Only dictate your own speech and use information your Gateway approval covers. Read the <a href="/developer-apis/dictation-privacy.html">Privacy Statement</a>.</p>
         </details>
         <details><summary>How do I update the app?</summary>
-          <p>Choose <strong>Settings → About &amp; updates → Check for updates</strong>. If an update is available, choose <strong>Download and Install</strong>. See the <a href="/developer-apis/dictation-release-notes.html">release notes</a> for recent changes.</p>
+          <p>Dictation checks for updates on its own. When <strong>Update available</strong> appears, choose <strong>Download and Install</strong>. You can also ask Harness to “Update TritonAI Dictation.” See the <a href="/developer-apis/dictation-release-notes.html">release notes</a> for recent changes.</p>
         </details>
       </div>
     </div>
@@ -174,7 +239,7 @@
 <footer>
   <div class="wrap">
     <div class="footer-row">
-      <a class="brand" href="#top"><img src="/_images/dictation/mark.svg" alt="" width="40" height="40">TritonAI Dictation</a>
+      <a class="brand" href="#top"><img src="/_images/dictation/mark.svg" alt="" width="36" height="36">TritonAI Dictation</a>
       <nav aria-label="Dictation resources">
         <a href="/use-cases/tritonai-dictation.html">Setup guide</a>
         <a href="/developer-apis/dictation-release-notes.html">Release notes</a>
