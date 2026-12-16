@@ -27,6 +27,18 @@ bannerMode: abstract
 </section>
 
 <!-- DICTATION_RELEASES -->
+<section class="hub-section legal-text legal-text-body" aria-labelledby="dictation-0-3-32">
+<p class="home-kicker">Version 0.3.32 · December 15, 2026</p>
+<h2 id="dictation-0-3-32">Faster starts and simpler setup</h2>
+<ul>
+<li>Instant Start now stays ready for 15 minutes after your last dictation, so steady use keeps starting quickly.</li>
+<li>A recording that is too short or quiet no longer turns Instant Start off. Your next try starts right away.</li>
+<li>Closing or hiding the Dictation window keeps the mic ready. To turn it off sooner, lock your computer, choose Cancel and clear in the app menu or quit.</li>
+<li>Instant Start has no switch to manage. Mic on shows when the mic is ready.</li>
+<li>On Mac, installing through TritonAI Harness connects Dictation with your own TritonAI key, so you don&#x27;t need to enter one.</li>
+</ul>
+</section>
+
 <section class="hub-section legal-text legal-text-body" aria-labelledby="dictation-0-3-31">
 <p class="home-kicker">Version 0.3.31 · December 15, 2026</p>
 <h2 id="dictation-0-3-31">Microphone startup and text delivery</h2>

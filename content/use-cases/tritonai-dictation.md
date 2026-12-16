@@ -84,13 +84,13 @@ Review your words where you typed them. Dictation never sends the message for yo
 
 **Why the microphone light stays on**
 
-Instant Start keeps your microphone ready so you can start speaking sooner. When you start dictating, the mic can stay on for up to 15 minutes, even while you use other apps. On a Mac, opening Dictation can also turn on the mic if you’re connected and have already allowed microphone access. Launch at login leaves the mic off.
+Instant Start keeps your microphone ready so you can start speaking sooner. After you dictate, the mic can stay on for up to 15 minutes, even while you use other apps. Each dictation restarts the 15 minutes. Closing the Dictation window keeps the mic ready. On a Mac, opening Dictation can also turn on the mic if you’re connected and have already allowed microphone access. Launch at login leaves the mic off.
 
 On Mac, only built-in and USB microphones stay on between recordings. On Windows, a Bluetooth headset may sound different while the mic is on. Keeping the microphone on can use more battery.
 
 Dictation discards idle audio. On a Mac, if you press a shortcut key like Right Option while the mic is ready, Dictation briefly holds audio in memory as it checks the shortcut. It includes those sounds in your recording if the shortcut starts one. Otherwise, it discards them.
 
-To pause Instant Start, select **Mic on** in the main window or **Pause until quit** in **Settings → Setup & diagnostics**. It stays paused until you quit Dictation. If you’re already recording, choose **Stop** to finish or **Cancel** to discard it.
+Instant Start has no setting. To turn the mic off sooner, lock your computer, choose **Cancel and clear** in the Dictation menu or quit Dictation. If you’re already recording, choose **Stop** to finish or **Cancel** to discard it.
 
 **Choose how Dictation writes**
 
@@ -171,4 +171,4 @@ Dictation is an early pilot, and parts of it will change.
 - On Windows, live microphone capture and key entry have not yet been tested on a physical device. Dictation has not been tested on a managed device.
 - Dictation supports English, Spanish and French. Some managed or custom editors may not accept inserted text.
 
-To try it, you need TritonAI Harness and your own Gateway key. Follow the pilot instructions to add the installer skill, then ask Harness to “Install TritonAI Dictation.” Harness downloads the verified installer and opens the app. After that, Dictation runs on its own, so you can quit Harness and keep dictating. Read the [Dictation release notes](/developer-apis/dictation-release-notes.html) to see what changed. When **Update available** appears, choose **Download and Install**. You can also open **Settings**, choose **About & updates** and select **Check for updates**. In older versions, look at the bottom of Settings.
+To try it, you need TritonAI Harness and your own Gateway key. Follow the pilot instructions to add the installer skill, then ask Harness to “Install TritonAI Dictation.” Harness downloads the verified installer and opens the app. On a Mac, Dictation connects with the key your Harness already uses, so you don’t enter one. On Windows, choose **Connect** in Dictation and enter your key. After that, Dictation runs on its own, so you can quit Harness and keep dictating. Read the [Dictation release notes](/developer-apis/dictation-release-notes.html) to see what changed. When **Update available** appears, choose **Download and Install**. You can also open **Settings**, choose **About & updates** and select **Check for updates**. In older versions, look at the bottom of Settings.
