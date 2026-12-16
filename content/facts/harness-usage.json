@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "owner": "TritonAI",
+  "source": "UC San Diego Plausible Stats API, tritonai-harness, client.turn.requested",
+  "measurementPeriod": {
+    "start": "2026-09-30",
+    "end": "2026-12-15",
+    "timeZone": "America/Los_Angeles"
+  },
+  "generatedAt": "2026-12-16T21:33:46.341976+00:00",
+  "lastReviewed": "2026-12-16",
+  "dataClassification": "Public aggregate counts only. No installation identifiers or conversation content.",
+  "canonicalUrl": "/developer-apis/index.html#harness-usage",
+  "relatedSlides": [
+    "ai-engagement-at-scale"
+  ],
+  "definitions": {
+    "active": "An installation is active if it sends at least one request during the period. One person can use several installations. Reinstalling the app can create a new identifier.",
+    "requests": "A request is a message or instruction sent through Harness. A single request can lead to several Gateway calls.",
+    "repeat": "Repeat use measures the share of installations active in the earlier period that were also active in the later period.",
+    "average": "Requests per installation equals total requests divided by active installations in the same period.",
+    "firstSeen": "First seen means the first request recorded since tracking began on September 30, 2026. Returning installations sent a request before that week."
+  },
+  "weekly": [
+    { "end": "2026-10-06", "firstSeen": 45, "returning": 0 },
+    { "end": "2026-10-13", "firstSeen": 49, "returning": 24 },
+    { "end": "2026-10-20", "firstSeen": 57, "returning": 37 },
+    { "end": "2026-10-27", "firstSeen": 59, "returning": 69 },
+    { "end": "2026-11-03", "firstSeen": 60, "returning": 95 },
+    { "end": "2026-11-10", "firstSeen": 60, "returning": 108 },
+    { "end": "2026-11-17", "firstSeen": 64, "returning": 143 },
+    { "end": "2026-11-24", "firstSeen": 62, "returning": 170 },
+    { "end": "2026-12-01", "firstSeen": 23, "returning": 163 },
+    { "end": "2026-12-08", "firstSeen": 76, "returning": 202 },
+    { "end": "2026-12-15", "firstSeen": 73, "returning": 240 }
+  ],
+  "months": [
+    { "start": "2026-10-01", "end": "2026-10-15", "active": 111, "requests": 3489, "retained": null, "calendarEnd": "2026-10-31", "calendarRequests": 13542 },
+    { "start": "2026-11-01", "end": "2026-11-15", "active": 240, "requests": 10841, "retained": 53, "calendarEnd": "2026-11-30", "calendarRequests": 25968 },
+    { "start": "2026-12-01", "end": "2026-12-15", "active": 402, "requests": 21125, "retained": 170, "calendarEnd": "2026-12-15", "calendarRequests": 21125 }
+  ]
+}

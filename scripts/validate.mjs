@@ -242,6 +242,7 @@ for (const asset of files.filter((file) => file.endsWith(".svg"))) {
 }
 const roadmapContent = JSON.parse(await readFile(path.join(CONTENT_DIR, "roadmap/milestones.json"), "utf8"));
 const factsContent = JSON.parse(await readFile(path.join(CONTENT_DIR, "facts/public-facts.json"), "utf8"));
+const harnessUsageContent = JSON.parse(await readFile(path.join(CONTENT_DIR, "facts/harness-usage.json"), "utf8"));
 const gatewayUsageContent = JSON.parse(await readFile(path.join(CONTENT_DIR, "facts/gateway-usage.json"), "utf8"));
 const harnessInstallerContent = JSON.parse(await readFile(path.join(CONTENT_DIR, "harness/installer.json"), "utf8"));
 const harnessReleasesContent = JSON.parse(await readFile(path.join(CONTENT_DIR, "harness/releases.json"), "utf8"));
@@ -1102,6 +1103,7 @@ for (const page of htmlFiles) {
       "workflow-automation",
       "built-on-tritonai",
       "gateway-usage",
+      "harness-usage",
       "service-ladder",
       "builder-resources",
       "build-start"
@@ -1213,6 +1215,13 @@ for (const page of htmlFiles) {
       serviceLadder.text().includes("*.tritonai.ucsd.edu")
     ) {
       contentFindings.push({ source: route, issue: "Public service ladder must not include internal volume estimates or tentative hosting domains" });
+    }
+    const harness = $("#gateway-usage").next("#harness-usage");
+    if (harness.length !== 1 || harness.find(".gateway-usage-metrics > li").length !== 4 ||
+        harness.find(".harness-week").length !== harnessUsageContent.weekly.length ||
+        harness.find(".harness-requests li").length !== 2 * harnessUsageContent.months.length ||
+        harness.find(".harness-week input:checked").length !== 1) {
+      contentFindings.push({ source: route, issue: "Harness metrics and charts must follow Gateway usage and match the reporting periods" });
     }
     const gatewayUsage = $("#gateway-usage");
     if (gatewayUsage.length !== 1 || gatewayUsage.find(".gateway-usage-metrics > li").length !== (gatewayUsageContent.metrics || []).length) {

@@ -6,6 +6,7 @@ import matter from "gray-matter";
 import MarkdownIt from "markdown-it";
 import { loadCatalog, renderSection } from "./lib/model-catalog.mjs";
 import { HARNESS_RELEASE_PAGE, releaseFragment, releaseSummaryIssues, guidedInstallerIssues } from "./lib/harness-releases.mjs";
+import { renderHarnessUsage } from "./lib/harness-usage.mjs";
 import { applyHarnessPageMetadata } from "./lib/harness-page-metadata.mjs";
 import { copyMirroredSites, MIRRORED_SITES } from "./lib/mirrored-sites.mjs";
 import { STABLE_FEATURES_FILE, applyHarnessFeatureMap, stableFeatureIssues } from "./lib/harness-features.mjs";
@@ -1537,6 +1538,7 @@ function transformHtml(html, relativePath, context) {
   });
   $("[data-public-facts='true']").html(renderPublicFacts(context.facts.facts));
   $("[data-gateway-usage='true']").html(renderGatewayUsage(context.gatewayUsage));
+  $("[data-harness-usage='true']").html(harnessUsageHtml);
   $("[data-skills-library='true']").html(renderSkillsLibrary(context.skills));
   if (route.startsWith("/developer-apis/") || route === "/skills/index.html") {
     const main = $("main#main-content").addClass("build-guide");
@@ -1699,6 +1701,9 @@ const facts = await readJson(path.join(CONTENT_DIR, "facts/public-facts.json"));
 const skills = await readJson(SKILLS_FILE);
 const homeHero = await readJson(HOME_HERO_FILE);
 const gatewayUsage = await readJson(GATEWAY_USAGE_FILE);
+const harnessUsage = await readJson(path.join(CONTENT_DIR, "facts/harness-usage.json"));
+requireFields(harnessUsage, ["owner", "source", "measurementPeriod", "lastReviewed", "dataClassification", "canonicalUrl", "relatedSlides", "definitions", "weekly", "months"], "content/facts/harness-usage.json");
+const harnessUsageHtml = renderHarnessUsage(harnessUsage, escapeHtml);
 const harnessInstaller = await readJson(HARNESS_INSTALLER_FILE);
 const harnessReleases = await readJson(path.join(CONTENT_DIR, "harness/releases.json"));
 const harnessReleaseSummaries = await readJson(path.join(CONTENT_DIR, "harness/release-summaries.json"));

@@ -3,9 +3,9 @@ title: Build with TritonAI
 path: /developer-apis/index.html
 description: Start with TritonAI Harness for everyday work on your computer, then connect an application or workflow through the TritonAI Gateway.
 eyebrow: TritonAI Harness and Gateway
-lastReviewed: 2026-12-13
+lastReviewed: 2026-12-16
 audiences: [developers, researchers, staff, leaders, students]
-source: TritonAI developer documentation, API access intake and funding guidance, UC Protection Level Classification, TritonAI strategy presentation, ITS-TritonAI n8n service documentation, TritonAI Harness stable documentation, the public Model Hub reviewed October 2, 2026, and RAIN student Gateway intake confirmed November 19, 2026
+source: TritonAI developer documentation, API access intake and funding guidance, UC Protection Level Classification, TritonAI strategy presentation, ITS-TritonAI n8n service documentation, TritonAI Harness stable documentation, the public Model Hub reviewed October 2, 2026, RAIN student Gateway intake confirmed November 19, 2026, and aggregate Harness activity from Plausible
 canonicalUrl: /developer-apis/index.html
 relatedSlides: [tritonai-developer-api-program, tritongpt-secure-scalable-ai-platform, campus-app-hosting-intake, cabinet-people-10-domain-expert, harness-memory-architecture]
 landingHub: true
@@ -55,7 +55,8 @@ bannerMode: abstract
 <a href="/developer-apis/harness-release-notes.html">Release notes</a>
 <a href="/developer-apis/dsmlp-datahub.html">Course computing</a>
 <a href="#built-on-tritonai">Campus examples</a>
-<a href="#gateway-usage">Usage</a>
+<a href="#gateway-usage">Gateway usage</a>
+<a href="#harness-usage">Harness usage</a>
 <a href="#service-ladder">Hosting</a>
 </nav>
 </section>
@@ -191,6 +192,14 @@ bannerMode: abstract
 <div data-gateway-usage="true"></div>
 
 </section>
+
+<!-- AGENT_SECTION: metrics -->
+<section class="hub-section harness-usage" id="harness-usage" aria-labelledby="harness-usage-heading">
+
+<div data-harness-usage="true"></div>
+
+</section>
+<!-- END_AGENT_SECTION -->
 
 <section class="hub-section hub-section-sand hub-full-bleed hosting-lanes-section" id="service-ladder" aria-labelledby="service-ladder-heading">
 <div class="container">

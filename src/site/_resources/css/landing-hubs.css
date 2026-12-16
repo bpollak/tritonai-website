@@ -3077,6 +3077,226 @@ main#main-content .home-main-content #harness-training .btn {
   padding-left: 16px;
 }
 
+/* Harness activity uses the same headline and chart palette as Gateway usage. */
+.harness-usage {
+  border-top: 1px solid var(--triton-border);
+  scroll-margin-top: 12px;
+}
+
+.harness-usage small b {
+  color: #00675b;
+}
+
+.harness-charts {
+  display: grid;
+  gap: 36px;
+  grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
+  font-variant-numeric: tabular-nums;
+}
+
+.harness-charts > div + div {
+  border-left: 1px solid #50637b;
+  padding-left: 36px;
+}
+
+.harness-charts h3 {
+  font-size: 24px;
+  line-height: 1.25;
+}
+
+.harness-charts .gateway-usage-legend,
+.harness-period {
+  display: flex;
+  align-items: center;
+  min-height: 40px;
+  margin: 12px 0 22px;
+}
+
+.harness-return,
+.harness-track span {
+  background: var(--triton-bright-blue);
+}
+
+.harness-new {
+  background: var(--triton-gold);
+}
+
+.harness-weeks {
+  display: flex;
+  position: relative;
+  padding-bottom: 46px;
+}
+
+.harness-charts label {
+  cursor: pointer;
+  margin: 0;
+  font-size: 14px;
+  font-weight: 400;
+  color: #fff;
+}
+
+.harness-week {
+  flex: 1;
+  min-width: 0;
+  text-align: center;
+}
+
+.harness-charts input {
+  position: absolute;
+  opacity: 0;
+  width: 1px;
+  height: 1px;
+}
+
+.harness-column {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  height: 166px;
+  padding: 0 15%;
+  border-bottom: 1px solid #8594a6;
+}
+
+.harness-column b {
+  padding-bottom: 5px;
+  line-height: 18px;
+  flex: none;
+  color: #fff;
+}
+
+.harness-column span {
+  flex: none;
+}
+
+.harness-tick {
+  display: block;
+  padding-top: 8px;
+  font-size: 13px;
+  color: #d9f2f5;
+}
+
+.harness-reading {
+  display: none;
+  position: absolute;
+  inset: auto 0 0;
+  color: #fff;
+  text-align: left;
+  font-size: 15px;
+  pointer-events: none;
+}
+
+.harness-week input:checked ~ .harness-reading {
+  display: block;
+}
+
+.harness-week input:checked ~ .harness-tick,
+.harness-week:hover .harness-tick {
+  color: var(--triton-gold);
+  font-weight: 700;
+}
+
+.harness-charts input:focus-visible + span {
+  outline: 3px solid #fff;
+  outline-offset: 3px;
+}
+
+.harness-period {
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.harness-period span {
+  display: block;
+  border: 1px solid #9cadc0;
+  padding: 7px 12px;
+  line-height: 20px;
+  font-weight: 700;
+}
+
+.harness-period input:checked + span {
+  color: var(--triton-navy);
+  border-color: var(--triton-gold);
+  background: var(--triton-gold);
+}
+
+.harness-period label:hover span {
+  text-decoration: underline;
+}
+
+.harness-calendar,
+.harness-period:has(label:last-child input:checked) ~ .harness-matched {
+  display: none;
+}
+
+.harness-period:has(label:last-child input:checked) ~ .harness-calendar {
+  display: block;
+}
+
+.harness-requests {
+  padding: 0;
+  list-style: none;
+  margin: 0;
+  display: grid;
+  gap: 20px;
+}
+
+.harness-requests li {
+  display: grid;
+  gap: 7px;
+  grid-template-columns: 1fr auto;
+  font-size: 15px;
+  line-height: 21px;
+}
+
+.harness-requests strong {
+  color: #fff;
+}
+
+.harness-track {
+  grid-column: 1 / -1;
+  height: 20px;
+  background: #354965;
+}
+
+.harness-track span {
+  display: block;
+  height: 100%;
+}
+
+.harness-charts p {
+  color: #d9f2f5;
+  font-size: 14px;
+  margin: 23px 0 0;
+}
+
+.harness-method {
+  padding: 20px;
+  border: 1px solid var(--triton-border);
+  border-top: 0;
+}
+
+.harness-hint { color: #d9f2f5; }
+.harness-week input:checked ~ .harness-tick { text-decoration: underline; text-underline-offset: 3px; }
+
+.harness-method h3 { margin-top: 0; }
+.harness-method p:last-child { margin-bottom: 0; color: #52616b; font-size: 14px; }
+
+@media (max-width: 991px) {
+  .harness-charts { grid-template-columns: minmax(0, 1fr); gap: 24px; }
+  .harness-charts > div + div { border-left: 0; border-top: 1px solid #50637b; padding: 24px 0 0; }
+}
+
+@media (max-width: 600px) {
+  .harness-charts .gateway-usage-legend { row-gap: 6px; }
+  .harness-hint { flex-basis: 100%; }
+  .harness-charts h3 { font-size: 21px; }
+  .harness-column { font-size: 11px; padding: 0 10%; }
+  .harness-weeks { padding-bottom: 65px; }
+  .harness-tick { font-size: 12px; line-height: 16px; word-spacing: 2em; }
+  .harness-reading { font-size: 14px; }
+  .harness-period span { padding: 6px 8px; }
+}
+
 .gateway-usage-section {
   background: #fff;
 }
