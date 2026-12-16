@@ -3,7 +3,7 @@ title: TritonAI Dictation Release Notes
 path: /developer-apis/dictation-release-notes.html
 description: See what changed in TritonAI Dictation for Mac and Windows and learn how to update the pilot app.
 eyebrow: Build with TritonAI
-lastReviewed: 2026-12-15
+lastReviewed: 2026-12-16
 audiences: [staff, faculty, researchers]
 owner: TritonAI
 source: https://github.com/bpollak/tritonai-dictation/releases
@@ -27,6 +27,17 @@ bannerMode: abstract
 </section>
 
 <!-- DICTATION_RELEASES -->
+<section class="hub-section legal-text legal-text-body" aria-labelledby="dictation-0-3-33">
+<p class="home-kicker">Version 0.3.33 · December 16, 2026</p>
+<h2 id="dictation-0-3-33">Faster Right Option start, longer recordings and cleaner transcripts</h2>
+<ul>
+<li>Holding Right Option on Mac starts recording faster when Instant Start is warm, and pressing Escape cancels without turning Instant Start off.</li>
+<li>Long recordings up to five minutes are now on by default, with automatic audio chunking for multi-minute dictations and a brief post-release grace window so final words aren&#x27;t clipped.</li>
+<li>Longer phrases stay verbatim and insert reliably up to 16,384 characters in web and desktop editors on Mac and Windows.</li>
+<li>Sentence capitalization after periods, question marks and exclamation points is now fixed automatically.</li>
+</ul>
+</section>
+
 <section class="hub-section legal-text legal-text-body" aria-labelledby="dictation-0-3-32">
 <p class="home-kicker">Version 0.3.32 · December 15, 2026</p>
 <h2 id="dictation-0-3-32">Faster starts and simpler setup</h2>
