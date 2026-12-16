@@ -32,6 +32,10 @@ const standaloneRoutes = new Set([
   "/training/harness/index.html",
   "/presentations/managing-the-tritonai-website.html",
   "/dictation/index.html",
+  "/dictation/guide.html",
+  "/dictation/release-notes.html",
+  "/dictation/privacy.html",
+  "/dictation/terms.html",
   "/tritongpt/bgpt-chat-generator/index.html",
 ]);
 const unlistedStandaloneRoutes = new Set(standaloneRoutes);
@@ -407,12 +411,16 @@ for (const [index, slide] of (homeHeroContent.slides || []).entries()) {
 }
 const generatedPaths = new Set([
   ...pageContent.entries.map((entry) => entry.path),
-  ...useCaseContent.entries.map((entry) => entry.canonicalUrl),
+  ...useCaseContent.entries.map((entry) => entry.path || entry.canonicalUrl),
   "/use-cases/index.html",
   "/about/roadmap.html",
   "/404.html",
 ].map(normalizeRoute));
-const useCaseByRoute = new Map(useCaseContent.entries.map((entry) => [normalizeRoute(entry.canonicalUrl), entry]));
+const useCaseByRoute = new Map(
+  useCaseContent.entries
+    .filter((entry) => !entry.redirectTo)
+    .map((entry) => [normalizeRoute(entry.canonicalUrl), entry]),
+);
 const landingHubPaths = new Set([
   "/",
   "/use-cases/index.html",

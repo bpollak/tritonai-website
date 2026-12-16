@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TritonAI Dictation Setup and Dictation Guide</title>
+  <link rel="icon" href="/_images/dictation/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/_resources/css/dictation.css">
+  <script defer src="/_resources/js/dictation.js"></script>
+</head>
+<body id="top">
+<a class="skip" href="#main-content">Skip to content</a>
+<div id="uc-emergency"></div>
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="/dictation/"><img width="36" height="36" src="/_images/dictation/mark.svg" alt="">TritonAI Dictation</a>
+    <nav id="sections" aria-label="Dictation">
+      <a href="/dictation/">Overview</a>
+      <a href="/dictation/guide.html" aria-current="page">Guide</a>
+      <a href="/dictation/release-notes.html">Release notes</a>
+      <a href="/dictation/privacy.html">Privacy</a>
+      <a href="/dictation/terms.html">Terms</a>
+    </nav>
+    <div class="switch" role="group" aria-label="Show instructions for" hidden>
+      <button type="button" aria-pressed="true" data-os="mac">Mac</button>
+      <button type="button" aria-pressed="false" data-os="win">Windows</button>
+    </div>
+    <button type="button" id="menu" aria-expanded="false" aria-controls="sections" hidden><span>Menu</span><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M2 5h16M2 10h16M2 15h16"/></svg></button>
+  </div>
+</header>
+<main id="main-content" tabindex="-1">
+  <section class="doc-hero" aria-labelledby="guide-title">
+    <div class="wrap">
+      <p class="pill">UC San Diego <span aria-hidden="true">·</span> Desktop pilot</p>
+      <h1 id="guide-title">Setup and dictation guide</h1>
+      <p class="hero-text">Hold <span data-key><kbd>Right Option</kbd> on Mac or <kbd>F8</kbd> on Windows</span>, speak, and your words appear at the cursor. A UC-hosted model transcribes your speech through the TritonAI Gateway.</p>
+      <nav class="jump-links" aria-label="Guide topics">
+        <a class="jump-link" href="#setup-checks">Check your setup</a>
+        <a class="jump-link" href="#how-to-dictate">How to dictate</a>
+        <a class="jump-link" href="#instant-start">Instant Start</a>
+        <a class="jump-link" href="#settings">Settings</a>
+        <a class="jump-link" href="#word-handling">What happens to your words</a>
+        <a class="jump-link" href="#pilot-status">Where the pilot stands</a>
+      </nav>
+    </div>
+  </section>
+
+  <section class="facts" aria-label="At a glance">
+    <ul class="wrap">
+      <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg><span><strong>2 desktop platforms</strong> Apple silicon Mac and Windows x64</span></li>
+      <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/></svg><span><strong>UC-hosted models</strong> Speech and cleanup with cloud fallback off</span></li>
+      <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M10 11v6M14 11v6M6 7l1 13h10l1-13M9 7V4h6v3"/></svg><span><strong>2 min review window</strong> No transcript history kept</span></li>
+    </ul>
+  </section>
+
+  <section class="doc-band" aria-labelledby="why-built">
+    <div class="wrap">
+      <div class="doc-split">
+        <div class="doc-prose">
+          <p class="kicker">Overview</p>
+          <h2 id="why-built">Why it was built</h2>
+          <p>A lot of everyday writing starts as something you could say out loud: notes after a meeting, a reply to a long email, the first draft of a message. TritonAI Dictation lets you speak into the text field you are already using. It is also a small example of what a desktop tool can do with a Gateway key and two UC-hosted models.</p>
+          <p>Need to install Dictation first? <a href="/dictation/#setup">Copy the setup prompt for TritonAI Harness</a> on the overview page.</p>
+        </div>
+        <aside class="doc-aside">
+          <h3>Human review</h3>
+          <p>You review the text in the field or in the app. Dictation never submits the field for you, and a result it cannot confirm is held for your review.</p>
+        </aside>
+      </div>
+      <div class="doc-shots">
+        <figure>
+          <img src="/_images/use-cases/tritonai-dictation-home.webp" alt="Dictation on Mac showing the Right Option shortcut and the Dictate here button" loading="lazy">
+          <figcaption>Hold the key shown on your home screen to dictate in another app. Choose <strong>Dictate here</strong> to record in this window. Choose <strong>Stop</strong> to turn your speech into text or <strong>Cancel</strong> to discard the recording.</figcaption>
+        </figure>
+        <figure>
+          <img src="/_images/use-cases/tritonai-dictation-setup.webp" alt="Setup and diagnostics on Mac showing a connected Gateway, microphone selector, keyboard shortcut check and Test insertion button" loading="lazy">
+          <figcaption>Check your connection and microphone in <strong>Setup &amp; diagnostics</strong>. You can also test your shortcut without recording.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="setup-checks" class="doc-band pale" aria-labelledby="setup-checks-title">
+    <div class="wrap doc-prose">
+      <p class="kicker">First use</p>
+      <h2 id="setup-checks-title">Check your setup</h2>
+      <p>Open <strong>Settings → Setup &amp; diagnostics</strong> and select <strong>Choose a microphone or run checks</strong>.</p>
+      <ol>
+        <li>Choose <strong>Check connection</strong> to verify that your Gateway key has access to speech recognition and AI cleanup. If you do not have a saved connection, choose <strong>Connect</strong>.</li>
+        <li>Choose a microphone. Dictation remembers it on this computer. If it’s missing, reconnect it or choose another one. Select <strong>System default</strong> to clear your choice. <strong>Check mic</strong> shows the input level for up to ten seconds without saving or sending audio.</li>
+        <li>Try the shortcut shown in the window. Look for <strong>Detected</strong>. The shortcut will not record while Setup is open.</li>
+        <li>To try a sample sentence, choose <strong>Test insertion</strong>. Click in a blank text field in another app and use your shortcut within 30 seconds. Check the field, then choose <strong>Done</strong> in Dictation.</li>
+      </ol>
+
+      <h2 id="how-to-dictate">How to dictate</h2>
+      <ol>
+        <li>Click in a text field in the application where you are working.</li>
+        <li>Hold the shortcut. It is <span data-key><kbd>Right Option</kbd> on Mac or <kbd>F8</kbd> on Windows</span> unless you change it. Keep holding it while the microphone gets ready.</li>
+        <li>When the timer appears, your microphone is ready. Start speaking. Release the key when you finish. Your words appear at your cursor.</li>
+      </ol>
+      <p>Allow microphone access when prompted. To insert text in another app, turn on <strong>Insert at the cursor in other apps</strong> in Settings. <span data-only="mac">On a Mac, allow Dictation in <strong>System Settings → Privacy &amp; Security → Accessibility</strong>.</span> Setup includes links to the permission settings.</p>
+      <p>To change the shortcut shown below <strong>Dictate here</strong>, open <strong>Settings → Dictation</strong>.</p>
+      <p>Review your words where you typed them. Dictation never sends the message for you. It skips password fields, read-only fields and highlighted text. If the app cannot confirm insertion, it keeps your transcript for review for up to two minutes. Choose <strong>Dictate here</strong> to record in the Dictation window.</p>
+
+      <h2 id="instant-start">Why the microphone light stays on</h2>
+      <p>Instant Start keeps your microphone ready so you can start speaking sooner. After you dictate, the mic can stay on for up to 15 minutes, even while you use other apps. Each dictation restarts the 15 minutes. Closing the Dictation window keeps the mic ready. On a Mac, opening Dictation can also turn on the mic if you’re connected and have already allowed microphone access. Launch at login leaves the mic off.</p>
+      <p>On Mac, only built-in and USB microphones stay on between recordings. On Windows, a Bluetooth headset may sound different while the mic is on. Keeping the microphone on can use more battery.</p>
+      <p>Dictation discards idle audio. On a Mac, if you press a shortcut key like Right Option while the mic is ready, Dictation briefly holds audio in memory as it checks the shortcut. It includes those sounds in your recording if the shortcut starts one. Otherwise, it discards them.</p>
+      <p>Instant Start has no setting. To turn the mic off sooner, lock your computer, choose <strong>Cancel and clear</strong> in the Dictation menu or quit Dictation. If you’re already recording, choose <strong>Stop</strong> to finish or <strong>Cancel</strong> to discard it. Pressing <kbd>Escape</kbd> cancels the current take without turning Instant Start off.</p>
+    </div>
+  </section>
+
+  <section id="settings" class="doc-band" aria-labelledby="settings-title">
+    <div class="wrap doc-prose">
+      <p class="kicker">Customization</p>
+      <h2 id="settings-title">Choose how Dictation writes</h2>
+      <p>Open <strong>Settings</strong>. Choose a section on the left, or use the menu at the top if your window is small.</p>
+      <ul>
+        <li><strong>Dictation</strong> lets you choose a key, decide whether to hold it down or press it twice, and set your recording length limit. Turn on <strong>Insert at the cursor in other apps</strong> to put text where you are typing.</li>
+        <li><strong>Speech</strong> lets you choose the language you speak.</li>
+        <li><strong>Writing style</strong> shows a sample sentence as you change each option. <strong>Remove filler words</strong> drops sounds like “um.” <strong>Remove false starts</strong> changes “we should, we should go” to “we should go.” The preview uses an example on your device and doesn’t need microphone access.</li>
+        <li><strong>App formatting</strong> lets you choose a different writing style for each supported app.</li>
+        <li><strong>Vocabulary</strong> lets you teach Dictation how to spell names and phrases.</li>
+        <li><strong>Text shortcuts</strong> lets you save a message and insert it by saying a few words.</li>
+        <li><strong>Voice commands</strong> lets you speak punctuation and line breaks. Turn on <strong>Use commands</strong> and say “Ready dictation question mark” to write “Ready?”</li>
+        <li><strong>Setup &amp; diagnostics</strong> lets you manage your TritonAI connection and open the microphone and permission checks.</li>
+        <li><strong>About &amp; updates</strong> has the guide, release notes and links to the privacy statement and terms of use.</li>
+      </ul>
+      <p>In <strong>Writing style</strong>, choose <strong>Email</strong> for a blank line after a greeting, <strong>Chat</strong> to drop the last period in a short message or <strong>Document</strong> to add a capital letter and a final period to a simple sentence. <strong>Automatic by app</strong> matches the app where you use the shortcut, such as Outlook, Teams or Word. For webmail, choose <strong>Email</strong> yourself.</p>
+      <p>Choose <strong>Save settings</strong> once to keep your changes across sections. <strong>Cancel</strong> discards them.</p>
+
+      <h3>Choose the language you speak</h3>
+      <p>In <strong>Settings → Speech</strong>, choose English, Spanish or French and save. This sets the language of your speech. English is the default. Spanish and French keep the original transcription unless you choose <strong>AI prompt</strong>. English cleanup, vocabulary and voice commands stay saved for when you switch back.</p>
+
+      <h3>Organize an AI prompt</h3>
+      <p>Choose <strong>AI prompt</strong> under <strong>Writing style</strong> or for one app under <strong>App formatting</strong>. Say “Draft an email. Context: orientation starts Friday. Keep it brief.” Dictation groups the request under Task, Context and Requirements on your device. It leaves simple requests alone. Review your prompt in the destination app before sending it.</p>
+
+      <h3>Start Dictation when you sign in</h3>
+      <p>Open <strong>Settings → Setup &amp; diagnostics</strong>, turn on <strong>Launch at login</strong> and choose <strong>Save settings</strong>. The next time you sign in, look for Dictation in the Mac menu bar or Windows system tray. It checks for updates and checks your saved connection if you have one. It leaves the microphone off. On Mac, System Settings lists this background item under <strong>TritonAI Dictation</strong>. Turn the switch off and save again to stop automatic startup.</p>
+
+      <h3>Choose a format for one app</h3>
+      <p>In <strong>Settings → App formatting</strong>, choose an app, then a format. For example, choose <strong>Chat</strong> for Teams and <strong>Email</strong> for Outlook. Check the example and choose <strong>Save settings</strong>. Use your dictation shortcut with <strong>Insert at the cursor in other apps</strong> turned on. A browser choice applies to every tab.</p>
+      <p>Choose <strong>No extra formatting</strong> to skip formatting in one app. Choose <strong>Use writing style</strong> and save to remove the exception. Apps without an exception follow the choice in <strong>Writing style</strong>.</p>
+
+      <h3>Use a saved message</h3>
+      <p>In <strong>Settings → Text shortcuts</strong>, enter a name like “my introduction” and the message you want to insert. Choose <strong>Save settings</strong>. Start dictating, say just “insert my introduction” and stop. If you say it as part of a longer sentence, Dictation writes the words you said.</p>
+      <p>You can save up to 20 shortcuts. Each message can be up to 1,500 characters. Choose <strong>Remove</strong> and <strong>Save settings</strong> to delete one. Keep private details out of saved messages.</p>
+
+      <h3>Correct yourself as you speak</h3>
+      <p>In <strong>Settings → Writing style</strong>, turn on <strong>Use spoken corrections</strong>. Say “Let’s meet Tuesday, actually Wednesday” or “Let’s meet Tuesday, I mean Wednesday” to get “Let’s meet Wednesday.” It works with days, months and parts of the day. It leaves names and amounts alone. Choose <strong>Original</strong> to check a change.</p>
+
+      <h3>Dictate a longer message</h3>
+      <p>In <strong>Settings → Dictation</strong>, <strong>Record for up to 5 minutes</strong> is on by default (turn it off to use a 1-minute limit). Choose <strong>Press to start and stop</strong> if you want to let go of the key while speaking. For longer takes, Dictation splits audio cleanly across pauses and stitches the transcript together verbatim. If you reach the limit, open Dictation and choose <strong>Send clip</strong> or <strong>Discard</strong> within 60 seconds. Check long transcripts for missed words.</p>
+
+      <h3>Teach Dictation a spelling</h3>
+      <p>Turn on <strong>Use UC San Diego spellings</strong> in <strong>Vocabulary</strong> for campus names like TritonAI, UCPath and Geisel Library. If you save your own spelling for the same phrase, Dictation uses yours.</p>
+      <p>Choose <strong>Vocabulary</strong> on the main screen or in <strong>Settings</strong>. Under <strong>When you see</strong>, enter the words as they appear in your transcript, such as “triton ai”. Under <strong>Write instead</strong>, enter “TritonAI”. Choose <strong>Save settings</strong>. The next time those words appear together, Dictation uses your spelling. Choose <strong>Original</strong> to compare the result with the speech transcript.</p>
+    </div>
+  </section>
+
+  <section id="word-handling" class="doc-band pale" aria-labelledby="word-handling-title">
+    <div class="wrap doc-prose">
+      <p class="kicker">Privacy and data</p>
+      <h2 id="word-handling-title">What happens to your words</h2>
+      <ul>
+        <li>Audio is held in memory while you speak. The default limit is five minutes, or one minute if you turn off the 5-minute setting. A recording that reaches the cap asks for confirmation before it is sent.</li>
+        <li>Speech goes to a UC-hosted speech-to-text model through the TritonAI Gateway. Cloud fallback is turned off.</li>
+        <li>In English, <strong>Dictate here</strong> has AI cleanup on by default. The shortcut skips it by default. Dictation fixes sentence capitalization locally and skips a second request for text with punctuation or numbers. For plain, unpunctuated speech, a second UC-hosted model can approve an initial capital and a final period. Dictation applies those changes on your device.</li>
+        <li><strong>App formatting</strong> lets you choose a different writing style for each supported app.</li>
+        <li><strong>Vocabulary</strong> lets you save up to 50 phrases on this device. Dictation applies your spellings after transcription and any cleanup, even when you use the shortcut. It never sends the list to the Gateway.</li>
+        <li>Dictation saves text shortcuts in plain text on this device. It applies shortcuts and spoken corrections locally. It does not send your list of shortcuts or saved messages to the Gateway.</li>
+        <li>The app keeps no transcript history. A finished result clears after two minutes.</li>
+        <li>A Gateway key you enter in the app is stored in the macOS Keychain or Windows Credential Manager.</li>
+        <li>The app checks GitHub for a newer version at launch and once a day. Those requests carry no key, audio or text.</li>
+      </ul>
+      <p>Use Dictation only for information your Gateway approval covers. See the <a href="/about/trust-architecture.html#protection-levels">data requirements</a> and the <a href="/dictation/privacy.html">Privacy Statement</a>.</p>
+
+      <h2 id="pilot-status">Where the pilot stands</h2>
+      <p>Dictation is an early pilot, and parts of it will change.</p>
+      <ul>
+        <li>It runs on Apple silicon Macs with macOS 13 or newer and on Windows x64 computers with WebView2.</li>
+        <li>The Mac app is signed with Developer ID and notarized by Apple. The Windows build is unsigned. Device policy may block installation. If it does, leave those protections in place.</li>
+        <li>On Windows, live microphone capture and key entry have not yet been tested on a physical device. Dictation has not been tested on a managed device.</li>
+        <li>Dictation supports English, Spanish and French. Some managed or custom editors may not accept inserted text.</li>
+      </ul>
+      <p>To try it, you need TritonAI Harness and your own Gateway key. Follow the <a href="/dictation/#setup">setup steps</a> to add the installer skill, then ask Harness to “Install TritonAI Dictation.” Harness downloads the verified installer and opens the app. Dictation connects with the key your Harness already uses, so you don’t enter one. Harness does this again whenever it installs or updates Dictation. After that, Dictation runs on its own, so you can quit Harness and keep dictating. Read the <a href="/dictation/release-notes.html">Dictation release notes</a> to see what changed. When <strong>Update available</strong> appears, choose <strong>Download and Install</strong>. You can also open <strong>Settings</strong>, choose <strong>About &amp; updates</strong> and select <strong>Check for updates</strong>. In older versions, look at the bottom of Settings.</p>
+    </div>
+  </section>
+
+  <section class="doc-band" aria-labelledby="guide-resources-title">
+    <div class="wrap">
+      <div class="heading">
+        <p class="kicker">Resources</p>
+        <h2 id="guide-resources-title">More for TritonAI Dictation</h2>
+      </div>
+      <div class="doc-links-grid">
+        <a class="doc-link-card" href="/dictation/#setup">
+          <strong>Set up with Harness</strong>
+          <span>Copy the setup prompt, install Dictation and try the silent demo.</span>
+        </a>
+        <a class="doc-link-card" href="/dictation/release-notes.html">
+          <strong>Read release notes</strong>
+          <span>See what changed in each release and how to update on Mac or Windows.</span>
+        </a>
+        <a class="doc-link-card" href="/dictation/privacy.html">
+          <strong>Privacy Statement</strong>
+          <span>What the app records, sends to the Gateway, stores locally and accesses.</span>
+        </a>
+        <a class="doc-link-card" href="/dictation/terms.html">
+          <strong>Terms of Use</strong>
+          <span>Who may use the pilot, appropriate use and what to expect from pilot software.</span>
+        </a>
+        <a class="doc-link-card" href="/developer-apis/start.html#request-access">
+          <strong>Get a Gateway key</strong>
+          <span>Dictation connects with your own TritonAI Gateway key. The installer contains no key.</span>
+        </a>
+        <a class="doc-link-card" href="https://github.com/bpollak/tritonai-dictation">
+          <strong>Pilot repository on GitHub</strong>
+          <span>Setup prompt, supported platforms, downloads and upgrade notes for the current release.</span>
+        </a>
+      </div>
+    </div>
+  </section>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="footer-row">
+      <a class="brand" href="/dictation/"><img src="/_images/dictation/mark.svg" alt="" width="36" height="36">TritonAI Dictation</a>
+      <nav aria-label="Dictation resources">
+        <a href="/dictation/">Overview</a>
+        <a href="/dictation/guide.html">Setup guide</a>
+        <a href="/dictation/release-notes.html">Release notes</a>
+        <a href="/dictation/privacy.html">Privacy Statement</a>
+        <a href="/dictation/terms.html">Terms of Use</a>
+      </nav>
+    </div>
+    <div class="footer-row campus">
+      <a class="campus-logo" href="https://ucsd.edu/"><img alt="UC San Diego home" width="168" height="32" src="https://cdn.ucsd.edu/developer/decorator/5.0.2/img/ucsd-footer-logo-white.png"></a>
+      <nav aria-label="Campus resources">
+        <a href="/">TritonAI home</a>
+        <a href="https://accessibility.ucsd.edu/">Accessibility</a>
+        <a href="mailto:tritonai@ucsd.edu">Feedback</a>
+      </nav>
+    </div>
+  </div>
+</footer>
+<script src="https://www.ucsd.edu/common/_emergency-broadcast/message.js"></script>
+</body>
+</html>

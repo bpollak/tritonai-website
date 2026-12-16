@@ -51,6 +51,10 @@ const IS_PRODUCTION_BUILD = SITE_BASE_PATH === "";
 const UNLISTED_ROUTES = new Set([
   "/presentations/managing-the-tritonai-website.html",
   "/dictation/index.html",
+  "/dictation/guide.html",
+  "/dictation/release-notes.html",
+  "/dictation/privacy.html",
+  "/dictation/terms.html",
   "/tritongpt/bgpt-chat-generator/index.html",
   "/training/harness/index.html",
 ]);
@@ -386,11 +390,12 @@ const USE_CASE_MEDIA = {
 function renderUseCaseCards(useCases) {
   return `<div class="row agent-card-grid">${useCases
     .map((useCase) => {
+      const href = useCase.cardHref || useCase.canonicalUrl;
       const image = USE_CASE_MEDIA[useCase.slug];
       const imageHtml = image
-        ? `<a class="use-case-card-image" href="${escapeHtml(useCase.canonicalUrl)}"><img alt="${escapeHtml(image.alt)}" class="img-responsive" src="${escapeHtml(useCaseCardSource(image.src))}" width="768" height="432"></a>`
+        ? `<a class="use-case-card-image" href="${escapeHtml(href)}"><img alt="${escapeHtml(image.alt)}" class="img-responsive" src="${escapeHtml(useCaseCardSource(image.src))}" width="768" height="432"></a>`
         : "";
-      return `<div class="col-sm-6 col-md-4"><article class="panel panel-default agent-card use-case-card">${imageHtml}<div class="panel-body"><span class="glyphicon glyphicon-${USE_CASE_ICON_MAP[useCase.slug] || "star"} use-case-card-icon" aria-hidden="true"></span>${renderStatus(useCase.status)}<h2 class="h3"><a href="${escapeHtml(useCase.canonicalUrl)}">${escapeHtml(useCase.title)}</a></h2><p>${escapeHtml(useCase.summary)}</p><p><strong>Measure:</strong> ${escapeHtml(useCase.measurableOutcome)}</p></div></article></div>`;
+      return `<div class="col-sm-6 col-md-4"><article class="panel panel-default agent-card use-case-card">${imageHtml}<div class="panel-body"><span class="glyphicon glyphicon-${USE_CASE_ICON_MAP[useCase.slug] || "star"} use-case-card-icon" aria-hidden="true"></span>${renderStatus(useCase.status)}<h2 class="h3"><a href="${escapeHtml(href)}">${escapeHtml(useCase.title)}</a></h2><p>${escapeHtml(useCase.summary)}</p><p><strong>Measure:</strong> ${escapeHtml(useCase.measurableOutcome)}</p></div></article></div>`;
     })
     .join("")}</div>`;
 }
@@ -412,8 +417,9 @@ function renderUseCaseIndex(useCases) {
     .sort((a, b) => stages.indexOf(a.status) - stages.indexOf(b.status));
   const featuredHtml = featured
     .map((entry) => {
+      const href = entry.cardHref || entry.canonicalUrl;
       const image = USE_CASE_MEDIA[entry.slug];
-      return `<div class="col-md-4"><article class="panel panel-default cms-news-card cms-use-case-card"><a class="cms-news-image" href="${escapeHtml(entry.canonicalUrl)}"><img alt="${escapeHtml(image.alt)}" class="img-responsive" src="${escapeHtml(useCaseCardSource(image.src))}" width="768" height="432"></a><div class="panel-body">${renderStatus(entry.status)}<h3><a href="${escapeHtml(entry.canonicalUrl)}">${escapeHtml(entry.title)}</a></h3><p>${escapeHtml(entry.summary)}</p><p><a class="text-link" href="${escapeHtml(entry.canonicalUrl)}">Explore ${escapeHtml(entry.title)}</a></p></div></article></div>`;
+      return `<div class="col-md-4"><article class="panel panel-default cms-news-card cms-use-case-card"><a class="cms-news-image" href="${escapeHtml(href)}"><img alt="${escapeHtml(image.alt)}" class="img-responsive" src="${escapeHtml(useCaseCardSource(image.src))}" width="768" height="432"></a><div class="panel-body">${renderStatus(entry.status)}<h3><a href="${escapeHtml(href)}">${escapeHtml(entry.title)}</a></h3><p>${escapeHtml(entry.summary)}</p><p><a class="text-link" href="${escapeHtml(href)}">Explore ${escapeHtml(entry.title)}</a></p></div></article></div>`;
     })
     .join("");
   const statusLinks = [...new Set(remaining.map((entry) => entry.status))].map((status) => {
@@ -422,8 +428,9 @@ function renderUseCaseIndex(useCases) {
   }).join("");
   const remainingHtml = remaining
     .map((entry) => {
+      const href = entry.cardHref || entry.canonicalUrl;
       const image = USE_CASE_MEDIA[entry.slug];
-      return `<div class="col-sm-6 col-md-4" id="case-${escapeHtml(entry.slug)}"><article class="panel panel-default cms-news-card cms-use-case-card"><a class="cms-news-image" href="${escapeHtml(entry.canonicalUrl)}"><img alt="${escapeHtml(image.alt)}" class="img-responsive" src="${escapeHtml(useCaseCardSource(image.src))}" width="768" height="432"></a><div class="panel-body">${renderStatus(entry.status)}<h3><a href="${escapeHtml(entry.canonicalUrl)}">${escapeHtml(entry.title)}</a></h3><p>${escapeHtml(entry.summary)}</p><p><a class="text-link" href="${escapeHtml(entry.canonicalUrl)}">Explore ${escapeHtml(entry.title)}</a></p></div></article></div>`;
+      return `<div class="col-sm-6 col-md-4" id="case-${escapeHtml(entry.slug)}"><article class="panel panel-default cms-news-card cms-use-case-card"><a class="cms-news-image" href="${escapeHtml(href)}"><img alt="${escapeHtml(image.alt)}" class="img-responsive" src="${escapeHtml(useCaseCardSource(image.src))}" width="768" height="432"></a><div class="panel-body">${renderStatus(entry.status)}<h3><a href="${escapeHtml(href)}">${escapeHtml(entry.title)}</a></h3><p>${escapeHtml(entry.summary)}</p><p><a class="text-link" href="${escapeHtml(href)}">Explore ${escapeHtml(entry.title)}</a></p></div></article></div>`;
     })
     .join("");
   const anatomyHtml = `<section aria-labelledby="use-case-anatomy-heading" class="landing-section use-case-anatomy-section"><div class="container"><div class="landing-section-heading"><p class="home-kicker">A shared operating pattern</p><h2 id="use-case-anatomy-heading">Anatomy of a supervised workflow</h2><p>Each service solves a different problem. Supported workflows still share the same accountability points.</p></div><figure class="triton-graphic triton-workflow-anatomy" aria-describedby="use-case-anatomy-caption"><ol><li><span class="glyphicon glyphicon-screenshot" aria-hidden="true"></span><strong>Campus need</strong><small>A bounded problem with a named owner</small></li><li><span class="glyphicon glyphicon-lock" aria-hidden="true"></span><strong>Approved inputs</strong><small>Data and sources cleared for the task</small></li><li><span class="glyphicon glyphicon-cog" aria-hidden="true"></span><strong>AI-supported work</strong><small>Models, rules, skills, or automation</small></li><li><span class="glyphicon glyphicon-eye-open" aria-hidden="true"></span><strong>Human review</strong><small>A person checks consequential results or actions</small></li><li><span class="glyphicon glyphicon-stats" aria-hidden="true"></span><strong>Outcome and evidence</strong><small>Measure quality, usefulness, and exceptions</small></li></ol><figcaption id="use-case-anatomy-caption">The service owner remains responsible from the first need through review of the measured outcome.</figcaption></figure></div></section>`;
@@ -1853,6 +1860,20 @@ const useCaseIndex = {
 };
 await writeGeneratedPage(shellHtml, useCaseIndex, renderUseCaseIndex(useCases), generatedByPath, homeHero);
 for (const useCase of useCases) {
+  if (useCase.redirectTo) {
+    await writeGeneratedPage(
+      shellHtml,
+      {
+        ...useCase,
+        path: useCase.path || `/use-cases/${useCase.slug}.html`,
+        eyebrow: "AI use case",
+        description: useCase.summary,
+      },
+      useCase.html,
+      generatedByPath,
+    );
+    continue;
+  }
   await writeGeneratedPage(
     shellHtml,
     { ...useCase, path: useCase.canonicalUrl, eyebrow: "AI use case", description: useCase.summary },

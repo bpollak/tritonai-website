@@ -98,7 +98,43 @@
       "socialImage": "/_images/use-cases/tritonai-dictation-public.webp",
       "socialImageAlt": "TritonAI Dictation for Mac and Windows",
       "robots": "index,follow",
-      "lastModified": "2026-12-13"
+      "lastModified": "2026-12-16"
+    },
+    "/dictation/guide.html": {
+      "title": "TritonAI Dictation Setup and Dictation Guide",
+      "description": "Check your microphone and shortcut, dictate across apps, customize writing style and spellings, and see how TritonAI Dictation handles your words.",
+      "canonicalUrl": "/dictation/guide.html",
+      "socialImage": "/_images/use-cases/tritonai-dictation-public.webp",
+      "socialImageAlt": "TritonAI Dictation setup and dictation guide",
+      "robots": "index,follow",
+      "lastModified": "2026-12-16"
+    },
+    "/dictation/release-notes.html": {
+      "title": "TritonAI Dictation Release Notes",
+      "description": "See what changed in TritonAI Dictation for Mac and Windows and learn how to update the pilot app.",
+      "canonicalUrl": "/dictation/release-notes.html",
+      "socialImage": "/_images/use-cases/tritonai-dictation-public.webp",
+      "socialImageAlt": "TritonAI Dictation release notes",
+      "robots": "index,follow",
+      "lastModified": "2026-12-16"
+    },
+    "/dictation/privacy.html": {
+      "title": "TritonAI Dictation Privacy Statement",
+      "description": "What TritonAI Dictation records, what it sends to the TritonAI Gateway, what it keeps on your computer, and the permissions it uses.",
+      "canonicalUrl": "/dictation/privacy.html",
+      "socialImage": "/_images/use-cases/tritonai-dictation-public.webp",
+      "socialImageAlt": "TritonAI Dictation Privacy Statement",
+      "robots": "index,follow",
+      "lastModified": "2026-12-16"
+    },
+    "/dictation/terms.html": {
+      "title": "TritonAI Dictation Terms of Use",
+      "description": "Who may use the TritonAI Dictation pilot, what it may be used for, and what to expect from pilot software.",
+      "canonicalUrl": "/dictation/terms.html",
+      "socialImage": "/_images/use-cases/tritonai-dictation-public.webp",
+      "socialImageAlt": "TritonAI Dictation Terms of Use",
+      "robots": "index,follow",
+      "lastModified": "2026-12-16"
     },
     "/training/harness/index.html": {
       "title": "TritonAI Harness Training",
