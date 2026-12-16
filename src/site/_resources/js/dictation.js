@@ -97,13 +97,16 @@
   }
   // Every Mac and Windows switch on the page stays in step. Without
   // JavaScript the page shows both platforms.
-  const platforms = [...document.querySelectorAll(".switch")];
+  const platforms = [...document.querySelectorAll(".switch.platform")];
   function changePlatform(os) {
     const mac = os === "mac";
     for (const group of platforms) select(group, group.querySelector(`[data-os="${os}"]`));
-    const keycap = document.createElement("kbd");
-    keycap.textContent = mac ? "Right Option" : "F8";
-    document.querySelector('[data-key="talk"]').replaceChildren(keycap, mac ? " on Mac" : " on Windows");
+    for (const slot of document.querySelectorAll("[data-key]")) {
+      const keycap = document.createElement("kbd");
+      keycap.textContent = mac ? "Right Option" : "F8";
+      slot.replaceChildren(keycap, mac ? " on Mac" : " on Windows");
+    }
+    try { localStorage.setItem("dictation-platform", os); } catch {}
     for (const item of document.querySelectorAll("[data-mac][data-win]")) {
       item.textContent = mac ? item.dataset.mac : item.dataset.win;
     }
@@ -117,7 +120,9 @@
       button.addEventListener("click", () => changePlatform(button.dataset.os));
     }
   }
-  changePlatform(/Windows/i.test(navigator.userAgent) ? "win" : "mac");
+  let saved = null;
+  try { saved = localStorage.getItem("dictation-platform"); } catch {}
+  changePlatform(saved === "mac" || saved === "win" ? saved : /Windows/i.test(navigator.userAgent) ? "win" : "mac");
 
   const requests = document.querySelector(".requests");
   requests.hidden = false;

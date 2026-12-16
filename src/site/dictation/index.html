@@ -14,6 +14,10 @@
 <header>
   <div class="wrap bar">
     <a class="brand" href="#top"><img width="38" height="38" src="/_images/dictation/mark.svg" alt="">TritonAI Dictation</a>
+    <div class="switch platform" role="group" aria-label="Show instructions for" hidden>
+      <button type="button" aria-pressed="true" data-os="mac">Mac</button>
+      <button type="button" aria-pressed="false" data-os="win">Windows</button>
+    </div>
     <button type="button" id="menu" aria-expanded="false" aria-controls="sections" hidden>Menu <svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M2 5h16M2 10h16M2 15h16"/></svg></button>
     <nav id="sections" aria-label="Dictation">
       <a href="#how">How it works</a>
@@ -63,10 +67,6 @@
     <div class="wrap">
       <div class="row">
         <div><p class="kicker">How it works</p><h2 id="how-title">From speech to text</h2></div>
-        <div class="switch" role="group" aria-label="Show instructions for" hidden>
-          <button type="button" aria-pressed="true" data-os="mac">Mac</button>
-          <button type="button" aria-pressed="false" data-os="win">Windows</button>
-        </div>
       </div>
       <ol class="steps">
         <li>
@@ -119,10 +119,6 @@
         <p class="kicker">Setup</p>
         <h2 id="setup-title">Get TritonAI Dictation</h2>
         <p>The pilot is for UC San Diego employees and students with a <a href="/developer-apis/start.html#request-access">TritonAI Gateway key</a>. Use <a href="/developer-apis/harness.html">TritonAI Harness</a> to install Dictation. After that, it runs on its own.</p>
-        <div class="switch" role="group" aria-label="Show setup steps for" hidden>
-          <button type="button" aria-pressed="true" data-os="mac">Mac</button>
-          <button type="button" aria-pressed="false" data-os="win">Windows</button>
-        </div>
         <ol class="enable">
           <li>Open TritonAI Harness on the computer where you want to dictate.</li>
           <li>Start a new chat and paste the setup prompt.</li>
@@ -157,7 +153,7 @@
           <p>Use it in email, chat, documents and other editable fields. Click where you want your words to appear and leave the text unselected. Dictation skips password fields and read-only fields. Some editors block insertion.</p>
         </details>
         <details><summary>How do I type into another app?</summary>
-          <p>In Dictation settings, turn on <strong>Insert at the cursor in other apps</strong>. On a Mac, allow Accessibility access when prompted. Choose <strong>Hide to menu bar</strong> on Mac or <strong>Hide to system tray</strong> on Windows. Click a text field and hold your dictation key while you speak.</p>
+          <p>In Dictation settings, turn on <strong>Insert at the cursor in other apps</strong>. <span data-only="mac">On a Mac, allow Accessibility access when prompted, then choose <strong>Hide to menu bar</strong>.</span> <span data-only="win">On Windows, choose <strong>Hide to system tray</strong>.</span> Click a text field and hold <span data-key="faq"><kbd>Right Option</kbd> on Mac or <kbd>F8</kbd> on Windows</span> while you speak.</p>
         </details>
         <details><summary>Can I change the shortcut?</summary>
           <p>Yes. Open <strong>Settings → Dictation</strong>, choose a key and select <strong>Save settings</strong>.</p>
