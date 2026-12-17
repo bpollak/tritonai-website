@@ -44,7 +44,7 @@ export function renderHarnessUsage(data, escapeHtml) {
   const days = Number(current.end.slice(-2));
   const year = current.end.slice(0, 4);
   const metrics = [
-    [number(current.active), "Active installations", change(current.active, prior.active), number(prior.active)],
+    [number(current.active), `Active installations<br>${range(current.start, current.end)}, ${year}`, change(current.active, prior.active), number(prior.active)],
     [number(current.requests), "Requests sent", change(current.requests, prior.requests), number(prior.requests)],
     [repeat.toFixed(1) + "%", "Repeat use", repeat - priorRepeat, priorRepeat.toFixed(1) + "%", " percentage points"],
     [average(current).toFixed(2), "Requests per installation", change(average(current), average(prior)), average(prior).toFixed(2)]
