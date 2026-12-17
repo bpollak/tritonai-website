@@ -3,10 +3,10 @@ title: TritonAI Harness
 path: /developer-apis/harness.html
 description: Use TritonAI Harness to work with local files and approved campus tools. Get a Gateway key, install the desktop app and practice with sample files.
 eyebrow: Build with TritonAI
-lastReviewed: 2026-12-14
+lastReviewed: 2026-12-16
 audiences: [staff, faculty, researchers, developers]
 owner: TritonAI
-source: "TritonAI Harness stable release notes and tagged user documentation; packaged plugin composition; UC San Diego AI service guidance"
+source: "TritonAI Harness stable release notes and tagged user documentation; packaged plugin composition; UC San Diego AI service guidance; aggregate Harness activity from Plausible"
 canonicalUrl: /developer-apis/harness.html
 relatedSlides: [Citizen Developer Ecosystem, Reusable Skills and MCP, platform-architecture]
 landingHub: true
@@ -24,6 +24,7 @@ bannerMode: abstract
 <a class="btn btn-primary" href="/developer-apis/start.html#request-access">Get a Gateway key</a>
 <a class="btn btn-default" href="/developer-apis/start.html#harness">Install Harness</a>
 </div>
+<div class="build-links"><a href="#harness-usage">Harness adoption and usage</a></div>
 </div>
 <figure class="panel panel-primary process-panel" aria-labelledby="harness-flow-title">
 <figcaption class="panel-heading" id="harness-flow-title">How a task works in Harness</figcaption>
@@ -518,6 +519,14 @@ Data classification
 </div>
 </div>
 </section>
+
+<!-- AGENT_SECTION: metrics -->
+<section class="hub-section harness-usage" id="harness-usage" aria-labelledby="harness-usage-heading">
+
+<div data-harness-usage="true"></div>
+
+</section>
+<!-- END_AGENT_SECTION -->
 
 <section class="hub-section hub-subscribe" aria-labelledby="privacy-callout-heading">
 <div class="row hub-split hub-split-align-center">

@@ -1103,7 +1103,6 @@ for (const page of htmlFiles) {
       "workflow-automation",
       "built-on-tritonai",
       "gateway-usage",
-      "harness-usage",
       "service-ladder",
       "builder-resources",
       "build-start"
@@ -1216,12 +1215,8 @@ for (const page of htmlFiles) {
     ) {
       contentFindings.push({ source: route, issue: "Public service ladder must not include internal volume estimates or tentative hosting domains" });
     }
-    const harness = $("#gateway-usage").next("#harness-usage");
-    if (harness.length !== 1 || harness.find(".gateway-usage-metrics > li").length !== 4 ||
-        harness.find(".harness-week").length !== harnessUsageContent.weekly.length ||
-        harness.find(".harness-requests li").length !== 2 * harnessUsageContent.months.length ||
-        harness.find(".harness-week input:checked").length !== 1) {
-      contentFindings.push({ source: route, issue: "Harness metrics and charts must follow Gateway usage and match the reporting periods" });
+    if ($("[data-harness-usage]").length || $(`a#harness-usage[href='${prefix}${harnessUsageContent.canonicalUrl}']`).length !== 1) {
+      contentFindings.push({ source: route, issue: "Build must link to the Harness usage section without duplicating its charts" });
     }
     const gatewayUsage = $("#gateway-usage");
     if (gatewayUsage.length !== 1 || gatewayUsage.find(".gateway-usage-metrics > li").length !== (gatewayUsageContent.metrics || []).length) {
@@ -1229,6 +1224,16 @@ for (const page of htmlFiles) {
     }
     if (gatewayUsage.find(".gateway-usage-month").length !== gatewayMonths.length || gatewayUsage.find("tbody tr").length !== gatewayMonths.length) {
       contentFindings.push({ source: route, issue: "Gateway usage chart or table does not match structured monthly data" });
+    }
+  }
+  if (route === "/developer-apis/harness.html") {
+    const harness = $("section#harness-usage");
+    if (harnessUsageContent.canonicalUrl !== `${route}#harness-usage` ||
+        harness.length !== 1 || harness.find(".gateway-usage-metrics > li").length !== 4 ||
+        harness.find(".harness-week").length !== harnessUsageContent.weekly.length ||
+        harness.find(".harness-requests li").length !== 2 * harnessUsageContent.months.length ||
+        harness.find(".harness-week input:checked").length !== 1) {
+      contentFindings.push({ source: route, issue: "Harness metrics and charts must appear on the Harness page and match the reporting periods" });
     }
   }
   if (route === "/developer-apis/start.html") {

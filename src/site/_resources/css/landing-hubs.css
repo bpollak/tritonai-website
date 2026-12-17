@@ -3135,6 +3135,11 @@ main#main-content .home-main-content #harness-training .btn {
   color: #fff;
 }
 
+/* Let Decorator's FastClick handle the label directly so it activates the radio. */
+.harness-charts label > span {
+  pointer-events: none;
+}
+
 .harness-week {
   flex: 1;
   min-width: 0;
@@ -3186,7 +3191,6 @@ main#main-content .home-main-content #harness-training .btn {
   text-align: left;
   font-size: 15px;
   line-height: 1.45;
-  pointer-events: none;
 }
 
 .harness-reading b { display: inline-block; text-wrap: balance; }

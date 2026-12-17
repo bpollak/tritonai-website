@@ -1,6 +1,6 @@
 import { mkdir, readFile, writeFile } from "node:fs/promises";
 import path from "node:path";
-import { chromium } from "playwright";
+import { chromium, devices } from "playwright";
 import { ROOT, listDistRoutes } from "./ux-agent/lib.mjs";
 import { isMirrored } from "./lib/mirrored-sites.mjs";
 import { axeResults, interactionChecks, interactionChecksWithRetry, startDistServer, visit } from "./ux-agent/browser.mjs";
@@ -20,6 +20,29 @@ const browser = await chromium.launch({ headless: true });
 const context = await browser.newContext({ reducedMotion: "reduce" });
 const page = await context.newPage();
 const pages = [];
+
+async function checkHarnessChartTaps(url) {
+  // A narrow desktop viewport alone does not exercise the Decorator's FastClick handler.
+  const phone = await browser.newPage(devices["iPhone 13"]);
+  try {
+    await visit(phone, url);
+    const calendar = phone.getByRole("radio", { name: "Calendar totals" });
+    await phone.locator(".harness-period label").filter({ has: calendar }).tap();
+    if (!await calendar.isChecked() || !await phone.locator(".harness-calendar").isVisible()
+      || await phone.locator(".harness-matched").isVisible()) {
+      throw new Error("Tapping Calendar totals did not switch the monthly requests chart");
+    }
+    // Keep distinct taps outside FastClick's double-tap suppression interval.
+    await phone.waitForTimeout(250);
+    const week = phone.locator(".harness-week").first();
+    await week.tap();
+    if (!await week.locator("input").isChecked() || !await week.locator(".harness-reading").isVisible()) {
+      throw new Error("Tapping a week did not show its installation counts");
+    }
+  } finally {
+    await phone.close();
+  }
+}
 
 async function homeHeroLayoutChecks(page) {
   const originalViewport = page.viewportSize();
@@ -84,6 +107,7 @@ try {
       await page.setViewportSize({ width, height: 1000 });
       try {
         const url = `${server.origin}${route}`;
+        if (route === "/developer-apis/harness.html" && width === 390) await checkHarnessChartTaps(url);
         await visit(page, url, { settleMs: 150 });
         // Build reference content must be visible on arrival, including API identifiers.
         if (await page.locator("main.build-guide details").count()) {
