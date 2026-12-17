@@ -1,0 +1,148 @@
+WEBVTT
+
+00:00:00.602 --> 00:00:02.740
+Let’s set up TritonAI Dictation
+
+00:00:02.745 --> 00:00:05.186
+and write your first message by voice.
+
+00:00:05.895 --> 00:00:09.900
+Before you start,
+open TritonAI Harness on your computer.
+
+00:00:10.462 --> 00:00:14.736
+Make sure Harness is connected
+with your own TritonAI Gateway key.
+
+00:00:15.295 --> 00:00:18.383
+On the Dictation website,
+choose Set up with Harness.
+
+00:00:19.395 --> 00:00:22.319
+Select your computer,
+then click Copy prompt.
+
+00:00:23.262 --> 00:00:26.745
+Start a new chat in Harness.
+Paste the prompt and send it.
+
+00:00:27.662 --> 00:00:29.580
+Review the installation steps.
+
+00:00:29.585 --> 00:00:33.965
+Approve them to let Harness download,
+check, and open Dictation.
+
+00:00:34.662 --> 00:00:38.584
+Harness uses the key you already have.
+Keep your key out of chat.
+
+00:00:39.129 --> 00:00:41.807
+Look for the green dot
+and the word Connected.
+
+00:00:41.812 --> 00:00:44.291
+Once you see it, you can quit Harness.
+
+00:00:45.195 --> 00:00:48.758
+On a Mac, if you see
+Use campus key, click it to reconnect.
+
+00:00:49.329 --> 00:00:53.657
+If you see Connect, open it and enter
+your key directly in Dictation.
+
+00:00:54.229 --> 00:00:57.427
+On a Mac, click
+Open Accessibility if it appears.
+
+00:00:57.432 --> 00:01:00.236
+This lets Dictation type in other apps.
+
+00:01:01.095 --> 00:01:04.503
+In System Settings,
+turn on TritonAI Dictation.
+
+00:01:04.508 --> 00:01:06.464
+Then go back to the app.
+
+00:01:07.162 --> 00:01:11.351
+If the setup window isn’t already open,
+click the settings icon.
+
+00:01:11.895 --> 00:01:13.913
+Select Setup and diagnostics,
+
+00:01:13.918 --> 00:01:16.686
+then choose a microphone or run checks.
+
+00:01:17.529 --> 00:01:20.989
+Pick the microphone you want
+to use, then click Check mic.
+
+00:01:21.562 --> 00:01:24.840
+If your computer asks for
+microphone access, allow it.
+
+00:01:24.845 --> 00:01:26.746
+Then click Check mic again.
+
+00:01:27.295 --> 00:01:31.006
+Say a few words.
+When you see the bar move, click End check.
+
+00:01:31.695 --> 00:01:34.023
+To test your shortcut,
+hold the Option key
+
+00:01:34.028 --> 00:01:37.212
+on the right side of your
+keyboard, then let go.
+
+00:01:37.562 --> 00:01:38.690
+Look for Detected.
+
+00:01:38.695 --> 00:01:42.154
+While setup is open,
+the shortcut won’t record you.
+
+00:01:42.729 --> 00:01:44.830
+Next, click Test insertion.
+
+00:01:45.395 --> 00:01:49.003
+Within thirty seconds, click
+in a blank TextEdit document.
+
+00:01:49.008 --> 00:01:52.580
+Hold your shortcut,
+then release it without speaking.
+
+00:01:52.995 --> 00:01:56.577
+You should see a sample
+sentence about a revised agenda.
+
+00:01:57.362 --> 00:02:01.531
+Go back to Dictation and click
+I see the text. That closes setup.
+
+00:02:02.429 --> 00:02:05.704
+Now click in an empty message
+and hold your shortcut.
+
+00:02:06.082 --> 00:02:08.217
+When the timer appears, start speaking.
+
+00:02:08.549 --> 00:02:10.517
+[Example] Friday at ten works for me.
+
+00:02:10.729 --> 00:02:14.000
+Release the key. Your words
+appear right at the cursor.
+
+00:02:14.362 --> 00:02:17.686
+Give your message a quick read.
+You decide when to send it.
+
+00:02:18.359 --> 00:02:22.253
+For more help, open the setup
+guide on the Dictation website.

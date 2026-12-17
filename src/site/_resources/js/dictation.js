@@ -49,7 +49,10 @@
       for (const item of document.querySelectorAll("[data-mac][data-win]")) {
         item.textContent = mac ? item.dataset.mac : item.dataset.win;
       }
-      for (const item of document.querySelectorAll("[data-only]")) item.hidden = item.dataset.only !== os;
+      for (const item of document.querySelectorAll("[data-only]")) {
+        item.hidden = item.dataset.only !== os;
+        if (item.hidden) item.querySelector("video")?.pause();
+      }
       try { localStorage.setItem("dictation-platform", os); } catch {}
     }
     platform.hidden = false;
@@ -157,6 +160,46 @@
     button.hidden = false;
     video.controls = false;
     video.classList.add("poster");
+  }
+
+  // The walkthrough follows the same platform choice as the written steps.
+  // Keep native controls for playback and as the no-script fallback.
+  for (const clip of document.querySelectorAll(".setup-clip")) {
+    const movie = clip.querySelector("video");
+    const playButton = clip.querySelector("button");
+    const error = clip.querySelector('[role="status"]');
+    function showControls() {
+      movie.controls = true;
+      if (document.activeElement === playButton) movie.focus({preventScroll:true});
+      playButton.hidden = true;
+    }
+    function showError() {
+      showControls();
+      error.hidden = false;
+    }
+    movie.addEventListener("error", showError);
+    movie.querySelector("source").addEventListener("error", showError);
+    movie.addEventListener("playing", () => { error.hidden = true; });
+    if (!movie.canPlayType("video/mp4") || movie.error) {
+      showError();
+      continue;
+    }
+    playButton.hidden = false;
+    movie.controls = false;
+    playButton.addEventListener("click", async () => {
+      showControls();
+      movie.muted = false;
+      try { await movie.play(); }
+      catch (cause) { if (cause.name !== "AbortError") showError(); }
+    });
+  }
+
+  // Only one narrated video should play at a time.
+  const movies = document.querySelectorAll("#one-key, .setup-clip video");
+  for (const current of movies) {
+    current.addEventListener("play", () => {
+      for (const other of movies) if (other !== current) other.pause();
+    });
   }
 
   // Silent demo

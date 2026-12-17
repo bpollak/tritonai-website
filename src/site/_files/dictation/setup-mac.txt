@@ -1,0 +1,50 @@
+Install and set up TritonAI Dictation on Mac
+
+00:00:00   What you need
+Let’s set up TritonAI Dictation and write your first message by voice.
+Before you start, open TritonAI Harness on your computer.
+Make sure Harness is connected with your own TritonAI Gateway key.
+
+00:00:15   Install with Harness
+On the Dictation website, choose Set up with Harness.
+Select your computer, then click Copy prompt.
+Start a new chat in Harness. Paste the prompt and send it.
+Review the installation steps. Approve them to let Harness download, check, and open Dictation.
+Harness uses the key you already have. Keep your key out of chat.
+
+00:00:38   Connect Dictation
+Look for the green dot and the word Connected. Once you see it, you can quit Harness.
+On a Mac, if you see Use campus key, click it to reconnect.
+If you see Connect, open it and enter your key directly in Dictation.
+On a Mac, click Open Accessibility if it appears. This lets Dictation type in other apps.
+In System Settings, turn on TritonAI Dictation. Then go back to the app.
+
+00:01:06   Check your microphone and shortcut
+If the setup window isn’t already open, click the settings icon.
+Select Setup and diagnostics, then choose a microphone or run checks.
+Pick the microphone you want to use, then click Check mic.
+If your computer asks for microphone access, allow it. Then click Check mic again.
+Say a few words. When you see the bar move, click End check.
+To test your shortcut, hold the Option key on the right side of your keyboard, then let go.
+Look for Detected. While setup is open, the shortcut won’t record you.
+
+00:01:42   Test insertion
+Next, click Test insertion.
+Within thirty seconds, click in a blank TextEdit document. Hold your shortcut, then release it without speaking.
+You should see a sample sentence about a revised agenda.
+Go back to Dictation and click I see the text. That closes setup.
+
+00:02:02   Dictate a message
+Now click in an empty message and hold your shortcut.
+When the timer appears, start speaking.
+Example speaker
+Friday at ten works for me.
+Release the key. Your words appear right at the cursor.
+Give your message a quick read. You decide when to send it.
+
+00:02:17   Setup guide
+For more help, open the setup guide on the Dictation website.
+
+Setup prompt page  https://tritonai.ucsd.edu/dictation/#setup
+Setup guide  https://tritonai.ucsd.edu/dictation/guide.html#setup-checks
+Gateway access  https://tritonai.ucsd.edu/developer-apis/start.html#request-access
