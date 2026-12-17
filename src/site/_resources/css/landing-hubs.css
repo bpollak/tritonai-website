@@ -3124,7 +3124,7 @@ main#main-content .home-main-content #harness-training .btn {
 .harness-weeks {
   display: flex;
   position: relative;
-  padding-bottom: 46px;
+  padding-bottom: 68px;
 }
 
 .harness-charts label {
@@ -3166,12 +3166,15 @@ main#main-content .home-main-content #harness-training .btn {
 
 .harness-column span {
   flex: none;
+  height: var(--share);
 }
 
 .harness-tick {
   display: block;
   padding-top: 8px;
   font-size: 13px;
+  line-height: 1.4;
+  white-space: nowrap;
   color: #d9f2f5;
 }
 
@@ -3182,8 +3185,11 @@ main#main-content .home-main-content #harness-training .btn {
   color: #fff;
   text-align: left;
   font-size: 15px;
+  line-height: 1.45;
   pointer-events: none;
 }
+
+.harness-reading b { display: inline-block; text-wrap: balance; }
 
 .harness-week input:checked ~ .harness-reading {
   display: block;
@@ -3281,7 +3287,7 @@ main#main-content .home-main-content #harness-training .btn {
 .harness-method h3 { margin-top: 0; }
 .harness-method p:last-child { margin-bottom: 0; color: #52616b; font-size: 14px; }
 
-@media (max-width: 991px) {
+@media (max-width: 1199px) {
   .harness-charts { grid-template-columns: minmax(0, 1fr); gap: 24px; }
   .harness-charts > div + div { border-left: 0; border-top: 1px solid #50637b; padding: 24px 0 0; }
 }
@@ -3290,11 +3296,27 @@ main#main-content .home-main-content #harness-training .btn {
   .harness-charts .gateway-usage-legend { row-gap: 6px; }
   .harness-hint { flex-basis: 100%; }
   .harness-charts h3 { font-size: 21px; }
-  .harness-column { font-size: 11px; padding: 0 10%; }
-  .harness-weeks { padding-bottom: 65px; }
-  .harness-tick { font-size: 12px; line-height: 16px; word-spacing: 2em; }
-  .harness-reading { font-size: 14px; }
   .harness-period span { padding: 6px 8px; }
+}
+
+/* Put dates beside the bars when the columns are too narrow for a full week. */
+@media (max-width: 680px) {
+  .harness-weeks { flex-direction: column; padding-bottom: 82px; }
+  .harness-week { display: flex; align-items: center; min-height: 32px; }
+  .harness-tick { order: -1; flex: 0 0 92px; padding: 0; text-align: left; }
+  .harness-tick br { display: none; }
+  .harness-column {
+    position: relative;
+    flex: 1;
+    flex-direction: row-reverse;
+    height: 16px;
+    margin-right: 38px;
+    border: 0;
+    padding: 0;
+  }
+  .harness-column span { width: var(--share); height: 100%; }
+  .harness-column b { position: absolute; left: 100%; width: 38px; padding: 0; text-align: right; }
+  .harness-reading { font-size: 14px; }
 }
 
 .gateway-usage-section {

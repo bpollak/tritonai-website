@@ -2,6 +2,7 @@ import assert from "node:assert/strict";
 
 const day = 86400000;
 const date = new Intl.DateTimeFormat("en-US", { month: "short", day: "numeric", timeZone: "UTC" });
+const weekDates = new Intl.DateTimeFormat("en-US", { month: "short", day: "numeric", year: "numeric", timeZone: "UTC" });
 const range = (start, end) => date.formatRange(new Date(start), new Date(end));
 const number = value => value.toLocaleString("en-US");
 const total = week => week.firstSeen + week.returning;
@@ -53,17 +54,23 @@ export function renderHarnessUsage(data, escapeHtml) {
 
   const peak = Math.max(...weekly.map(total));
   const weeks = weekly.map(w => {
-    const period = range(Date.parse(w.end) - 6 * day, w.end);
-    const summary = `${period} · ${number(w.returning)} returning · ${number(w.firstSeen)} first seen`;
+    const end = new Date(w.end);
+    const start = new Date(end.getTime() - 6 * day);
+    const period = weekDates.formatRange(start, end).replace(/\s*–\s*/g, "–");
+    const tick = start.getUTCMonth() === end.getUTCMonth()
+      ? `${date.format(start).replace(" ", "<br> ")}–${end.getUTCDate()}`
+      : `${date.format(start)}–<br>${date.format(end)}`;
+    const summary = `${period} · ${number(total(w))} active installations`;
+    const breakdown = `${number(w.returning)} returning · ${number(w.firstSeen)} first seen`;
     return `<label class="harness-week">
-      <input type="radio" name="harness-week" aria-label="${period}, ${total(w)} active, ${w.returning} returning, ${w.firstSeen} first seen"${w === weekly.at(-1) ? " checked" : ""}>
+      <input type="radio" name="harness-week" aria-label="${summary} · ${breakdown}"${w === weekly.at(-1) ? " checked" : ""}>
       <span class="harness-column" aria-hidden="true">
         <b>${total(w)}</b>
-        <span class="harness-new" style="height:${percent(w.firstSeen, peak)}%"></span>
-        <span class="harness-return" style="height:${percent(w.returning, peak)}%"></span>
+        <span class="harness-new" style="--share:${percent(w.firstSeen, peak)}%"></span>
+        <span class="harness-return" style="--share:${percent(w.returning, peak)}%"></span>
       </span>
-      <span class="harness-tick" aria-hidden="true">${date.format(new Date(w.end))}</span>
-      <span class="harness-reading" aria-hidden="true">${summary}</span>
+      <span class="harness-tick" aria-hidden="true">${tick}</span>
+      <span class="harness-reading" aria-hidden="true"><b>${summary}</b><br>${breakdown}</span>
     </label>`;
   }).join("");
 
