@@ -86,7 +86,6 @@ export function renderHarnessUsage(data, escapeHtml) {
   }
 
   return `<div class="hub-heading">
-    <p class="home-kicker">${reportingPeriod} compared with ${comparisonPeriod}</p>
     <h2 id="harness-usage-heading">Harness adoption and usage</h2>
     <p>We use Harness activity logs to count requests and active installations. These logs don’t include your prompts or the responses you receive. Read the <a href="/developer-apis/harness-privacy.html">TritonAI Harness Privacy Statement</a>.</p>
   </div>
