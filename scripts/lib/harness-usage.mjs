@@ -44,13 +44,14 @@ export function renderHarnessUsage(data, escapeHtml) {
   const priorRepeat = 100 * prior.retained / base.active;
   const days = Number(current.end.slice(-2));
   const year = current.end.slice(0, 4);
+  const reportingPeriod = `${range(current.start, current.end)}, ${year}`;
   const metrics = [
-    [number(current.active), `Active installations<br>${range(current.start, current.end)}, ${year}`, change(current.active, prior.active), number(prior.active)],
+    [number(current.active), "Active installations", change(current.active, prior.active), number(prior.active)],
     [number(current.requests), "Requests sent", change(current.requests, prior.requests), number(prior.requests)],
     [repeat.toFixed(1) + "%", "Repeat use", repeat - priorRepeat, priorRepeat.toFixed(1) + "%", " percentage points"],
     [average(current).toFixed(2), "Requests per installation", change(average(current), average(prior)), average(prior).toFixed(2)]
   ].map(([value, label, delta, previous, unit = "%"]) =>
-    `<li><strong>${value}</strong><span>${label}</span><small><b>${signed(delta)}${unit}</b> from ${previous}</small></li>`).join("");
+    `<li><strong>${value}</strong><span>${label}<br>${reportingPeriod}</span><small><b>${signed(delta)}${unit}</b> from ${previous}</small></li>`).join("");
 
   const peak = Math.max(...weekly.map(total));
   const weeks = weekly.map(w => {
@@ -84,7 +85,7 @@ export function renderHarnessUsage(data, escapeHtml) {
   }
 
   return `<div class="hub-heading">
-    <p class="home-kicker">${range(current.start, current.end)}, ${year} compared with ${range(prior.start, prior.end)}, ${prior.end.slice(0, 4)}</p>
+    <p class="home-kicker">${reportingPeriod} compared with ${range(prior.start, prior.end)}, ${prior.end.slice(0, 4)}</p>
     <h2 id="harness-usage-heading">Harness adoption and usage</h2>
     <p>We use Harness activity logs to count requests and active installations. These logs don’t include your prompts or the responses you receive. Read the <a href="/developer-apis/harness-privacy.html">TritonAI Harness Privacy Statement</a>.</p>
   </div>
