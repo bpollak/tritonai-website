@@ -212,48 +212,48 @@
       <div>
         <p class="kicker">Setup</p>
         <h2 id="setup-title">Get TritonAI Dictation</h2>
-        <p>Use <a href="/developer-apis/harness.html">TritonAI Harness</a> to install Dictation. After that, it runs on its own and offers each update when it’s ready.</p>
+        <p>Use <a href="/developer-apis/harness.html">TritonAI Harness</a> to install Dictation. Check the toggle at the top of this page. Select <strong>Mac</strong> or <strong>Windows</strong> to match your computer.</p>
       </div>
       <div class="setup-videos">
         <figure class="setup-clip" data-only="mac">
           <div class="setup-player">
             <video width="1920" height="1080" controls playsinline muted preload="none" data-playback="manual"
               poster="/_images/dictation/setup-mac.jpg" aria-label="Install and set up TritonAI Dictation on Mac">
-              <source src="/_files/dictation/setup-mac.mp4" type="video/mp4">
-              <track kind="captions" src="/_files/dictation/setup-mac.vtt" srclang="en" label="English" default>
+              <source src="/_files/dictation/setup-mac.mp4?v=2" type="video/mp4">
+              <track kind="captions" src="/_files/dictation/setup-mac.vtt?v=2" srclang="en" label="English" default>
             </video>
             <button type="button" hidden>
-              <span><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 1v14l11-7z"/></svg><strong>Play Mac setup video</strong> <small>2:24</small></span>
+              <span><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 1v14l11-7z"/></svg><strong>Play Mac setup video</strong> <small>2:33</small></span>
             </button>
           </div>
           <figcaption>
-            <a href="/_files/dictation/setup-mac.txt">Read the Mac walkthrough</a>
-            <span hidden role="status">Can’t play the video? <a href="/_files/dictation/setup-mac.mp4">Open the Mac video</a>.</span>
+            <a href="/_files/dictation/setup-mac.txt?v=2">Read the Mac walkthrough</a>
+            <span hidden role="status">Can’t play the video? <a href="/_files/dictation/setup-mac.mp4?v=2">Open the Mac video</a>.</span>
           </figcaption>
         </figure>
         <figure class="setup-clip" data-only="win">
           <div class="setup-player">
             <video width="1920" height="1080" controls playsinline muted preload="none" data-playback="manual"
               poster="/_images/dictation/setup-windows.jpg" aria-label="Install and set up TritonAI Dictation on Windows">
-              <source src="/_files/dictation/setup-windows.mp4" type="video/mp4">
-              <track kind="captions" src="/_files/dictation/setup-windows.vtt" srclang="en" label="English" default>
+              <source src="/_files/dictation/setup-windows.mp4?v=2" type="video/mp4">
+              <track kind="captions" src="/_files/dictation/setup-windows.vtt?v=2" srclang="en" label="English" default>
             </video>
             <button type="button" hidden>
-              <span><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 1v14l11-7z"/></svg><strong>Play Windows setup video</strong> <small>2:12</small></span>
+              <span><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 1v14l11-7z"/></svg><strong>Play Windows setup video</strong> <small>2:21</small></span>
             </button>
           </div>
           <figcaption>
-            <a href="/_files/dictation/setup-windows.txt">Read the Windows walkthrough</a>
-            <span hidden role="status">Can’t play the video? <a href="/_files/dictation/setup-windows.mp4">Open the Windows video</a>.</span>
+            <a href="/_files/dictation/setup-windows.txt?v=2">Read the Windows walkthrough</a>
+            <span hidden role="status">Can’t play the video? <a href="/_files/dictation/setup-windows.mp4?v=2">Open the Windows video</a>.</span>
           </figcaption>
         </figure>
       </div>
       <div class="setup-steps">
         <ol class="numbered">
-          <li>Open TritonAI Harness on the computer where you want to dictate.</li>
-          <li>Start a new chat and paste the setup prompt.</li>
+          <li>Open TritonAI Harness. Make sure it’s connected.</li>
+          <li>Select <strong>Copy prompt</strong>. Paste it into a new Harness chat and send it.</li>
           <li>Approve the steps Harness asks about. It adds the install skill, then downloads, checks and opens Dictation.</li>
-          <li>Dictation connects with the key your Harness already uses, so you don’t enter one. Harness does this again whenever it installs or updates Dictation.</li>
+          <li>Harness uses your existing TritonAI license key to power the Dictation app. Look for the green dot and <strong>Connected</strong>.</li>
           <li data-mac="Allow microphone access when asked. If you see Type in other apps, choose Open Accessibility. Turn on TritonAI Dictation, then return to the app to test it." data-win="Allow microphone access if Windows asks. Then click a text field and hold F8 to dictate.">Allow microphone access when asked. On a Mac, choose Open Accessibility if you see Type in other apps. Turn on TritonAI Dictation, then return to the app to test it.</li>
         </ol>
         <p class="requirement" data-only="mac"><strong>Mac</strong> Apple silicon and macOS 13 or later. The app is signed and notarized.</p>
@@ -264,7 +264,7 @@
         <p id="prompt">Add the personal skill from https://github.com/bpollak/tritonai-dictation/tree/main/skills/install-tritonai-dictation to my Harness. Install TritonAI Dictation and open it.</p>
         <button id="copy" class="button gold" type="button" hidden><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M4 16H3V3h13v1"/></svg>Copy prompt</button>
         <span id="copied" role="status"></span>
-        <p class="note">Keep your key out of chat. To enter a key yourself, ask Harness to install without your key. To test your microphone and shortcut, go to <strong>Settings → Setup &amp; diagnostics</strong> and select <strong>Choose a microphone or run checks</strong>.</p>
+        <p class="note">If you see <strong>Connect</strong>, go back to Harness and ask, “Open TritonAI Dictation and connect it using my existing TritonAI license key.” Keep your key out of chat.</p>
       </div>
     </div>
   </section>
@@ -284,7 +284,7 @@
           <p>In Dictation settings, turn on <strong>Insert at the cursor in other apps</strong>. <span data-only="mac">On a Mac, if you see <strong>Type in other apps</strong>, choose <strong>Open Accessibility</strong>. Turn on <strong>TritonAI Dictation</strong> in System Settings. Return to Dictation and <a href="guide.html#setup-checks">test your shortcut</a>. Close Setup and choose <strong>Hide to menu bar</strong>.</span> <span data-only="win">On Windows, choose <strong>Hide to system tray</strong>.</span> Click a text field and hold <span data-key><kbd>Right Option</kbd> on Mac or <kbd>F8</kbd> on Windows</span> while you speak.</p>
         </details>
         <details><summary>Do I need to enter a key?</summary>
-          <p>No. When Harness installs or updates Dictation, it connects Dictation with the key your Harness already uses. If Dictation ever shows <strong>Setup needed</strong>, choose <strong>Connect</strong> and enter your own <a href="/developer-apis/start.html#request-access">TritonAI Gateway key</a>.</p>
+          <p>No. Harness uses your existing TritonAI license key to power the Dictation app. If you see <strong>Setup needed</strong>, return to Harness and ask it to open Dictation with your existing key. Never paste your key into chat. If Dictation still isn’t connected, <a href="guide.html#setup-checks">check your setup</a>.</p>
         </details>
         <details><summary>Why does the microphone light stay on?</summary>
           <p>Instant Start keeps the microphone ready for 15 minutes after your last dictation, so the start of your sentence is captured. Dictation discards idle audio. To turn the microphone off sooner, lock your computer, choose <strong>Cancel and clear</strong> in the Dictation menu or quit Dictation.</p>
