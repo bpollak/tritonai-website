@@ -218,7 +218,7 @@
           <li>Start a new chat and paste the setup prompt.</li>
           <li>Approve the steps Harness asks about. It adds the install skill, then downloads, checks and opens Dictation.</li>
           <li>Dictation connects with the key your Harness already uses, so you don’t enter one. Harness does this again whenever it installs or updates Dictation.</li>
-          <li data-mac="Allow microphone access when asked. Then allow Accessibility so Dictation can type in other apps." data-win="Allow microphone access if Windows asks. Then click a text field and hold F8 to dictate.">Allow microphone access when asked. On a Mac, also allow Accessibility so Dictation can type in other apps.</li>
+          <li data-mac="Allow microphone access when asked. If you see Type in other apps, choose Open Accessibility. Turn on TritonAI Dictation, then return to the app to test it." data-win="Allow microphone access if Windows asks. Then click a text field and hold F8 to dictate.">Allow microphone access when asked. On a Mac, choose Open Accessibility if you see Type in other apps. Turn on TritonAI Dictation, then return to the app to test it.</li>
         </ol>
         <p class="requirement" data-only="mac"><strong>Mac</strong> Apple silicon and macOS 13 or later. The app is signed and notarized.</p>
         <p class="requirement" data-only="win"><strong>Windows</strong> Windows x64 with WebView2. The pilot is unsigned. If your computer blocks it, leave its protections in place.</p>
@@ -245,7 +245,7 @@
           <p>Use it in email, chat, documents and other editable fields. Click where you want your words to appear and leave the text unselected. Dictation skips password fields and read-only fields. Some editors block insertion.</p>
         </details>
         <details><summary>How do I type into another app?</summary>
-          <p>In Dictation settings, turn on <strong>Insert at the cursor in other apps</strong>. <span data-only="mac">On a Mac, allow Accessibility access when prompted, then choose <strong>Hide to menu bar</strong>.</span> <span data-only="win">On Windows, choose <strong>Hide to system tray</strong>.</span> Click a text field and hold <span data-key><kbd>Right Option</kbd> on Mac or <kbd>F8</kbd> on Windows</span> while you speak.</p>
+          <p>In Dictation settings, turn on <strong>Insert at the cursor in other apps</strong>. <span data-only="mac">On a Mac, if you see <strong>Type in other apps</strong>, choose <strong>Open Accessibility</strong>. Turn on <strong>TritonAI Dictation</strong> in System Settings. Return to Dictation and <a href="guide.html#setup-checks">test your shortcut</a>. Close Setup and choose <strong>Hide to menu bar</strong>.</span> <span data-only="win">On Windows, choose <strong>Hide to system tray</strong>.</span> Click a text field and hold <span data-key><kbd>Right Option</kbd> on Mac or <kbd>F8</kbd> on Windows</span> while you speak.</p>
         </details>
         <details><summary>Do I need to enter a key?</summary>
           <p>No. When Harness installs or updates Dictation, it connects Dictation with the key your Harness already uses. If Dictation ever shows <strong>Setup needed</strong>, choose <strong>Connect</strong> and enter your own <a href="/developer-apis/start.html#request-access">TritonAI Gateway key</a>.</p>
