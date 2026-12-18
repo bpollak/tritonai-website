@@ -4,7 +4,7 @@ import path from "node:path";
 import { createHash } from "node:crypto";
 import { spawnSync } from "node:child_process";
 import { pathToFileURL } from "node:url";
-import { HARNESS_GITHUB, releaseSummaryIssues, guidedInstallerIssues } from "./lib/harness-releases.mjs";
+import { HARNESS_GITHUB, HARNESS_REPOSITORY, releaseSummaryIssues, guidedInstallerIssues } from "./lib/harness-releases.mjs";
 import { stableFeatureIssues, unlistedPlugins } from "./lib/harness-features.mjs";
 
 export const SUMMARY_AUDIENCE_VERSION = 2;
@@ -80,7 +80,7 @@ export async function model(messages, request = modelOnce) {
 async function github(endpoint) {
   const headers = { Accept: "application/vnd.github+json", "User-Agent": "tritonai-harness-release-worker" };
   if (process.env.GITHUB_TOKEN) headers.Authorization = `Bearer ${process.env.GITHUB_TOKEN}`;
-  const response = await fetch(`https://api.github.com/repos/dbalders/TritonAI-Harness${endpoint}`, { headers, redirect: "error", signal: AbortSignal.timeout(30000) });
+  const response = await fetch(`https://api.github.com/repos/${HARNESS_REPOSITORY}${endpoint}`, { headers, redirect: "error", signal: AbortSignal.timeout(30000) });
   if (!response.ok) throw new Error(`Official source request failed (${response.status}).`);
   return response.json();
 }

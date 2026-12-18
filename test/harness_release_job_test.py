@@ -31,7 +31,7 @@ class HarnessReleaseJobTest(unittest.TestCase):
             with self.assertRaises(job.JobError): job.session(state)
 
     def test_refuse_cloud_route_or_runtime_without_fallback(self):
-        release = {'tag': 'v0.3.4', 'notesDigest': 'a' * 64, 'notesUrl': 'https://github.com/dbalders/TritonAI-Harness/releases/tag/v0.3.4'}
+        release = {'tag': 'v0.3.4', 'notesDigest': 'a' * 64, 'notesUrl': 'https://github.com/UCSD/TritonAI-Harness/releases/tag/v0.3.4'}
         tid = job.stable_id('p:v0.3.4:' + 'a' * 64 + ':plain-language-v1', 'thread')
         mid = job.stable_id('p:v0.3.4:' + 'a' * 64 + ':plain-language-v1', 'message')
         for mode in ['selection', 'runtime', 'failure']:
@@ -47,7 +47,7 @@ class HarnessReleaseJobTest(unittest.TestCase):
             self.assertTrue(all(not payload or payload.get('modelSelection') == job.MODEL for endpoint, payload in calls))
 
     def test_source_is_data_and_generation_is_review_pending(self):
-        release = {'tag': 'v0.3.4', 'notesDigest': 'a' * 64, 'notesUrl': 'https://github.com/dbalders/TritonAI-Harness/releases/tag/v0.3.4'}
+        release = {'tag': 'v0.3.4', 'notesDigest': 'a' * 64, 'notesUrl': 'https://github.com/UCSD/TritonAI-Harness/releases/tag/v0.3.4'}
         response = json.dumps({'version': 'v0.3.4', 'highlights': ['Find saved work.', 'Keep tasks organized.', 'Update more easily.']})
         thread = {'projectId': 'p', 'modelSelection': job.MODEL, 'messages': [], 'latestTurn': {'state': 'completed'}, 'session': {'status': 'ready', 'providerInstanceId': 'tritonai_onprem'}}
         sent = []

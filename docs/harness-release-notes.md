@@ -20,7 +20,7 @@ links do not add or change a global navigation item or the Decorator shell.
 ## Sources
 
 Harness metadata comes from the public GitHub Releases API for
-`dbalders/TritonAI-Harness`. The sync reads all release-list pages and the
+`UCSD/TritonAI-Harness`. The sync reads all release-list pages and the
 repository's designated latest stable release. It excludes drafts, prereleases,
 and nightly tags, and validates the exact Mac DMG and Windows EXE asset URLs,
 sizes, and source-provided SHA-256 digests before writing files.
@@ -34,7 +34,7 @@ source note with an outdated summary, or a mismatch between notes and installers
 Older stable releases can link directly to the original notes without a summary.
 
 First-time setup downloads come from the latest stable release of
-`dbalders/TritonAI-Installer`. Their independent version, source, direct asset URLs,
+`UCSD/TritonAI-Installer`. Their independent version, source, direct asset URLs,
 sizes, and SHA-256 digests are saved under `guided` in `content/harness/installer.json`.
 The sync validates both products before writing. Installer and Harness version
 numbers can differ; the website does not assume they are the same.
@@ -108,11 +108,12 @@ versions and empty, duplicate or invalid IDs stop the sync before it writes.
 It cannot rewrite arbitrary page markup or the Decorator shell. Stable content
 outside those generated sections continues to need editorial maintenance.
 
-Before pushing, the worker runs `npm test` and the required GitHub Pages
+Before pushing, the worker refreshes the skills catalog for validation only,
+then runs `npm test` and the required GitHub Pages
 build and validation. A dedicated repository credential pushes the scoped
 commit to `main`, which starts the normal Cascade publication workflow.
 The worker waits for the matching commit's successful Cascade run and verifies
-eight public pages and the exact guided download links. Product pages must show
+eight public pages and the exact guided and standalone download links. Product pages must show
 the current version, release highlights and any generated guidance. The Build
 hub does not display a version; verification requires its links to the Harness
 overview, release history and setup, and checks any version fields it does carry.

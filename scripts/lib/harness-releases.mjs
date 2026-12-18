@@ -1,9 +1,9 @@
 import { createHash } from "node:crypto";
 
-export const HARNESS_REPOSITORY = "dbalders/TritonAI-Harness";
+export const HARNESS_REPOSITORY = "UCSD/TritonAI-Harness";
 export const HARNESS_RELEASE_PAGE = "/developer-apis/harness-release-notes.html";
 export const HARNESS_GITHUB = `https://github.com/${HARNESS_REPOSITORY}`;
-export const GUIDED_INSTALLER_REPOSITORY = "dbalders/TritonAI-Installer";
+export const GUIDED_INSTALLER_REPOSITORY = "UCSD/TritonAI-Installer";
 const GUIDED_INSTALLER_GITHUB = `https://github.com/${GUIDED_INSTALLER_REPOSITORY}`;
 export const releaseFragment = (tag) => `harness-${tag.replaceAll(".", "-")}`;
 
@@ -37,7 +37,8 @@ export function releaseSnapshot(releases, latestTag, reviewedDate) {
 }
 
 export function installerFromRelease(release, previous, reviewedDate) {
-  return downloadMetadata(release, previous, reviewedDate, HARNESS_GITHUB, (version, id) => `TritonAI-Harness-${version}-${id === "mac" ? "arm64.dmg" : "x64.exe"}`);
+  const latest = `${HARNESS_GITHUB}/releases/latest`;
+  return downloadMetadata(release, { ...previous, source: latest, releaseUrl: latest }, reviewedDate, HARNESS_GITHUB, (version, id) => `TritonAI-Harness-${version}-${id === "mac" ? "arm64.dmg" : "x64.exe"}`);
 }
 
 export function guidedInstallerFromRelease(release, previous, reviewedDate) {

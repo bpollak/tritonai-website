@@ -19,7 +19,7 @@ import { collectTokens } from "./lib/chrome-styling.mjs";
 import { collectStyling } from "./chrome-contract.mjs";
 import { loadSkillsSource } from "./lib/skills-source.mjs";
 import { isMirrored } from "./lib/mirrored-sites.mjs";
-import { HARNESS_RELEASE_PAGE, releaseFragment, releaseSummaryIssues, guidedInstallerIssues } from "./lib/harness-releases.mjs";
+import { HARNESS_GITHUB, HARNESS_RELEASE_PAGE, releaseFragment, releaseSummaryIssues, guidedInstallerIssues } from "./lib/harness-releases.mjs";
 
 
 const DIST_DIR = path.resolve("dist");
@@ -275,7 +275,7 @@ const harnessInstallerMissing = missingFields(harnessInstallerContent, ["schemaV
 if (harnessInstallerMissing.length) contentFindings.push({ source: "harness/installer.json", issue: `Missing fields: ${harnessInstallerMissing.join(", ")}` });
 if (
   harnessInstallerContent.schemaVersion !== 2 ||
-  harnessInstallerContent.releaseUrl !== "https://github.com/dbalders/TritonAI-Harness/releases/latest" ||
+  harnessInstallerContent.releaseUrl !== `${HARNESS_GITHUB}/releases/latest` ||
   harnessInstallerContent.source !== harnessInstallerContent.releaseUrl
 ) {
   contentFindings.push({ source: "harness/installer.json", issue: "Harness installer metadata must use the latest Harness release page" });
@@ -285,7 +285,7 @@ for (const platformId of ["mac", "windows"]) {
   const platformMissing = missingFields(platform, ["label", "architecture", "format", "filename", "sizeBytes", "sha256", "downloadUrl"]);
   if (platformMissing.length) contentFindings.push({ source: `harness/installer.json#${platformId}`, issue: `Missing fields: ${platformMissing.join(", ")}` });
   const expectedFilename = `TritonAI-Harness-${harnessInstallerContent.version}-${platformId === "mac" ? "arm64.dmg" : "x64.exe"}`;
-  const expectedDownloadUrl = `https://github.com/dbalders/TritonAI-Harness/releases/download/v${harnessInstallerContent.version}/${expectedFilename}`;
+  const expectedDownloadUrl = `${HARNESS_GITHUB}/releases/download/v${harnessInstallerContent.version}/${expectedFilename}`;
   if (platform.filename !== expectedFilename || platform.downloadUrl !== expectedDownloadUrl) {
     contentFindings.push({ source: `harness/installer.json#${platformId}`, issue: "Harness downloads must point directly to the matching platform installer" });
   }
@@ -1166,7 +1166,7 @@ for (const page of htmlFiles) {
       harnessSection.find(".build-tool-preferred").text().includes("TritonAI Harness") === false ||
       harnessSection.find(`a[href='${SITE_BASE_PATH ? `/${SITE_BASE_PATH}` : ""}/developer-apis/harness.html']`).length !== 1 ||
       harnessSection.find(`a[href='${SITE_BASE_PATH ? `/${SITE_BASE_PATH}` : ""}/developer-apis/start.html#harness']`).length !== 1 ||
-      harnessSection.find("a[href*='github.com/dbalders/TritonAI-Installer']").length !== 0 ||
+      harnessSection.find("a[href*='/TritonAI-Installer']").length !== 0 ||
       /in pilot/i.test(harnessText) === false ||
       harnessText.includes("Mac (Apple Silicon) and Windows") === false ||
       /An active TritonAI access key is a prerequisite|Supported packages:|Check access & install|Open TritonAI Harness|releases\/tag\/v\d|hand over full access|whatever the task and your nerves/.test(harnessText)

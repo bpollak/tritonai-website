@@ -20,6 +20,8 @@ test("select actual installer files rather than blockmaps or release pages", () 
   const result = installerFromRelease(release, previous, "2026-10-01");
   assert.match(result.platforms.mac.downloadUrl, /\/releases\/download\/v1\.2\.3\/TritonAI-Harness-1\.2\.3-arm64\.dmg$/);
   assert.match(result.platforms.windows.downloadUrl, /1\.2\.3-x64\.exe$/);
+  assert.equal(result.source, "https://github.com/UCSD/TritonAI-Harness/releases/latest");
+  assert.equal(result.releaseUrl, result.source);
   assert.equal(previous.version, "1.0.0");
 });
 test("reject missing Windows installers, bad digests, and foreign download URLs", () => {
@@ -31,7 +33,7 @@ test("reject missing Windows installers, bad digests, and foreign download URLs"
 test("guided setup selects the Installer DMG and Setup EXE, excluding portable and standalone apps", () => {
   const release = fixture();
   release.html_url = release.html_url.replace("TritonAI-Harness", "TritonAI-Installer");
-  release.assets = ["TritonAI-Installer-1.2.3-arm64.dmg", "TritonAI-Installer-Setup-1.2.3-x64.exe", "TritonAI-Installer-1.2.3-x64-portable.exe", "TritonAI-Installer-Setup-1.2.3-x64.exe.blockmap"].map(name => ({ name, browser_download_url: `https://github.com/dbalders/TritonAI-Installer/releases/download/v1.2.3/${name}`, size: 123, digest: `sha256:${"a".repeat(64)}`, state: "uploaded" }));
+  release.assets = ["TritonAI-Installer-1.2.3-arm64.dmg", "TritonAI-Installer-Setup-1.2.3-x64.exe", "TritonAI-Installer-1.2.3-x64-portable.exe", "TritonAI-Installer-Setup-1.2.3-x64.exe.blockmap"].map(name => ({ name, browser_download_url: `https://github.com/UCSD/TritonAI-Installer/releases/download/v1.2.3/${name}`, size: 123, digest: `sha256:${"a".repeat(64)}`, state: "uploaded" }));
   const guided = guidedInstallerFromRelease(release, previous, "2026-10-01");
   assert.deepEqual(guidedInstallerIssues(guided), []);
   assert.equal(guided.platforms.windows.filename, "TritonAI-Installer-Setup-1.2.3-x64.exe");

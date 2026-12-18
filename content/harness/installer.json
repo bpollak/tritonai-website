@@ -2,17 +2,17 @@
   "schemaVersion": 2,
   "product": "TritonAI Harness",
   "owner": "TritonAI service team",
-  "source": "https://github.com/dbalders/TritonAI-Harness/releases/latest",
-  "lastReviewed": "2026-12-10",
+  "source": "https://github.com/UCSD/TritonAI-Harness/releases/latest",
+  "lastReviewed": "2026-12-18",
   "dataClassification": "Public",
   "canonicalUrl": "/developer-apis/start.html",
-  "releaseUrl": "https://github.com/dbalders/TritonAI-Harness/releases/latest",
+  "releaseUrl": "https://github.com/UCSD/TritonAI-Harness/releases/latest",
   "platforms": {
     "mac": {
       "label": "Download for Mac",
       "architecture": "Apple Silicon",
       "format": "DMG",
-      "downloadUrl": "https://github.com/dbalders/TritonAI-Harness/releases/download/v0.4.3/TritonAI-Harness-0.4.3-arm64.dmg",
+      "downloadUrl": "https://github.com/UCSD/TritonAI-Harness/releases/download/v0.4.3/TritonAI-Harness-0.4.3-arm64.dmg",
       "filename": "TritonAI-Harness-0.4.3-arm64.dmg",
       "sizeBytes": 308362231,
       "sha256": "9ec8a6473f7896c6a83c945fe71c943b7e9a1ced02cede314add8b0826695ead"
@@ -21,7 +21,7 @@
       "label": "Download for Windows",
       "architecture": "x64",
       "format": "Setup EXE",
-      "downloadUrl": "https://github.com/dbalders/TritonAI-Harness/releases/download/v0.4.3/TritonAI-Harness-0.4.3-x64.exe",
+      "downloadUrl": "https://github.com/UCSD/TritonAI-Harness/releases/download/v0.4.3/TritonAI-Harness-0.4.3-x64.exe",
       "filename": "TritonAI-Harness-0.4.3-x64.exe",
       "sizeBytes": 385034600,
       "sha256": "619d7b3c58c9a44a93567e03f376988734e230ac6f857f8bea04f50aa6a0caf8"
@@ -41,7 +41,7 @@
         "filename": "TritonAI-Installer-0.4.3-arm64.dmg",
         "sizeBytes": 628032870,
         "sha256": "c45efb6ee08b9dd732c2991eef2cc9ee6c19eb19980cd3f26488e3f14aaa609c",
-        "downloadUrl": "https://github.com/dbalders/TritonAI-Installer/releases/download/v0.4.3/TritonAI-Installer-0.4.3-arm64.dmg"
+        "downloadUrl": "https://github.com/UCSD/TritonAI-Installer/releases/download/v0.4.3/TritonAI-Installer-0.4.3-arm64.dmg"
       },
       "windows": {
         "label": "Download for Windows",
@@ -50,14 +50,14 @@
         "filename": "TritonAI-Installer-Setup-0.4.3-x64.exe",
         "sizeBytes": 643691840,
         "sha256": "09b74bc4a792955000b100064f531aebcb84f22de352463cb2a20138ccacafb3",
-        "downloadUrl": "https://github.com/dbalders/TritonAI-Installer/releases/download/v0.4.3/TritonAI-Installer-Setup-0.4.3-x64.exe"
+        "downloadUrl": "https://github.com/UCSD/TritonAI-Installer/releases/download/v0.4.3/TritonAI-Installer-Setup-0.4.3-x64.exe"
       }
     },
     "version": "0.4.3",
     "publishedAt": "2026-12-10T04:38:06Z",
-    "lastReviewed": "2026-12-10",
+    "lastReviewed": "2026-12-18",
     "product": "TritonAI Installer",
-    "source": "https://github.com/dbalders/TritonAI-Installer/releases/latest",
-    "releaseUrl": "https://github.com/dbalders/TritonAI-Installer/releases/tag/v0.4.3"
+    "source": "https://github.com/UCSD/TritonAI-Installer/releases/latest",
+    "releaseUrl": "https://github.com/UCSD/TritonAI-Installer/releases/tag/v0.4.3"
   }
 }

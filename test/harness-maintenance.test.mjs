@@ -9,7 +9,7 @@ import { harnessPublicationIssues } from "../scripts/lib/harness-publication.mjs
 test("publication verifies the redesigned Build hub while rejecting missing product versions and stale content", () => {
   const releases = { latestTag: "v0.3.6" };
   const summary = { highlights: ["New sign-in option."], guidance: { privacy: ["Memory is optional."] } };
-  const installer = { guided: { platforms: { mac: { downloadUrl: "https://example.com/mac.dmg" }, windows: { downloadUrl: "https://example.com/windows.exe" } } } };
+  const installer = { platforms: { mac: { downloadUrl: "https://example.com/app.dmg" }, windows: { downloadUrl: "https://example.com/app.exe" } }, guided: { platforms: { mac: { downloadUrl: "https://example.com/mac.dmg" }, windows: { downloadUrl: "https://example.com/windows.exe" } } } };
   const hub = '<main id="main-content"><a href="/developer-apis/harness.html">Harness</a><a href="/developer-apis/harness-release-notes.html">Release notes</a><a href="/developer-apis/start.html#harness">Set up</a></main>';
   const check = (route, html) => harnessPublicationIssues(route, html, releases, summary, installer);
   assert.deepEqual(check("/developer-apis/index.html", hub), []);
@@ -20,8 +20,12 @@ test("publication verifies the redesigned Build hub while rejecting missing prod
   assert.match(check("/developer-apis/harness.html", current.replace('0.3.6', '0.3.5')).join(), /version differs/);
   assert.match(check("/developer-apis/harness.html", current.replace('optional', 'required')).join(), /privacy guidance differs/);
   assert.match(check("/developer-apis/start.html", current).join(), /guided installer link differs/);
-  const history = '<main id="main-content"><article id="harness-v0-3-6">New sign-in option.</article></main>';
+  const setup = current.replace("</main>", '<a data-harness-download="mac" href="https://example.com/mac.dmg">Mac</a><a data-harness-download="windows" href="https://example.com/windows.exe">Windows</a></main>');
+  assert.deepEqual(check("/developer-apis/start.html", setup), []);
+  assert.match(check("/developer-apis/start.html", setup.replace("mac.dmg", "app.dmg")).join(), /mac guided installer link differs/);
+  const history = '<main id="main-content"><article id="harness-v0-3-6">New sign-in option.<a href="https://example.com/app.dmg">Mac</a><a href="https://example.com/app.exe">Windows</a></article></main>';
   assert.deepEqual(check("/developer-apis/harness-release-notes.html", history), []);
+  assert.match(check("/developer-apis/harness-release-notes.html", history.replace("app.exe", "windows.exe")).join(), /windows standalone Harness link differs/);
   assert.match(check("/developer-apis/harness-release-notes.html", history.replace('harness-v0-3-6', 'harness-v0-3-5')).join(), /missing current release/);
 });
 
@@ -35,7 +39,7 @@ test("public verification retries interrupted connections but fails on HTTP erro
 
 test("a new stable release updates related page markers without changing chrome", () => {
   const $ = load('<header><span data-harness-version>old chrome</span></header><main id="main-content"><strong data-harness-version>old</strong><a data-harness-doc="docs/user/memory.md">Memory</a><a data-harness-release>History</a><ul data-harness-current-highlights></ul></main>');
-  applyHarnessPageMetadata($, { latestTag: "v2.3.4", lastReviewed: "2026-10-03", releases: [{ tag: "v2.3.4", notesUrl: "https://github.com/dbalders/TritonAI-Harness/releases/tag/v2.3.4" }] }, { releases: { "v2.3.4": { highlights: ['Text <script>alert(1)</script>'] } } });
+  applyHarnessPageMetadata($, { latestTag: "v2.3.4", lastReviewed: "2026-10-03", releases: [{ tag: "v2.3.4", notesUrl: "https://github.com/UCSD/TritonAI-Harness/releases/tag/v2.3.4" }] }, { releases: { "v2.3.4": { highlights: ['Text <script>alert(1)</script>'] } } });
   assert.equal($("main strong").text(), "2.3.4");
   assert.equal($("header span").text(), "old chrome");
   assert.match($("[data-harness-doc]").attr("href"), /\/v2\.3\.4\/docs\/user\/memory.md$/);
@@ -44,7 +48,7 @@ test("a new stable release updates related page markers without changing chrome"
 });
 
 test("automatic claims require exact official-source evidence and every related page", () => {
-  const source = "https://github.com/dbalders/TritonAI-Harness/releases/tag/v2.3.4";
+  const source = "https://github.com/UCSD/TritonAI-Harness/releases/tag/v2.3.4";
   const sources = { [source]: "Memory is enabled by default, but OneDrive sync is optional." };
   const item = { text: "Memory is enabled by default.", evidence: [{ source, quote: "Memory is enabled by default" }] };
   const value = { version: "v2.3.4", highlights: [item, item, item], guidance: Object.fromEntries(Object.keys(DOCUMENTS).map((key) => [key, [item]])) };
@@ -57,7 +61,7 @@ test("automatic claims require exact official-source evidence and every related 
 
 
 test("release highlights reject engineering language while preserving source checks", () => {
-  const source = "https://github.com/dbalders/TritonAI-Harness/releases/tag/v2.3.4";
+  const source = "https://github.com/UCSD/TritonAI-Harness/releases/tag/v2.3.4";
   const quote = "The managed Codex engine updates automatically when no session is running.";
   const evidence = [{ source, quote }];
   const friendly = { text: "Background software for the AI assistant updates when you are not using it.", evidence };

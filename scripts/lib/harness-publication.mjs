@@ -1,4 +1,5 @@
 import * as cheerio from "cheerio";
+import { releaseFragment } from "./harness-releases.mjs";
 
 export const HARNESS_PUBLIC_ROUTES = ["/developer-apis/start.html", "/developer-apis/harness.html", "/developer-apis/harness-release-notes.html", "/developer-apis/faq.html", "/developer-apis/harness-privacy.html", "/developer-apis/citizen-developer.html", "/developer-apis/index.html", "/skills/index.html"];
 
@@ -9,7 +10,11 @@ export function harnessPublicationIssues(route, html, releases, summary, install
   if (!canvas.length) return ["missing page canvas"];
   const versions = canvas.find("[data-harness-version]").toArray();
   if (route.endsWith("harness-release-notes.html")) {
-    if (!canvas.find(`#harness-${releases.latestTag.replace(/\./g, "-")}`).length) issues.push("missing current release entry");
+    const current = canvas.find(`#${releaseFragment(releases.latestTag)}`);
+    if (!current.length) issues.push("missing current release entry");
+    for (const id of ["mac", "windows"]) {
+      if (!current.find(`a[href="${installer.platforms[id].downloadUrl}"]`).length) issues.push(`${id} standalone Harness link differs`);
+    }
     if (summary.highlights.some((text) => !canvas.text().includes(text))) issues.push("current release highlights differ");
   } else if (route === "/developer-apis/index.html") {
     // The Build hub links to product details without displaying a version.
@@ -34,9 +39,8 @@ export function harnessPublicationIssues(route, html, releases, summary, install
     if (JSON.stringify(actual) !== JSON.stringify(summary.highlights)) issues.push("current release highlights differ");
   });
   if (route.endsWith("start.html")) {
-    const links = new Set(canvas.find("a[href]").toArray().map((e) => $(e).attr("href")));
     for (const id of ["mac", "windows"]) {
-      if (!links.has(installer.guided.platforms[id].downloadUrl)) issues.push(`${id} guided installer link differs`);
+      if (canvas.find(`a[data-harness-download="${id}"]`).attr("href") !== installer.guided.platforms[id].downloadUrl) issues.push(`${id} guided installer link differs`);
     }
   }
   return issues;

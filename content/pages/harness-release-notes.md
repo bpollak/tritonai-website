@@ -6,7 +6,7 @@ eyebrow: Build with TritonAI
 owner: TritonAI service team
 lastReviewed: 2026-10-01
 audiences: [staff, faculty, researchers, developers]
-source: https://github.com/dbalders/TritonAI-Harness/releases
+source: https://github.com/UCSD/TritonAI-Harness/releases
 canonicalUrl: /developer-apis/harness-release-notes.html
 relatedSlides: [Citizen Developer Ecosystem, Reusable Skills and MCP]
 landingHub: true

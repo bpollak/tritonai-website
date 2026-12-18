@@ -62,6 +62,11 @@ jobs:
       - name: Verify unchanged release content on the public pages
         if: steps.changes.outputs.changed != 'true'
         run: node scripts/verify-harness-publication.mjs --public-only
+      - name: Refresh the skills catalog before site freshness checks
+        if: steps.changes.outputs.changed == 'true'
+        env:
+          SKILLS_GITHUB_TOKEN: ${{ github.token }}
+        run: npm run sync:skills
       - name: Run every production site check
         if: steps.changes.outputs.changed == 'true'
         run: npm test

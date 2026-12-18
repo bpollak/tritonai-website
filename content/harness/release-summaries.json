@@ -3,7 +3,7 @@
   "owner": "TritonAI service team",
   "releases": {
     "v0.3.4": {
-      "source": "https://github.com/dbalders/TritonAI-Harness/releases/tag/v0.3.4",
+      "source": "https://github.com/UCSD/TritonAI-Harness/releases/tag/v0.3.4",
       "sourceDigest": "77ae84e47ac5fe5cbb696b5bd5d57aaf2d0cc3c970672767633f3be11d12f014",
       "lastReviewed": "2026-10-01",
       "highlights": [
@@ -24,7 +24,7 @@
       }
     },
     "v0.3.3": {
-      "source": "https://github.com/dbalders/TritonAI-Harness/releases/tag/v0.3.3",
+      "source": "https://github.com/UCSD/TritonAI-Harness/releases/tag/v0.3.3",
       "sourceDigest": "333a92e2c6dc89f482de26a631fa76e3b94eaa787b337a373a8db30326c1ca93",
       "lastReviewed": "2026-10-01",
       "highlights": [
@@ -45,7 +45,7 @@
       }
     },
     "v0.3.5": {
-      "source": "https://github.com/dbalders/TritonAI-Harness/releases/tag/v0.3.5",
+      "source": "https://github.com/UCSD/TritonAI-Harness/releases/tag/v0.3.5",
       "sourceDigest": "a4e46103a4de8810d9d62aab6769a96072e54adf2cce78f35dc41234485d4863",
       "lastReviewed": "2026-10-03",
       "reviewStatus": "source-verified",
@@ -90,7 +90,7 @@
             "text": "Memory now keeps daily notes of your work by default, and you can optionally sync them between your computers through OneDrive.",
             "evidence": [
               {
-                "source": "https://github.com/dbalders/TritonAI-Harness/releases/tag/v0.3.5",
+                "source": "https://github.com/UCSD/TritonAI-Harness/releases/tag/v0.3.5",
                 "quote": "Memory is enabled by default, with a seven-day backfill, and can sync between your computers through OneDrive."
               }
             ]
@@ -99,7 +99,7 @@
             "text": "New chats now start with the Flash model, and GPT-6.1 Sol is among the updated cloud models.",
             "evidence": [
               {
-                "source": "https://github.com/dbalders/TritonAI-Harness/releases/tag/v0.3.5",
+                "source": "https://github.com/UCSD/TritonAI-Harness/releases/tag/v0.3.5",
                 "quote": "Updated Cloud models include GPT-6.1 Sol, with Flash as the default for new chats."
               }
             ]
@@ -108,7 +108,7 @@
             "text": "Finished tasks are now marked Done, and you can reopen them if you want to continue.",
             "evidence": [
               {
-                "source": "https://github.com/dbalders/TritonAI-Harness/releases/tag/v0.3.5",
+                "source": "https://github.com/UCSD/TritonAI-Harness/releases/tag/v0.3.5",
                 "quote": "Threads use Done/Reopen wording, with improved sidebar presentation and folder-opening actions for memory and logs."
               }
             ]
@@ -117,7 +117,7 @@
             "text": "On Windows, the app no longer opens an extra console window when it works with your desktop applications.",
             "evidence": [
               {
-                "source": "https://github.com/dbalders/TritonAI-Harness/releases/tag/v0.3.5",
+                "source": "https://github.com/UCSD/TritonAI-Harness/releases/tag/v0.3.5",
                 "quote": "Windows computer use no longer opens an extra console window."
               }
             ]
@@ -129,7 +129,7 @@
               "text": "To update the app, open Settings, then About, and choose Check for Updates.",
               "evidence": [
                 {
-                  "source": "https://github.com/dbalders/TritonAI-Harness/blob/v0.3.5/docs/user/updates.md",
+                  "source": "https://github.com/UCSD/TritonAI-Harness/blob/v0.3.5/docs/user/updates.md",
                   "quote": "**Harness application:** use **Settings > About > Check for Updates**."
                 }
               ]
@@ -140,7 +140,7 @@
               "text": "Computer use is off by default; turn it on in Settings under General if you want the agent to work with local applications.",
               "evidence": [
                 {
-                  "source": "https://github.com/dbalders/TritonAI-Harness/blob/v0.3.5/docs/user/computer-use.md",
+                  "source": "https://github.com/UCSD/TritonAI-Harness/blob/v0.3.5/docs/user/computer-use.md",
                   "quote": "Computer use is off by default. In the desktop app, open **Settings > General** and turn on **Computer use** to opt in."
                 }
               ]
@@ -149,7 +149,7 @@
               "text": "New tasks start in Full access, where the agent works without asking. Pick a different mode before sending if you want approvals first.",
               "evidence": [
                 {
-                  "source": "https://github.com/dbalders/TritonAI-Harness/blob/v0.3.5/docs/user/permission-modes.md",
+                  "source": "https://github.com/UCSD/TritonAI-Harness/blob/v0.3.5/docs/user/permission-modes.md",
                   "quote": "otherwise new threads start in **Full access** unless you pick something else\nbefore sending."
                 }
               ]
@@ -160,11 +160,11 @@
               "text": "Memory is on by default and keeps daily notes of your conversations on your own computer. You can turn it off under Settings, General, Memory.",
               "evidence": [
                 {
-                  "source": "https://github.com/dbalders/TritonAI-Harness/blob/v0.3.5/docs/user/memory.md",
+                  "source": "https://github.com/UCSD/TritonAI-Harness/blob/v0.3.5/docs/user/memory.md",
                   "quote": "Memory is on by default for new and existing installations, including Nightly."
                 },
                 {
-                  "source": "https://github.com/dbalders/TritonAI-Harness/blob/v0.3.5/docs/user/memory.md",
+                  "source": "https://github.com/UCSD/TritonAI-Harness/blob/v0.3.5/docs/user/memory.md",
                   "quote": "The switch is under **Settings > General > Memory**."
                 }
               ]
@@ -173,11 +173,11 @@
               "text": "Syncing notes to your other computers through OneDrive is optional. Turn it on under Settings, General, Memory, and sign in with your UC San Diego account.",
               "evidence": [
                 {
-                  "source": "https://github.com/dbalders/TritonAI-Harness/blob/v0.3.5/docs/user/memory.md",
+                  "source": "https://github.com/UCSD/TritonAI-Harness/blob/v0.3.5/docs/user/memory.md",
                   "quote": "To see every computer's notes on each of them, turn on **Sync memory with OneDrive** under **Settings > General > Memory**."
                 },
                 {
-                  "source": "https://github.com/dbalders/TritonAI-Harness/blob/v0.3.5/docs/user/memory.md",
+                  "source": "https://github.com/UCSD/TritonAI-Harness/blob/v0.3.5/docs/user/memory.md",
                   "quote": "Otherwise Memory shows a code to enter at Microsoft's sign-in page with your UC San Diego account."
                 }
               ]
@@ -188,7 +188,7 @@
               "text": "Find reusable skills for recurring work in TritonAI Commons, the public skill library under Settings, Skills.",
               "evidence": [
                 {
-                  "source": "https://github.com/dbalders/TritonAI-Harness/blob/v0.3.5/docs/user/tritonai-commons.md",
+                  "source": "https://github.com/UCSD/TritonAI-Harness/blob/v0.3.5/docs/user/tritonai-commons.md",
                   "quote": "TritonAI Commons is the public skill library in **Settings → Skills**."
                 }
               ]
@@ -199,7 +199,7 @@
               "text": "Bring back a prompt you already sent by pressing the up arrow in an empty message box.",
               "evidence": [
                 {
-                  "source": "https://github.com/dbalders/TritonAI-Harness/blob/v0.3.5/docs/user/composer.md",
+                  "source": "https://github.com/UCSD/TritonAI-Harness/blob/v0.3.5/docs/user/composer.md",
                   "quote": "Press `ArrowUp` in an empty composer to bring back the last prompt you sent in this thread."
                 }
               ]
@@ -208,7 +208,7 @@
               "text": "If you want the agent to pause for your approval before changing files, choose Supervised mode before sending your task.",
               "evidence": [
                 {
-                  "source": "https://github.com/dbalders/TritonAI-Harness/blob/v0.3.5/docs/user/permission-modes.md",
+                  "source": "https://github.com/UCSD/TritonAI-Harness/blob/v0.3.5/docs/user/permission-modes.md",
                   "quote": "Use **Supervised** when you want commands needing additional permissions and file changes to wait\nfor approval, or the first time you run an unfamiliar task."
                 }
               ]
@@ -219,7 +219,7 @@
               "text": "Check which access key is in use under Settings, Runtime. It shows only the last four characters, so the full key stays hidden.",
               "evidence": [
                 {
-                  "source": "https://github.com/dbalders/TritonAI-Harness/blob/v0.3.5/docs/user/tritonai-access-keys.md",
+                  "source": "https://github.com/UCSD/TritonAI-Harness/blob/v0.3.5/docs/user/tritonai-access-keys.md",
                   "quote": "The **Access key** status shows the last four characters of its configured key as\n**Ends in abcd**, so you can identify it without revealing the full key."
                 }
               ]
@@ -228,11 +228,11 @@
               "text": "To replace an access key, choose Change key, enter the new one, and pick Check access and save. The connection briefly restarts afterward.",
               "evidence": [
                 {
-                  "source": "https://github.com/dbalders/TritonAI-Harness/blob/v0.3.5/docs/user/tritonai-access-keys.md",
+                  "source": "https://github.com/UCSD/TritonAI-Harness/blob/v0.3.5/docs/user/tritonai-access-keys.md",
                   "quote": "Select **Change key**, enter the replacement, and choose **Check access & save**."
                 },
                 {
-                  "source": "https://github.com/dbalders/TritonAI-Harness/blob/v0.3.5/docs/user/tritonai-access-keys.md",
+                  "source": "https://github.com/UCSD/TritonAI-Harness/blob/v0.3.5/docs/user/tritonai-access-keys.md",
                   "quote": "After access is verified, the local runtime restarts."
                 }
               ]
@@ -242,43 +242,43 @@
       },
       "sourceDocuments": {
         "docs/user/install.md": {
-          "url": "https://github.com/dbalders/TritonAI-Harness/blob/v0.3.5/docs/user/install.md",
+          "url": "https://github.com/UCSD/TritonAI-Harness/blob/v0.3.5/docs/user/install.md",
           "sha256": "2ecb1ed79d82eccbc56aa1e36ecd7d9b2e3f745d63aca7f2ae059bf9a35a7683"
         },
         "docs/user/updates.md": {
-          "url": "https://github.com/dbalders/TritonAI-Harness/blob/v0.3.5/docs/user/updates.md",
+          "url": "https://github.com/UCSD/TritonAI-Harness/blob/v0.3.5/docs/user/updates.md",
           "sha256": "c1a4ead3a9a1a7e66676103653a3ac26840cdb0383797fc431cb51c99000f5b1"
         },
         "docs/user/computer-use.md": {
-          "url": "https://github.com/dbalders/TritonAI-Harness/blob/v0.3.5/docs/user/computer-use.md",
+          "url": "https://github.com/UCSD/TritonAI-Harness/blob/v0.3.5/docs/user/computer-use.md",
           "sha256": "a3469539e97311244af264677a34bb768ae4e819648aeb42ac45220e9b0afd08"
         },
         "docs/user/permission-modes.md": {
-          "url": "https://github.com/dbalders/TritonAI-Harness/blob/v0.3.5/docs/user/permission-modes.md",
+          "url": "https://github.com/UCSD/TritonAI-Harness/blob/v0.3.5/docs/user/permission-modes.md",
           "sha256": "58a4e5b6e7a6a38a61bc6d530b121dd80cda5f1d61e51414077c2ac3659e87ea"
         },
         "docs/user/memory.md": {
-          "url": "https://github.com/dbalders/TritonAI-Harness/blob/v0.3.5/docs/user/memory.md",
+          "url": "https://github.com/UCSD/TritonAI-Harness/blob/v0.3.5/docs/user/memory.md",
           "sha256": "6713b2708e7513b29d93a82213c281ebd9175b51af2a3acbc7919f8f16bbfc07"
         },
         "docs/user/telemetry.md": {
-          "url": "https://github.com/dbalders/TritonAI-Harness/blob/v0.3.5/docs/user/telemetry.md",
+          "url": "https://github.com/UCSD/TritonAI-Harness/blob/v0.3.5/docs/user/telemetry.md",
           "sha256": "49bb48bedb378a0cb9d8c01f2ae63bfc14a0d5fb56f3edd03e29d1b1b4861906"
         },
         "docs/user/tritonai-commons.md": {
-          "url": "https://github.com/dbalders/TritonAI-Harness/blob/v0.3.5/docs/user/tritonai-commons.md",
+          "url": "https://github.com/UCSD/TritonAI-Harness/blob/v0.3.5/docs/user/tritonai-commons.md",
           "sha256": "a40fdb5c2df1e9b7749b335cd8c56529c694d767b8c77bd5b8ee6610902830cd"
         },
         "docs/user/composer.md": {
-          "url": "https://github.com/dbalders/TritonAI-Harness/blob/v0.3.5/docs/user/composer.md",
+          "url": "https://github.com/UCSD/TritonAI-Harness/blob/v0.3.5/docs/user/composer.md",
           "sha256": "9e14659f38ba94fdbc31a11e3c799dbd750f3e0e4731dc4b1c25ea08414b7198"
         },
         "README.md": {
-          "url": "https://github.com/dbalders/TritonAI-Harness/blob/v0.3.5/README.md",
+          "url": "https://github.com/UCSD/TritonAI-Harness/blob/v0.3.5/README.md",
           "sha256": "904b26d3a6c8abdc8b028533585c5f971c0cdc96e9de9008b3ed082acd04c069"
         },
         "docs/user/tritonai-access-keys.md": {
-          "url": "https://github.com/dbalders/TritonAI-Harness/blob/v0.3.5/docs/user/tritonai-access-keys.md",
+          "url": "https://github.com/UCSD/TritonAI-Harness/blob/v0.3.5/docs/user/tritonai-access-keys.md",
           "sha256": "dd5ed69543e057ae1737c3fb940cdf5efff4c00988f5b0695f2e336c4a75baca"
         }
       },
@@ -303,7 +303,7 @@
       }
     },
     "v0.3.6": {
-      "source": "https://github.com/dbalders/TritonAI-Harness/releases/tag/v0.3.6",
+      "source": "https://github.com/UCSD/TritonAI-Harness/releases/tag/v0.3.6",
       "sourceDigest": "38c779739a6b4f42fabf78a31c5007f46dc2c30faab12441bd0b2a0f8e6bc86c",
       "lastReviewed": "2026-10-08",
       "reviewStatus": "source-verified",
@@ -349,7 +349,7 @@
             "text": "You can now sign in with your UCSD account. Signing in is optional, and once you do, the app renews your session automatically.",
             "evidence": [
               {
-                "source": "https://github.com/dbalders/TritonAI-Harness/releases/tag/v0.3.6",
+                "source": "https://github.com/UCSD/TritonAI-Harness/releases/tag/v0.3.6",
                 "quote": "Optional UCSD sign-in with automatic session renewal and the campus account service included by default."
               }
             ]
@@ -358,7 +358,7 @@
             "text": "New tool connections for Lucid and Tableau are included, and the list of available tools is now sorted alphabetically so connections are easier to find.",
             "evidence": [
               {
-                "source": "https://github.com/dbalders/TritonAI-Harness/releases/tag/v0.3.6",
+                "source": "https://github.com/UCSD/TritonAI-Harness/releases/tag/v0.3.6",
                 "quote": "Plugins v0.1.10, including Lucid and Tableau, simpler Kuali Build wording, and alphabetical plugin cards."
               }
             ]
@@ -367,11 +367,11 @@
             "text": "Saved notes that sync through OneDrive are better protected: notes are kept when two computers are confused for each other, and turning sync off now cancels a pending OneDrive sign-in.",
             "evidence": [
               {
-                "source": "https://github.com/dbalders/TritonAI-Harness/releases/tag/v0.3.6",
+                "source": "https://github.com/UCSD/TritonAI-Harness/releases/tag/v0.3.6",
                 "quote": "Memory sync ownership safeguards and current upstream client improvements."
               },
               {
-                "source": "https://github.com/dbalders/TritonAI-Harness/releases/tag/v0.3.6",
+                "source": "https://github.com/UCSD/TritonAI-Harness/releases/tag/v0.3.6",
                 "quote": "fix(memory): turning sync off cancels a pending OneDrive sign-in by @dbalders in https://github.com/dbalders/TritonAI-Harness/pull/342"
               }
             ]
@@ -380,11 +380,11 @@
             "text": "Starting a new chat now places your cursor in the message box right away, and status labels in project folders are back.",
             "evidence": [
               {
-                "source": "https://github.com/dbalders/TritonAI-Harness/releases/tag/v0.3.6",
+                "source": "https://github.com/UCSD/TritonAI-Harness/releases/tag/v0.3.6",
                 "quote": "fix(web): new thread button focuses the composer by @dbalders in https://github.com/dbalders/TritonAI-Harness/pull/344"
               },
               {
-                "source": "https://github.com/dbalders/TritonAI-Harness/releases/tag/v0.3.6",
+                "source": "https://github.com/UCSD/TritonAI-Harness/releases/tag/v0.3.6",
                 "quote": "fix(web): restore status labels in project folders by @dbalders in https://github.com/dbalders/TritonAI-Harness/pull/343"
               }
             ]
@@ -396,11 +396,11 @@
               "text": "To update the app, open Settings, choose About, and click Check for Updates. Use the full TritonAI Installer only for first-time setup or repairs.",
               "evidence": [
                 {
-                  "source": "https://github.com/dbalders/TritonAI-Harness/blob/v0.3.6/docs/user/updates.md",
+                  "source": "https://github.com/UCSD/TritonAI-Harness/blob/v0.3.6/docs/user/updates.md",
                   "quote": "**Harness application:** use **Settings > About > Check for Updates**."
                 },
                 {
-                  "source": "https://github.com/dbalders/TritonAI-Harness/blob/v0.3.6/docs/user/updates.md",
+                  "source": "https://github.com/UCSD/TritonAI-Harness/blob/v0.3.6/docs/user/updates.md",
                   "quote": "Routine updates are managed in Harness. The full TritonAI Installer is for initial setup and repairs."
                 }
               ]
@@ -409,7 +409,7 @@
               "text": "Do not install the public t3 package or t3.codes scripts; they install a different distribution, not the UCSD-managed TritonAI Harness.",
               "evidence": [
                 {
-                  "source": "https://github.com/dbalders/TritonAI-Harness/blob/v0.3.6/docs/user/install.md",
+                  "source": "https://github.com/UCSD/TritonAI-Harness/blob/v0.3.6/docs/user/install.md",
                   "quote": "They install upstream T3 Code, not the UCSD-managed TritonAI Harness\ndistribution."
                 }
               ]
@@ -420,11 +420,11 @@
               "text": "Computer use, which lets the agent click and type in your local apps, is off by default. Turn it on under Settings, General, Computer use; on a Mac it will ask for Accessibility and Screen Recording access.",
               "evidence": [
                 {
-                  "source": "https://github.com/dbalders/TritonAI-Harness/blob/v0.3.6/docs/user/computer-use.md",
+                  "source": "https://github.com/UCSD/TritonAI-Harness/blob/v0.3.6/docs/user/computer-use.md",
                   "quote": "Computer use is off by default. In the desktop app, open **Settings > General** and turn on **Computer use** to opt in."
                 },
                 {
-                  "source": "https://github.com/dbalders/TritonAI-Harness/blob/v0.3.6/docs/user/computer-use.md",
+                  "source": "https://github.com/UCSD/TritonAI-Harness/blob/v0.3.6/docs/user/computer-use.md",
                   "quote": "On macOS, turning the setting on requests Accessibility and Screen Recording access."
                 }
               ]
@@ -433,11 +433,11 @@
               "text": "Each chat has its own permission setting for when the agent asks before acting. New chats start in Full access unless you choose another mode before sending.",
               "evidence": [
                 {
-                  "source": "https://github.com/dbalders/TritonAI-Harness/blob/v0.3.6/docs/user/permission-modes.md",
+                  "source": "https://github.com/UCSD/TritonAI-Harness/blob/v0.3.6/docs/user/permission-modes.md",
                   "quote": "The mode is set per thread, from the mode control in the message composer."
                 },
                 {
-                  "source": "https://github.com/dbalders/TritonAI-Harness/blob/v0.3.6/docs/user/permission-modes.md",
+                  "source": "https://github.com/UCSD/TritonAI-Harness/blob/v0.3.6/docs/user/permission-modes.md",
                   "quote": "otherwise new threads start in **Full access** unless you pick something else\nbefore sending."
                 }
               ]
@@ -448,11 +448,11 @@
               "text": "Memory, which keeps daily summaries of your chats as notes on your computer, is on by default. You can turn it off under Settings, General, Memory; your existing notes stay.",
               "evidence": [
                 {
-                  "source": "https://github.com/dbalders/TritonAI-Harness/blob/v0.3.6/docs/user/memory.md",
+                  "source": "https://github.com/UCSD/TritonAI-Harness/blob/v0.3.6/docs/user/memory.md",
                   "quote": "Memory is on by default for new and existing installations, including Nightly."
                 },
                 {
-                  "source": "https://github.com/dbalders/TritonAI-Harness/blob/v0.3.6/docs/user/memory.md",
+                  "source": "https://github.com/UCSD/TritonAI-Harness/blob/v0.3.6/docs/user/memory.md",
                   "quote": "The switch is under **Settings > General > Memory**."
                 }
               ]
@@ -461,11 +461,11 @@
               "text": "Notes stay on each computer unless you separately turn on Sync memory with OneDrive, which copies them to your OneDrive and brings in notes from your other computers. The app also sends anonymous usage counts; it does not include your prompts, responses, or file contents.",
               "evidence": [
                 {
-                  "source": "https://github.com/dbalders/TritonAI-Harness/blob/v0.3.6/docs/user/memory.md",
+                  "source": "https://github.com/UCSD/TritonAI-Harness/blob/v0.3.6/docs/user/memory.md",
                   "quote": "To see every computer's notes on each of them, turn on **Sync memory with OneDrive** under **Settings > General > Memory**."
                 },
                 {
-                  "source": "https://github.com/dbalders/TritonAI-Harness/blob/v0.3.6/docs/user/telemetry.md",
+                  "source": "https://github.com/UCSD/TritonAI-Harness/blob/v0.3.6/docs/user/telemetry.md",
                   "quote": "Events do not include prompts, responses, file contents, file paths, project or thread names, model names, authentication tokens, provider account IDs, conversation IDs, raw provider events, or child-agent output."
                 }
               ]
@@ -476,7 +476,7 @@
               "text": "Find reusable skills from the campus community in Settings, Skills, under TritonAI Commons. Skills you create stay under Your Skills until you choose to share them.",
               "evidence": [
                 {
-                  "source": "https://github.com/dbalders/TritonAI-Harness/blob/v0.3.6/docs/user/tritonai-commons.md",
+                  "source": "https://github.com/UCSD/TritonAI-Harness/blob/v0.3.6/docs/user/tritonai-commons.md",
                   "quote": "TritonAI Commons is the public skill library in **Settings → Skills**. AI Team and Community skills come from Commons; skills you create or add locally stay under **Your Skills** until you decide to publish them."
                 }
               ]
@@ -487,7 +487,7 @@
               "text": "If you want the agent to pause before changing files or running commands, pick Supervised for that chat. It is a good choice the first time you run an unfamiliar task.",
               "evidence": [
                 {
-                  "source": "https://github.com/dbalders/TritonAI-Harness/blob/v0.3.6/docs/user/permission-modes.md",
+                  "source": "https://github.com/UCSD/TritonAI-Harness/blob/v0.3.6/docs/user/permission-modes.md",
                   "quote": "Use **Supervised** when you want commands needing additional permissions and file changes to wait\nfor approval, or the first time you run an unfamiliar task."
                 }
               ]
@@ -496,11 +496,11 @@
               "text": "Give the agent a task in your own words and attach the files it needs. If the agent is already working, your new message waits in line and sends when it finishes.",
               "evidence": [
                 {
-                  "source": "https://github.com/dbalders/TritonAI-Harness/blob/v0.3.6/docs/user/composer.md",
+                  "source": "https://github.com/UCSD/TritonAI-Harness/blob/v0.3.6/docs/user/composer.md",
                   "quote": "Give the agent a task in the composer. Add files, quote a previous response, or\ninclude a skill when the task needs more context."
                 },
                 {
-                  "source": "https://github.com/dbalders/TritonAI-Harness/blob/v0.3.6/docs/user/composer.md",
+                  "source": "https://github.com/UCSD/TritonAI-Harness/blob/v0.3.6/docs/user/composer.md",
                   "quote": "a message sent during a running turn waits at the end of the conversation as a\ndashed bubble."
                 }
               ]
@@ -511,11 +511,11 @@
               "text": "TritonAI Harness comes with a managed Codex engine connected to TritonAI. You need a TritonAI API key and an internet connection for setup; the installer configures access for you.",
               "evidence": [
                 {
-                  "source": "https://github.com/dbalders/TritonAI-Harness/blob/v0.3.6/README.md",
+                  "source": "https://github.com/UCSD/TritonAI-Harness/blob/v0.3.6/README.md",
                   "quote": "with a managed Codex engine connected to TritonAI."
                 },
                 {
-                  "source": "https://github.com/dbalders/TritonAI-Harness/blob/v0.3.6/README.md",
+                  "source": "https://github.com/UCSD/TritonAI-Harness/blob/v0.3.6/README.md",
                   "quote": "**You’ll need a Mac or Windows PC, a TritonAI API key, and an internet connection for setup.**"
                 }
               ]
@@ -524,11 +524,11 @@
               "text": "To replace your access key, open Settings, Runtime, select your connection, and choose Change key. Settings shows only the last four characters, so the full key stays hidden.",
               "evidence": [
                 {
-                  "source": "https://github.com/dbalders/TritonAI-Harness/blob/v0.3.6/docs/user/tritonai-access-keys.md",
+                  "source": "https://github.com/UCSD/TritonAI-Harness/blob/v0.3.6/docs/user/tritonai-access-keys.md",
                   "quote": "Select **Change key**, enter the replacement, and choose **Check access & save**."
                 },
                 {
-                  "source": "https://github.com/dbalders/TritonAI-Harness/blob/v0.3.6/docs/user/tritonai-access-keys.md",
+                  "source": "https://github.com/UCSD/TritonAI-Harness/blob/v0.3.6/docs/user/tritonai-access-keys.md",
                   "quote": "The **Access key** status shows the last four characters of its configured key as\n**Ends in abcd**, so you can identify it without revealing the full key."
                 }
               ]
@@ -538,43 +538,43 @@
       },
       "sourceDocuments": {
         "docs/user/install.md": {
-          "url": "https://github.com/dbalders/TritonAI-Harness/blob/v0.3.6/docs/user/install.md",
+          "url": "https://github.com/UCSD/TritonAI-Harness/blob/v0.3.6/docs/user/install.md",
           "sha256": "35e69563de1d9e656a0e91099eff32172f8cb31f385b70f1c9169f14fb1230a5"
         },
         "docs/user/updates.md": {
-          "url": "https://github.com/dbalders/TritonAI-Harness/blob/v0.3.6/docs/user/updates.md",
+          "url": "https://github.com/UCSD/TritonAI-Harness/blob/v0.3.6/docs/user/updates.md",
           "sha256": "c1a4ead3a9a1a7e66676103653a3ac26840cdb0383797fc431cb51c99000f5b1"
         },
         "docs/user/computer-use.md": {
-          "url": "https://github.com/dbalders/TritonAI-Harness/blob/v0.3.6/docs/user/computer-use.md",
+          "url": "https://github.com/UCSD/TritonAI-Harness/blob/v0.3.6/docs/user/computer-use.md",
           "sha256": "a3469539e97311244af264677a34bb768ae4e819648aeb42ac45220e9b0afd08"
         },
         "docs/user/permission-modes.md": {
-          "url": "https://github.com/dbalders/TritonAI-Harness/blob/v0.3.6/docs/user/permission-modes.md",
+          "url": "https://github.com/UCSD/TritonAI-Harness/blob/v0.3.6/docs/user/permission-modes.md",
           "sha256": "58a4e5b6e7a6a38a61bc6d530b121dd80cda5f1d61e51414077c2ac3659e87ea"
         },
         "docs/user/memory.md": {
-          "url": "https://github.com/dbalders/TritonAI-Harness/blob/v0.3.6/docs/user/memory.md",
+          "url": "https://github.com/UCSD/TritonAI-Harness/blob/v0.3.6/docs/user/memory.md",
           "sha256": "ac5ed10f4c8c67a765463ab4d1692236e3e1cebce29858c2214e7631f63d497c"
         },
         "docs/user/telemetry.md": {
-          "url": "https://github.com/dbalders/TritonAI-Harness/blob/v0.3.6/docs/user/telemetry.md",
+          "url": "https://github.com/UCSD/TritonAI-Harness/blob/v0.3.6/docs/user/telemetry.md",
           "sha256": "49bb48bedb378a0cb9d8c01f2ae63bfc14a0d5fb56f3edd03e29d1b1b4861906"
         },
         "docs/user/tritonai-commons.md": {
-          "url": "https://github.com/dbalders/TritonAI-Harness/blob/v0.3.6/docs/user/tritonai-commons.md",
+          "url": "https://github.com/UCSD/TritonAI-Harness/blob/v0.3.6/docs/user/tritonai-commons.md",
           "sha256": "a40fdb5c2df1e9b7749b335cd8c56529c694d767b8c77bd5b8ee6610902830cd"
         },
         "docs/user/composer.md": {
-          "url": "https://github.com/dbalders/TritonAI-Harness/blob/v0.3.6/docs/user/composer.md",
+          "url": "https://github.com/UCSD/TritonAI-Harness/blob/v0.3.6/docs/user/composer.md",
           "sha256": "dba426f6cc9cd0ce6b0f1ccb6ff933f8ad42411b056691d123fed98bcd58ec22"
         },
         "README.md": {
-          "url": "https://github.com/dbalders/TritonAI-Harness/blob/v0.3.6/README.md",
+          "url": "https://github.com/UCSD/TritonAI-Harness/blob/v0.3.6/README.md",
           "sha256": "904b26d3a6c8abdc8b028533585c5f971c0cdc96e9de9008b3ed082acd04c069"
         },
         "docs/user/tritonai-access-keys.md": {
-          "url": "https://github.com/dbalders/TritonAI-Harness/blob/v0.3.6/docs/user/tritonai-access-keys.md",
+          "url": "https://github.com/UCSD/TritonAI-Harness/blob/v0.3.6/docs/user/tritonai-access-keys.md",
           "sha256": "dd5ed69543e057ae1737c3fb940cdf5efff4c00988f5b0695f2e336c4a75baca"
         }
       },
@@ -594,7 +594,7 @@
       }
     },
     "v0.3.7": {
-      "source": "https://github.com/dbalders/TritonAI-Harness/releases/tag/v0.3.7",
+      "source": "https://github.com/UCSD/TritonAI-Harness/releases/tag/v0.3.7",
       "sourceDigest": "537f6698570bc078a9b40b6ba99b4615a469c31cfa21be3d14c83d9931849be5",
       "lastReviewed": "2026-10-15",
       "reviewStatus": "source-verified",
@@ -642,7 +642,7 @@
             "text": "The Tableau connection is no longer included in the stable app; it is only in the separate Nightly version. If you relied on Tableau, you will need the Nightly app to keep using it.",
             "evidence": [
               {
-                "source": "https://github.com/dbalders/TritonAI-Harness/releases/tag/v0.3.7",
+                "source": "https://github.com/UCSD/TritonAI-Harness/releases/tag/v0.3.7",
                 "quote": "Removes Tableau from the stable bundled plugins. Tableau and UCSD Jira remain available only in nightly builds."
               }
             ]
@@ -651,7 +651,7 @@
             "text": "This release adds a new Quiet Workspace theme to the app's appearance options.",
             "evidence": [
               {
-                "source": "https://github.com/dbalders/TritonAI-Harness/releases/tag/v0.3.7",
+                "source": "https://github.com/UCSD/TritonAI-Harness/releases/tag/v0.3.7",
                 "quote": "Introduces the Quiet Workspace theme."
               }
             ]
@@ -660,7 +660,7 @@
             "text": "The saved list of skills now appears right away when you open it, so you spend less time waiting to pick one.",
             "evidence": [
               {
-                "source": "https://github.com/dbalders/TritonAI-Harness/releases/tag/v0.3.7",
+                "source": "https://github.com/UCSD/TritonAI-Harness/releases/tag/v0.3.7",
                 "quote": "Displays the saved skill catalog immediately and refreshes it in the background."
               }
             ]
@@ -669,7 +669,7 @@
             "text": "When the agent asks for your approval, you now see the details of what it plans to do, helping you decide with better information.",
             "evidence": [
               {
-                "source": "https://github.com/dbalders/TritonAI-Harness/releases/tag/v0.3.7",
+                "source": "https://github.com/UCSD/TritonAI-Harness/releases/tag/v0.3.7",
                 "quote": "Shows Harness tool-call arguments in approval prompts."
               }
             ]
@@ -678,7 +678,7 @@
             "text": "Sending feedback now goes through the TritonAI feedback skill, so your comments reach the team through a standard route.",
             "evidence": [
               {
-                "source": "https://github.com/dbalders/TritonAI-Harness/releases/tag/v0.3.7",
+                "source": "https://github.com/UCSD/TritonAI-Harness/releases/tag/v0.3.7",
                 "quote": "Routes `/feedback` through the TritonAI feedback skill."
               }
             ]
@@ -690,11 +690,11 @@
               "text": "Install with the latest TritonAI Installer, which sets up the desktop app, the UCSD-managed setup, and UCSD skills. Do not use the public t3 package or t3.codes scripts.",
               "evidence": [
                 {
-                  "source": "https://github.com/dbalders/TritonAI-Harness/blob/v0.3.7/docs/user/install.md",
+                  "source": "https://github.com/UCSD/TritonAI-Harness/blob/v0.3.7/docs/user/install.md",
                   "quote": "Install TritonAI Harness with the\n[latest TritonAI Installer release](https://github.com/dbalders/TritonAI-Installer/releases/latest)."
                 },
                 {
-                  "source": "https://github.com/dbalders/TritonAI-Harness/blob/v0.3.7/docs/user/install.md",
+                  "source": "https://github.com/UCSD/TritonAI-Harness/blob/v0.3.7/docs/user/install.md",
                   "quote": "Do not use the public `t3` npm package, the `t3.codes` install scripts, or the upstream T3 Code\npackage-registry builds."
                 }
               ]
@@ -703,7 +703,7 @@
               "text": "To update the app, open Settings, then About, and choose Check for Updates. A Harness update also carries UCSD-managed configuration, built-in skills, and the managed plugin composition.",
               "evidence": [
                 {
-                  "source": "https://github.com/dbalders/TritonAI-Harness/blob/v0.3.7/docs/user/updates.md",
+                  "source": "https://github.com/UCSD/TritonAI-Harness/blob/v0.3.7/docs/user/updates.md",
                   "quote": "**Harness application:** use **Settings > About > Check for Updates**. A Harness update also carries UCSD-managed configuration, built-in skills, and the managed plugin composition."
                 }
               ]
@@ -714,7 +714,7 @@
               "text": "Computer use is off by default. To opt in on the desktop app, open Settings, then General, and turn on Computer use.",
               "evidence": [
                 {
-                  "source": "https://github.com/dbalders/TritonAI-Harness/blob/v0.3.7/docs/user/computer-use.md",
+                  "source": "https://github.com/UCSD/TritonAI-Harness/blob/v0.3.7/docs/user/computer-use.md",
                   "quote": "Computer use is off by default. In the desktop app, open **Settings > General** and turn on **Computer use** to opt in."
                 }
               ]
@@ -723,11 +723,11 @@
               "text": "A permission mode controls how much the agent does on its own and when it stops to ask you. New tasks start in Full access unless you pick another mode before sending.",
               "evidence": [
                 {
-                  "source": "https://github.com/dbalders/TritonAI-Harness/blob/v0.3.7/docs/user/permission-modes.md",
+                  "source": "https://github.com/UCSD/TritonAI-Harness/blob/v0.3.7/docs/user/permission-modes.md",
                   "quote": "A permission mode controls how much the agent does on its own and when it stops to ask you."
                 },
                 {
-                  "source": "https://github.com/dbalders/TritonAI-Harness/blob/v0.3.7/docs/user/permission-modes.md",
+                  "source": "https://github.com/UCSD/TritonAI-Harness/blob/v0.3.7/docs/user/permission-modes.md",
                   "quote": "otherwise new threads start in **Full access** unless you pick something else\nbefore sending."
                 }
               ]
@@ -738,11 +738,11 @@
               "text": "Memory is on by default and keeps a daily summary of your tasks as notes on each computer. Your own notes in the Notes folder are never changed by Memory.",
               "evidence": [
                 {
-                  "source": "https://github.com/dbalders/TritonAI-Harness/blob/v0.3.7/docs/user/memory.md",
+                  "source": "https://github.com/UCSD/TritonAI-Harness/blob/v0.3.7/docs/user/memory.md",
                   "quote": "Memory is on by default for new and existing installations, including Nightly."
                 },
                 {
-                  "source": "https://github.com/dbalders/TritonAI-Harness/blob/v0.3.7/docs/user/memory.md",
+                  "source": "https://github.com/UCSD/TritonAI-Harness/blob/v0.3.7/docs/user/memory.md",
                   "quote": "`Notes/`: your own notes. Memory never changes them."
                 }
               ]
@@ -751,11 +751,11 @@
               "text": "To see every computer's notes on each of them, turn on Sync memory with OneDrive under Settings, General, Memory. Your notes stay in the same local folder and are also copied to your OneDrive.",
               "evidence": [
                 {
-                  "source": "https://github.com/dbalders/TritonAI-Harness/blob/v0.3.7/docs/user/memory.md",
+                  "source": "https://github.com/UCSD/TritonAI-Harness/blob/v0.3.7/docs/user/memory.md",
                   "quote": "To see every computer's notes on each of them, turn on **Sync memory with OneDrive** under **Settings > General > Memory**."
                 },
                 {
-                  "source": "https://github.com/dbalders/TritonAI-Harness/blob/v0.3.7/docs/user/memory.md",
+                  "source": "https://github.com/UCSD/TritonAI-Harness/blob/v0.3.7/docs/user/memory.md",
                   "quote": "Your notes stay in the same local folder. Memory copies them to `TritonAI Harness/memory/general` in your OneDrive"
                 }
               ]
@@ -766,7 +766,7 @@
               "text": "TritonAI Commons is the public skill library in Settings, then Skills. Skills you create or add locally stay under Your Skills until you decide to publish them.",
               "evidence": [
                 {
-                  "source": "https://github.com/dbalders/TritonAI-Harness/blob/v0.3.7/docs/user/tritonai-commons.md",
+                  "source": "https://github.com/UCSD/TritonAI-Harness/blob/v0.3.7/docs/user/tritonai-commons.md",
                   "quote": "TritonAI Commons is the public skill library in **Settings → Skills**. AI Team and Community skills come from Commons; skills you create or add locally stay under **Your Skills** until you decide to publish them."
                 }
               ]
@@ -775,11 +775,11 @@
               "text": "To share a local skill with UCSD, find it under Your Skills and select Share with UCSD. Only submit material that is safe to publish.",
               "evidence": [
                 {
-                  "source": "https://github.com/dbalders/TritonAI-Harness/blob/v0.3.7/docs/user/tritonai-commons.md",
+                  "source": "https://github.com/UCSD/TritonAI-Harness/blob/v0.3.7/docs/user/tritonai-commons.md",
                   "quote": "Find it under **Your Skills**."
                 },
                 {
-                  "source": "https://github.com/dbalders/TritonAI-Harness/blob/v0.3.7/docs/user/tritonai-commons.md",
+                  "source": "https://github.com/UCSD/TritonAI-Harness/blob/v0.3.7/docs/user/tritonai-commons.md",
                   "quote": "Only submit material that is safe to publish."
                 }
               ]
@@ -790,7 +790,7 @@
               "text": "Use Supervised mode the first time you run an unfamiliar task, so commands needing extra permissions and file changes wait for your approval.",
               "evidence": [
                 {
-                  "source": "https://github.com/dbalders/TritonAI-Harness/blob/v0.3.7/docs/user/permission-modes.md",
+                  "source": "https://github.com/UCSD/TritonAI-Harness/blob/v0.3.7/docs/user/permission-modes.md",
                   "quote": "Use **Supervised** when you want commands needing additional permissions and file changes to wait\nfor approval, or the first time you run an unfamiliar task."
                 }
               ]
@@ -799,7 +799,7 @@
               "text": "Give the agent a task in your own words and attach the files it needs. You can also quote a previous response when the task needs more context.",
               "evidence": [
                 {
-                  "source": "https://github.com/dbalders/TritonAI-Harness/blob/v0.3.7/docs/user/composer.md",
+                  "source": "https://github.com/UCSD/TritonAI-Harness/blob/v0.3.7/docs/user/composer.md",
                   "quote": "Give the agent a task in the composer. Add files, quote a previous response, or\ninclude a skill when the task needs more context."
                 }
               ]
@@ -810,7 +810,7 @@
               "text": "TritonAI Harness combines conversations, tools, and reusable skills in one application, with a managed Codex engine connected to TritonAI.",
               "evidence": [
                 {
-                  "source": "https://github.com/dbalders/TritonAI-Harness/blob/v0.3.7/README.md",
+                  "source": "https://github.com/UCSD/TritonAI-Harness/blob/v0.3.7/README.md",
                   "quote": "TritonAI Harness combines conversations, tools, and reusable skills in one application, with a managed Codex engine connected to TritonAI."
                 }
               ]
@@ -819,11 +819,11 @@
               "text": "To check or change your TritonAI access key, open Settings, then Runtime, and select your connection. Settings shows the last four characters so you can identify the key without revealing it.",
               "evidence": [
                 {
-                  "source": "https://github.com/dbalders/TritonAI-Harness/blob/v0.3.7/docs/user/tritonai-access-keys.md",
+                  "source": "https://github.com/UCSD/TritonAI-Harness/blob/v0.3.7/docs/user/tritonai-access-keys.md",
                   "quote": "Open **Settings → Runtime** and select your local on-prem or frontier connection."
                 },
                 {
-                  "source": "https://github.com/dbalders/TritonAI-Harness/blob/v0.3.7/docs/user/tritonai-access-keys.md",
+                  "source": "https://github.com/UCSD/TritonAI-Harness/blob/v0.3.7/docs/user/tritonai-access-keys.md",
                   "quote": "The **Access key** status shows the last four characters of its configured key as\n**Ends in abcd**, so you can identify it without revealing the full key."
                 }
               ]
@@ -833,47 +833,47 @@
       },
       "sourceDocuments": {
         "docs/user/install.md": {
-          "url": "https://github.com/dbalders/TritonAI-Harness/blob/v0.3.7/docs/user/install.md",
+          "url": "https://github.com/UCSD/TritonAI-Harness/blob/v0.3.7/docs/user/install.md",
           "sha256": "35e69563de1d9e656a0e91099eff32172f8cb31f385b70f1c9169f14fb1230a5"
         },
         "docs/user/updates.md": {
-          "url": "https://github.com/dbalders/TritonAI-Harness/blob/v0.3.7/docs/user/updates.md",
+          "url": "https://github.com/UCSD/TritonAI-Harness/blob/v0.3.7/docs/user/updates.md",
           "sha256": "c1a4ead3a9a1a7e66676103653a3ac26840cdb0383797fc431cb51c99000f5b1"
         },
         "docs/user/ucsd-account.md": {
-          "url": "https://github.com/dbalders/TritonAI-Harness/blob/v0.3.7/docs/user/ucsd-account.md",
+          "url": "https://github.com/UCSD/TritonAI-Harness/blob/v0.3.7/docs/user/ucsd-account.md",
           "sha256": "80429b3cd491add1f0fe8c5873dff012164dc668589c4e2a45f12b0d0ff30ed3"
         },
         "docs/user/computer-use.md": {
-          "url": "https://github.com/dbalders/TritonAI-Harness/blob/v0.3.7/docs/user/computer-use.md",
+          "url": "https://github.com/UCSD/TritonAI-Harness/blob/v0.3.7/docs/user/computer-use.md",
           "sha256": "a3469539e97311244af264677a34bb768ae4e819648aeb42ac45220e9b0afd08"
         },
         "docs/user/permission-modes.md": {
-          "url": "https://github.com/dbalders/TritonAI-Harness/blob/v0.3.7/docs/user/permission-modes.md",
+          "url": "https://github.com/UCSD/TritonAI-Harness/blob/v0.3.7/docs/user/permission-modes.md",
           "sha256": "58a4e5b6e7a6a38a61bc6d530b121dd80cda5f1d61e51414077c2ac3659e87ea"
         },
         "docs/user/memory.md": {
-          "url": "https://github.com/dbalders/TritonAI-Harness/blob/v0.3.7/docs/user/memory.md",
+          "url": "https://github.com/UCSD/TritonAI-Harness/blob/v0.3.7/docs/user/memory.md",
           "sha256": "ac5ed10f4c8c67a765463ab4d1692236e3e1cebce29858c2214e7631f63d497c"
         },
         "docs/user/telemetry.md": {
-          "url": "https://github.com/dbalders/TritonAI-Harness/blob/v0.3.7/docs/user/telemetry.md",
+          "url": "https://github.com/UCSD/TritonAI-Harness/blob/v0.3.7/docs/user/telemetry.md",
           "sha256": "49bb48bedb378a0cb9d8c01f2ae63bfc14a0d5fb56f3edd03e29d1b1b4861906"
         },
         "docs/user/tritonai-commons.md": {
-          "url": "https://github.com/dbalders/TritonAI-Harness/blob/v0.3.7/docs/user/tritonai-commons.md",
+          "url": "https://github.com/UCSD/TritonAI-Harness/blob/v0.3.7/docs/user/tritonai-commons.md",
           "sha256": "a40fdb5c2df1e9b7749b335cd8c56529c694d767b8c77bd5b8ee6610902830cd"
         },
         "docs/user/composer.md": {
-          "url": "https://github.com/dbalders/TritonAI-Harness/blob/v0.3.7/docs/user/composer.md",
+          "url": "https://github.com/UCSD/TritonAI-Harness/blob/v0.3.7/docs/user/composer.md",
           "sha256": "dba426f6cc9cd0ce6b0f1ccb6ff933f8ad42411b056691d123fed98bcd58ec22"
         },
         "README.md": {
-          "url": "https://github.com/dbalders/TritonAI-Harness/blob/v0.3.7/README.md",
+          "url": "https://github.com/UCSD/TritonAI-Harness/blob/v0.3.7/README.md",
           "sha256": "904b26d3a6c8abdc8b028533585c5f971c0cdc96e9de9008b3ed082acd04c069"
         },
         "docs/user/tritonai-access-keys.md": {
-          "url": "https://github.com/dbalders/TritonAI-Harness/blob/v0.3.7/docs/user/tritonai-access-keys.md",
+          "url": "https://github.com/UCSD/TritonAI-Harness/blob/v0.3.7/docs/user/tritonai-access-keys.md",
           "sha256": "dd5ed69543e057ae1737c3fb940cdf5efff4c00988f5b0695f2e336c4a75baca"
         }
       },
@@ -893,7 +893,7 @@
       }
     },
     "v0.4.1": {
-      "source": "https://github.com/dbalders/TritonAI-Harness/releases/tag/v0.4.1",
+      "source": "https://github.com/UCSD/TritonAI-Harness/releases/tag/v0.4.1",
       "sourceDigest": "0009d720b1507ee2a0988720e6b92fcb846675e74ccab4e500cd6885674dfe75",
       "lastReviewed": "2026-10-26",
       "reviewStatus": "source-verified",
@@ -940,7 +940,7 @@
             "text": "Project overviews gather your work in progress, recent updates, project memory, and suggested next steps in one place.",
             "evidence": [
               {
-                "source": "https://github.com/dbalders/TritonAI-Harness/releases/tag/v0.4.1",
+                "source": "https://github.com/UCSD/TritonAI-Harness/releases/tag/v0.4.1",
                 "quote": "**Project overviews:** see work in progress, recent updates, project memory, and suggested next steps in one place."
               }
             ]
@@ -949,7 +949,7 @@
             "text": "Ideas offers ready-to-use suggestions drawn from your recent work, saved memory, and connected tools, and you can edit the draft before sending.",
             "evidence": [
               {
-                "source": "https://github.com/dbalders/TritonAI-Harness/releases/tag/v0.4.1",
+                "source": "https://github.com/UCSD/TritonAI-Harness/releases/tag/v0.4.1",
                 "quote": "**Ideas:** get ready-to-use suggestions based on your recent work, saved memory, and connected tools. Open an editable draft before sending."
               }
             ]
@@ -958,7 +958,7 @@
             "text": "You can record yourself doing a task in your desktop apps and work with the agent to turn the steps into a reusable skill.",
             "evidence": [
               {
-                "source": "https://github.com/dbalders/TritonAI-Harness/releases/tag/v0.4.1",
+                "source": "https://github.com/UCSD/TritonAI-Harness/releases/tag/v0.4.1",
                 "quote": "**Record a skill:** demonstrate a task in your desktop apps, then work with the agent to turn the recorded steps into a reusable skill."
               }
             ]
@@ -967,7 +967,7 @@
             "text": "Memory settings now let you manage memory and optional OneDrive sync for all connected computers from one place.",
             "evidence": [
               {
-                "source": "https://github.com/dbalders/TritonAI-Harness/releases/tag/v0.4.1",
+                "source": "https://github.com/UCSD/TritonAI-Harness/releases/tag/v0.4.1",
                 "quote": "**Memory across computers:** manage memory and OneDrive sync for all connected computers from one place."
               }
             ]
@@ -976,11 +976,11 @@
             "text": "This version removes Tableau and the experimental guided tour from the Stable app; both remain available in Nightly.",
             "evidence": [
               {
-                "source": "https://github.com/dbalders/TritonAI-Harness/releases/tag/v0.4.1",
+                "source": "https://github.com/UCSD/TritonAI-Harness/releases/tag/v0.4.1",
                 "quote": "TritonAI Harness 0.4.1 removes Tableau and the experimental guided tour from Stable."
               },
               {
-                "source": "https://github.com/dbalders/TritonAI-Harness/releases/tag/v0.4.1",
+                "source": "https://github.com/UCSD/TritonAI-Harness/releases/tag/v0.4.1",
                 "quote": "Tableau and the guided tour remain available in Nightly."
               }
             ]
@@ -992,11 +992,11 @@
               "text": "To check for app updates, open Settings, then About, then Check for Updates. Use the full TritonAI Installer only for first-time setup or repairs.",
               "evidence": [
                 {
-                  "source": "https://github.com/dbalders/TritonAI-Harness/blob/v0.4.1/docs/user/install.md",
+                  "source": "https://github.com/UCSD/TritonAI-Harness/blob/v0.4.1/docs/user/install.md",
                   "quote": "After\ninstallation, update the app from **Settings → About → Check for Updates**."
                 },
                 {
-                  "source": "https://github.com/dbalders/TritonAI-Harness/blob/v0.4.1/docs/user/updates.md",
+                  "source": "https://github.com/UCSD/TritonAI-Harness/blob/v0.4.1/docs/user/updates.md",
                   "quote": "Routine updates are managed in Harness. The full TritonAI Installer is for initial setup and repairs."
                 }
               ]
@@ -1005,11 +1005,11 @@
               "text": "UC San Diego sign-in is optional; the app stays usable without it. Find it under Settings, Connections, UC San Diego account.",
               "evidence": [
                 {
-                  "source": "https://github.com/dbalders/TritonAI-Harness/blob/v0.4.1/docs/user/ucsd-account.md",
+                  "source": "https://github.com/UCSD/TritonAI-Harness/blob/v0.4.1/docs/user/ucsd-account.md",
                   "quote": "UC San Diego sign-in is optional. Harness remains usable without it."
                 },
                 {
-                  "source": "https://github.com/dbalders/TritonAI-Harness/blob/v0.4.1/docs/user/ucsd-account.md",
+                  "source": "https://github.com/UCSD/TritonAI-Harness/blob/v0.4.1/docs/user/ucsd-account.md",
                   "quote": "Open **Settings → Connections → UC San Diego account** to sign in."
                 }
               ]
@@ -1020,11 +1020,11 @@
               "text": "Each conversation has its own permission mode, chosen in the message box. New conversations use Auto until you pick something else; routine actions proceed and risky ones still ask.",
               "evidence": [
                 {
-                  "source": "https://github.com/dbalders/TritonAI-Harness/blob/v0.4.1/docs/user/permission-modes.md",
+                  "source": "https://github.com/UCSD/TritonAI-Harness/blob/v0.4.1/docs/user/permission-modes.md",
                   "quote": "The mode is set per thread, from the mode control in the message composer."
                 },
                 {
-                  "source": "https://github.com/dbalders/TritonAI-Harness/blob/v0.4.1/docs/user/permission-modes.md",
+                  "source": "https://github.com/UCSD/TritonAI-Harness/blob/v0.4.1/docs/user/permission-modes.md",
                   "quote": "Until you choose a mode, new threads use\nyour app or project default, which starts as **Auto**."
                 }
               ]
@@ -1033,7 +1033,7 @@
               "text": "Computer use, which lets the agent click and type in your desktop apps, is off by default. Turn it on in Settings, General, Computer use.",
               "evidence": [
                 {
-                  "source": "https://github.com/dbalders/TritonAI-Harness/blob/v0.4.1/docs/user/computer-use.md",
+                  "source": "https://github.com/UCSD/TritonAI-Harness/blob/v0.4.1/docs/user/computer-use.md",
                   "quote": "Computer use is off by default. In the desktop app, open **Settings > General** and turn on **Computer use** to opt in."
                 }
               ]
@@ -1044,11 +1044,11 @@
               "text": "Memory, which keeps daily summaries of your conversations as local notes, is on by default. You can turn it off in Settings, General, Memory.",
               "evidence": [
                 {
-                  "source": "https://github.com/dbalders/TritonAI-Harness/blob/v0.4.1/docs/user/memory.md",
+                  "source": "https://github.com/UCSD/TritonAI-Harness/blob/v0.4.1/docs/user/memory.md",
                   "quote": "Memory is on by default for new and existing installations, including Nightly."
                 },
                 {
-                  "source": "https://github.com/dbalders/TritonAI-Harness/blob/v0.4.1/docs/user/memory.md",
+                  "source": "https://github.com/UCSD/TritonAI-Harness/blob/v0.4.1/docs/user/memory.md",
                   "quote": "The setting is under **Settings > General > Memory**."
                 }
               ]
@@ -1057,15 +1057,15 @@
               "text": "Optional OneDrive sync copies your notes to your OneDrive so every computer sees them; your notes also stay in the same local folder. Usage data sent to analytics uses a random install ID, not your name or accounts.",
               "evidence": [
                 {
-                  "source": "https://github.com/dbalders/TritonAI-Harness/blob/v0.4.1/docs/user/memory.md",
+                  "source": "https://github.com/UCSD/TritonAI-Harness/blob/v0.4.1/docs/user/memory.md",
                   "quote": "To see every computer's notes on each of them, turn on **Sync memory with OneDrive** under **Settings > General > Memory**."
                 },
                 {
-                  "source": "https://github.com/dbalders/TritonAI-Harness/blob/v0.4.1/docs/user/memory.md",
+                  "source": "https://github.com/UCSD/TritonAI-Harness/blob/v0.4.1/docs/user/memory.md",
                   "quote": "Your notes stay in the same local folder."
                 },
                 {
-                  "source": "https://github.com/dbalders/TritonAI-Harness/blob/v0.4.1/docs/user/telemetry.md",
+                  "source": "https://github.com/UCSD/TritonAI-Harness/blob/v0.4.1/docs/user/telemetry.md",
                   "quote": "It is not derived from your name, accounts, or machine."
                 }
               ]
@@ -1076,11 +1076,11 @@
               "text": "Skills you create stay under Your Skills until you choose Share with UCSD in Settings, Skills. The confirmation explains which files would become public.",
               "evidence": [
                 {
-                  "source": "https://github.com/dbalders/TritonAI-Harness/blob/v0.4.1/docs/user/tritonai-commons.md",
+                  "source": "https://github.com/UCSD/TritonAI-Harness/blob/v0.4.1/docs/user/tritonai-commons.md",
                   "quote": "skills you create or add locally stay under **Your Skills** until you decide to publish them."
                 },
                 {
-                  "source": "https://github.com/dbalders/TritonAI-Harness/blob/v0.4.1/docs/user/tritonai-commons.md",
+                  "source": "https://github.com/UCSD/TritonAI-Harness/blob/v0.4.1/docs/user/tritonai-commons.md",
                   "quote": "Read and accept the public-share confirmation. It identifies the exact local folder and explains that its supported, non-hidden text files will become public."
                 }
               ]
@@ -1091,7 +1091,7 @@
               "text": "Give the agent a task in your own words and attach the files it needs. You can also quote an earlier response to give it more context.",
               "evidence": [
                 {
-                  "source": "https://github.com/dbalders/TritonAI-Harness/blob/v0.4.1/docs/user/composer.md",
+                  "source": "https://github.com/UCSD/TritonAI-Harness/blob/v0.4.1/docs/user/composer.md",
                   "quote": "Give the agent a task in the composer. Add files, quote a previous response, or\ninclude a skill when the task needs more context."
                 }
               ]
@@ -1100,7 +1100,7 @@
               "text": "Use Supervised mode the first time you run an unfamiliar task, so commands and file changes wait for your approval.",
               "evidence": [
                 {
-                  "source": "https://github.com/dbalders/TritonAI-Harness/blob/v0.4.1/docs/user/permission-modes.md",
+                  "source": "https://github.com/UCSD/TritonAI-Harness/blob/v0.4.1/docs/user/permission-modes.md",
                   "quote": "Use **Supervised** when you want commands needing additional permissions and file changes to wait\nfor approval, or the first time you run an unfamiliar task."
                 }
               ]
@@ -1111,7 +1111,7 @@
               "text": "Harness comes with a managed Codex engine connected to TritonAI, so you do not need to install Node.js or Codex yourself.",
               "evidence": [
                 {
-                  "source": "https://github.com/dbalders/TritonAI-Harness/blob/v0.4.1/README.md",
+                  "source": "https://github.com/UCSD/TritonAI-Harness/blob/v0.4.1/README.md",
                   "quote": "The installer handles the runtime setup; you do not need to install Node.js or Codex separately."
                 }
               ]
@@ -1120,11 +1120,11 @@
               "text": "To replace your TritonAI access key, open Settings, Runtime, select your connection, and choose Change key. Settings shows only the last four characters.",
               "evidence": [
                 {
-                  "source": "https://github.com/dbalders/TritonAI-Harness/blob/v0.4.1/docs/user/tritonai-access-keys.md",
+                  "source": "https://github.com/UCSD/TritonAI-Harness/blob/v0.4.1/docs/user/tritonai-access-keys.md",
                   "quote": "Select **Change key**, enter the replacement, and choose **Check access & save**."
                 },
                 {
-                  "source": "https://github.com/dbalders/TritonAI-Harness/blob/v0.4.1/docs/user/tritonai-access-keys.md",
+                  "source": "https://github.com/UCSD/TritonAI-Harness/blob/v0.4.1/docs/user/tritonai-access-keys.md",
                   "quote": "The **Access key** status shows the last four characters of its configured key"
                 }
               ]
@@ -1134,47 +1134,47 @@
       },
       "sourceDocuments": {
         "docs/user/install.md": {
-          "url": "https://github.com/dbalders/TritonAI-Harness/blob/v0.4.1/docs/user/install.md",
+          "url": "https://github.com/UCSD/TritonAI-Harness/blob/v0.4.1/docs/user/install.md",
           "sha256": "35e69563de1d9e656a0e91099eff32172f8cb31f385b70f1c9169f14fb1230a5"
         },
         "docs/user/updates.md": {
-          "url": "https://github.com/dbalders/TritonAI-Harness/blob/v0.4.1/docs/user/updates.md",
+          "url": "https://github.com/UCSD/TritonAI-Harness/blob/v0.4.1/docs/user/updates.md",
           "sha256": "b9a2d826a1ee4518de5c49d19a2269659873b2d88dcc9041431e2dee0a2acd08"
         },
         "docs/user/ucsd-account.md": {
-          "url": "https://github.com/dbalders/TritonAI-Harness/blob/v0.4.1/docs/user/ucsd-account.md",
+          "url": "https://github.com/UCSD/TritonAI-Harness/blob/v0.4.1/docs/user/ucsd-account.md",
           "sha256": "80429b3cd491add1f0fe8c5873dff012164dc668589c4e2a45f12b0d0ff30ed3"
         },
         "docs/user/computer-use.md": {
-          "url": "https://github.com/dbalders/TritonAI-Harness/blob/v0.4.1/docs/user/computer-use.md",
+          "url": "https://github.com/UCSD/TritonAI-Harness/blob/v0.4.1/docs/user/computer-use.md",
           "sha256": "c9f024cd7069830977838d5519fc68df01e3d5103469924cb75a74bf44ce48cb"
         },
         "docs/user/permission-modes.md": {
-          "url": "https://github.com/dbalders/TritonAI-Harness/blob/v0.4.1/docs/user/permission-modes.md",
+          "url": "https://github.com/UCSD/TritonAI-Harness/blob/v0.4.1/docs/user/permission-modes.md",
           "sha256": "e56934920f576fd4a517c6054575034d49e73a45ca1494232ca76e48a60b4bf9"
         },
         "docs/user/memory.md": {
-          "url": "https://github.com/dbalders/TritonAI-Harness/blob/v0.4.1/docs/user/memory.md",
+          "url": "https://github.com/UCSD/TritonAI-Harness/blob/v0.4.1/docs/user/memory.md",
           "sha256": "7f5e50e3596703f3ac03c0165edf577a289e2d24be095d15679d547eb7ab8de0"
         },
         "docs/user/telemetry.md": {
-          "url": "https://github.com/dbalders/TritonAI-Harness/blob/v0.4.1/docs/user/telemetry.md",
+          "url": "https://github.com/UCSD/TritonAI-Harness/blob/v0.4.1/docs/user/telemetry.md",
           "sha256": "c4f9dba1e388729781cae3519efde60d3f1aeb4cf9f3ecbe0ada8fd0d3b279e0"
         },
         "docs/user/tritonai-commons.md": {
-          "url": "https://github.com/dbalders/TritonAI-Harness/blob/v0.4.1/docs/user/tritonai-commons.md",
+          "url": "https://github.com/UCSD/TritonAI-Harness/blob/v0.4.1/docs/user/tritonai-commons.md",
           "sha256": "a40fdb5c2df1e9b7749b335cd8c56529c694d767b8c77bd5b8ee6610902830cd"
         },
         "docs/user/composer.md": {
-          "url": "https://github.com/dbalders/TritonAI-Harness/blob/v0.4.1/docs/user/composer.md",
+          "url": "https://github.com/UCSD/TritonAI-Harness/blob/v0.4.1/docs/user/composer.md",
           "sha256": "db90a573cf8d61ac54cf85818f2691b79947f5163ad0a6a0415b4634cf11fe9b"
         },
         "README.md": {
-          "url": "https://github.com/dbalders/TritonAI-Harness/blob/v0.4.1/README.md",
+          "url": "https://github.com/UCSD/TritonAI-Harness/blob/v0.4.1/README.md",
           "sha256": "e9c06df820c29889e5e32320cec74bc6bdbd093aca5c26e96899312b354ae37f"
         },
         "docs/user/tritonai-access-keys.md": {
-          "url": "https://github.com/dbalders/TritonAI-Harness/blob/v0.4.1/docs/user/tritonai-access-keys.md",
+          "url": "https://github.com/UCSD/TritonAI-Harness/blob/v0.4.1/docs/user/tritonai-access-keys.md",
           "sha256": "dd5ed69543e057ae1737c3fb940cdf5efff4c00988f5b0695f2e336c4a75baca"
         }
       },
@@ -1194,7 +1194,7 @@
       }
     },
     "v0.4.2": {
-      "source": "https://github.com/dbalders/TritonAI-Harness/releases/tag/v0.4.2",
+      "source": "https://github.com/UCSD/TritonAI-Harness/releases/tag/v0.4.2",
       "sourceDigest": "2471166f84ec3f3ef00084030a42a5e86efd6b18362a86f6bd25a60e2b8c52b9",
       "lastReviewed": "2026-11-17",
       "reviewStatus": "source-verified",
@@ -1240,7 +1240,7 @@
             "text": "A clearer Project Home and reorganized settings make project activity and next steps easier to find.",
             "evidence": [
               {
-                "source": "https://github.com/dbalders/TritonAI-Harness/releases/tag/v0.4.2",
+                "source": "https://github.com/UCSD/TritonAI-Harness/releases/tag/v0.4.2",
                 "quote": "A clearer Project Home and reorganized settings make project activity and next steps easier to find."
               }
             ]
@@ -1249,7 +1249,7 @@
             "text": "Outlook Inbox listings and individual message reads now include follow-up flags. Keyword-search results can still omit flags when Microsoft does not provide them.",
             "evidence": [
               {
-                "source": "https://github.com/dbalders/TritonAI-Harness/releases/tag/v0.4.2",
+                "source": "https://github.com/UCSD/TritonAI-Harness/releases/tag/v0.4.2",
                 "quote": "Outlook Inbox listings and individual message reads include follow-up flags. Keyword-search results can still omit flags when Microsoft does not provide them."
               }
             ]
@@ -1258,11 +1258,11 @@
             "text": "Computer use requests that previously failed to send now work. Computer use is off by default; turn it on in the desktop app under Settings > General.",
             "evidence": [
               {
-                "source": "https://github.com/dbalders/TritonAI-Harness/releases/tag/v0.4.2",
+                "source": "https://github.com/UCSD/TritonAI-Harness/releases/tag/v0.4.2",
                 "quote": "Fixes `/computer-use` requests that previously failed to send."
               },
               {
-                "source": "https://github.com/dbalders/TritonAI-Harness/blob/v0.4.2/docs/user/computer-use.md",
+                "source": "https://github.com/UCSD/TritonAI-Harness/blob/v0.4.2/docs/user/computer-use.md",
                 "quote": "Computer use is off by default. In the desktop app, open **Settings > General** and turn on **Computer use** to opt in."
               }
             ]
@@ -1274,11 +1274,11 @@
               "text": "Use the latest TritonAI Installer for setup; it installs the desktop app, the managed runtime, and UCSD skills. Update the app from Settings > About > Check for Updates.",
               "evidence": [
                 {
-                  "source": "https://github.com/dbalders/TritonAI-Harness/blob/v0.4.2/docs/user/install.md",
+                  "source": "https://github.com/UCSD/TritonAI-Harness/blob/v0.4.2/docs/user/install.md",
                   "quote": "The Installer sets up the desktop app, the UCSD-managed Codex runtime and its Node.js runtime,"
                 },
                 {
-                  "source": "https://github.com/dbalders/TritonAI-Harness/blob/v0.4.2/docs/user/updates.md",
+                  "source": "https://github.com/UCSD/TritonAI-Harness/blob/v0.4.2/docs/user/updates.md",
                   "quote": "**Harness application:** use **Settings > About > Check for Updates**."
                 }
               ]
@@ -1287,7 +1287,7 @@
               "text": "UC San Diego sign-in is optional. Harness remains usable without it.",
               "evidence": [
                 {
-                  "source": "https://github.com/dbalders/TritonAI-Harness/blob/v0.4.2/docs/user/ucsd-account.md",
+                  "source": "https://github.com/UCSD/TritonAI-Harness/blob/v0.4.2/docs/user/ucsd-account.md",
                   "quote": "UC San Diego sign-in is optional. Harness remains usable without it."
                 }
               ]
@@ -1298,15 +1298,15 @@
               "text": "Computer use is off by default; turn it on in the desktop app under Settings > General. It works only with the Codex provider and only on the local desktop backend, so WSL, SSH, and other remote backends do not receive it.",
               "evidence": [
                 {
-                  "source": "https://github.com/dbalders/TritonAI-Harness/blob/v0.4.2/docs/user/computer-use.md",
+                  "source": "https://github.com/UCSD/TritonAI-Harness/blob/v0.4.2/docs/user/computer-use.md",
                   "quote": "Computer use is off by default. In the desktop app, open **Settings > General** and turn on **Computer use** to opt in."
                 },
                 {
-                  "source": "https://github.com/dbalders/TritonAI-Harness/blob/v0.4.2/docs/user/computer-use.md",
+                  "source": "https://github.com/UCSD/TritonAI-Harness/blob/v0.4.2/docs/user/computer-use.md",
                   "quote": "Computer use currently works with the Codex provider. Claude, Cursor, Grok, and OpenCode sessions do not receive the computer-use tools in this release."
                 },
                 {
-                  "source": "https://github.com/dbalders/TritonAI-Harness/blob/v0.4.2/docs/user/computer-use.md",
+                  "source": "https://github.com/UCSD/TritonAI-Harness/blob/v0.4.2/docs/user/computer-use.md",
                   "quote": "Computer use is available only to the local desktop backend. WSL, SSH, and other remote backends intentionally do not receive the host computer-use connection."
                 }
               ]
@@ -1315,27 +1315,27 @@
               "text": "Permission modes are set for each chat from the message composer. New chats remember the last mode you chose on that device, and a chat created inside another chat keeps that chat's mode. Until you choose, new chats use your app or project default, which starts as Auto.",
               "evidence": [
                 {
-                  "source": "https://github.com/dbalders/TritonAI-Harness/blob/v0.4.2/docs/user/permission-modes.md",
+                  "source": "https://github.com/UCSD/TritonAI-Harness/blob/v0.4.2/docs/user/permission-modes.md",
                   "quote": "The mode is set per thread, from the mode control in the message composer."
                 },
                 {
-                  "source": "https://github.com/dbalders/TritonAI-Harness/blob/v0.4.2/docs/user/permission-modes.md",
+                  "source": "https://github.com/UCSD/TritonAI-Harness/blob/v0.4.2/docs/user/permission-modes.md",
                   "quote": "New threads opened in the app remember the last mode you chose in the composer"
                 },
                 {
-                  "source": "https://github.com/dbalders/TritonAI-Harness/blob/v0.4.2/docs/user/permission-modes.md",
+                  "source": "https://github.com/UCSD/TritonAI-Harness/blob/v0.4.2/docs/user/permission-modes.md",
                   "quote": "A thread created from inside another thread keeps that"
                 },
                 {
-                  "source": "https://github.com/dbalders/TritonAI-Harness/blob/v0.4.2/docs/user/permission-modes.md",
+                  "source": "https://github.com/UCSD/TritonAI-Harness/blob/v0.4.2/docs/user/permission-modes.md",
                   "quote": "thread's mode."
                 },
                 {
-                  "source": "https://github.com/dbalders/TritonAI-Harness/blob/v0.4.2/docs/user/permission-modes.md",
+                  "source": "https://github.com/UCSD/TritonAI-Harness/blob/v0.4.2/docs/user/permission-modes.md",
                   "quote": "Until you choose a mode, new threads use"
                 },
                 {
-                  "source": "https://github.com/dbalders/TritonAI-Harness/blob/v0.4.2/docs/user/permission-modes.md",
+                  "source": "https://github.com/UCSD/TritonAI-Harness/blob/v0.4.2/docs/user/permission-modes.md",
                   "quote": "your app or project default, which starts as **Auto**."
                 }
               ]
@@ -1346,15 +1346,15 @@
               "text": "Memory is on by default. It keeps daily notes in a local memory folder; your own notes stay in Notes and Memory never changes them.",
               "evidence": [
                 {
-                  "source": "https://github.com/dbalders/TritonAI-Harness/blob/v0.4.2/docs/user/memory.md",
+                  "source": "https://github.com/UCSD/TritonAI-Harness/blob/v0.4.2/docs/user/memory.md",
                   "quote": "Memory is on by default for new and existing installations, including Nightly."
                 },
                 {
-                  "source": "https://github.com/dbalders/TritonAI-Harness/blob/v0.4.2/docs/user/memory.md",
+                  "source": "https://github.com/UCSD/TritonAI-Harness/blob/v0.4.2/docs/user/memory.md",
                   "quote": "Memory lives in a `memory` folder inside the TritonAI Harness home directory, such as `~/.tritonai-harness/memory` or `~/.tritonai-harness-nightly/memory`."
                 },
                 {
-                  "source": "https://github.com/dbalders/TritonAI-Harness/blob/v0.4.2/docs/user/memory.md",
+                  "source": "https://github.com/UCSD/TritonAI-Harness/blob/v0.4.2/docs/user/memory.md",
                   "quote": "`Notes/`: your own notes. Memory never changes them."
                 }
               ]
@@ -1363,23 +1363,23 @@
               "text": "To see every computer's notes, turn on Sync memory with OneDrive. If Microsoft 365 is not connected, Memory shows a code to enter at Microsoft's sign-in page with your UC San Diego account. Notes stay in the local folder and are copied to OneDrive; the Notes folder syncs both ways.",
               "evidence": [
                 {
-                  "source": "https://github.com/dbalders/TritonAI-Harness/blob/v0.4.2/docs/user/memory.md",
+                  "source": "https://github.com/UCSD/TritonAI-Harness/blob/v0.4.2/docs/user/memory.md",
                   "quote": "To see every computer's notes on each of them, turn on **Sync memory with OneDrive** under **Settings > General > Memory**."
                 },
                 {
-                  "source": "https://github.com/dbalders/TritonAI-Harness/blob/v0.4.2/docs/user/memory.md",
+                  "source": "https://github.com/UCSD/TritonAI-Harness/blob/v0.4.2/docs/user/memory.md",
                   "quote": "Otherwise Memory shows a code to enter at Microsoft's sign-in page with your UC San Diego account."
                 },
                 {
-                  "source": "https://github.com/dbalders/TritonAI-Harness/blob/v0.4.2/docs/user/memory.md",
+                  "source": "https://github.com/UCSD/TritonAI-Harness/blob/v0.4.2/docs/user/memory.md",
                   "quote": "Your notes stay in the same local folder."
                 },
                 {
-                  "source": "https://github.com/dbalders/TritonAI-Harness/blob/v0.4.2/docs/user/memory.md",
+                  "source": "https://github.com/UCSD/TritonAI-Harness/blob/v0.4.2/docs/user/memory.md",
                   "quote": "Memory copies them to `TritonAI Harness/memory/general` in your OneDrive"
                 },
                 {
-                  "source": "https://github.com/dbalders/TritonAI-Harness/blob/v0.4.2/docs/user/memory.md",
+                  "source": "https://github.com/UCSD/TritonAI-Harness/blob/v0.4.2/docs/user/memory.md",
                   "quote": "The `Notes` folder syncs both ways"
                 }
               ]
@@ -1390,11 +1390,11 @@
               "text": "TritonAI Commons is the public skill library in Settings → Skills. Skills you create or add locally stay under Your Skills until you decide to publish them.",
               "evidence": [
                 {
-                  "source": "https://github.com/dbalders/TritonAI-Harness/blob/v0.4.2/docs/user/tritonai-commons.md",
+                  "source": "https://github.com/UCSD/TritonAI-Harness/blob/v0.4.2/docs/user/tritonai-commons.md",
                   "quote": "TritonAI Commons is the public skill library in **Settings → Skills**."
                 },
                 {
-                  "source": "https://github.com/dbalders/TritonAI-Harness/blob/v0.4.2/docs/user/tritonai-commons.md",
+                  "source": "https://github.com/UCSD/TritonAI-Harness/blob/v0.4.2/docs/user/tritonai-commons.md",
                   "quote": "skills you create or add locally stay under **Your Skills** until you decide to publish them."
                 }
               ]
@@ -1403,15 +1403,15 @@
               "text": "To share a local skill, select Share with UCSD, then read and accept the public-share confirmation. Submission requires the GitHub integration installed, connected, and allowed to read and write repositories and create pull requests.",
               "evidence": [
                 {
-                  "source": "https://github.com/dbalders/TritonAI-Harness/blob/v0.4.2/docs/user/tritonai-commons.md",
+                  "source": "https://github.com/UCSD/TritonAI-Harness/blob/v0.4.2/docs/user/tritonai-commons.md",
                   "quote": "Select **Share with UCSD**."
                 },
                 {
-                  "source": "https://github.com/dbalders/TritonAI-Harness/blob/v0.4.2/docs/user/tritonai-commons.md",
+                  "source": "https://github.com/UCSD/TritonAI-Harness/blob/v0.4.2/docs/user/tritonai-commons.md",
                   "quote": "Read and accept the public-share confirmation."
                 },
                 {
-                  "source": "https://github.com/dbalders/TritonAI-Harness/blob/v0.4.2/docs/user/tritonai-commons.md",
+                  "source": "https://github.com/UCSD/TritonAI-Harness/blob/v0.4.2/docs/user/tritonai-commons.md",
                   "quote": "Submission requires the GitHub integration to be installed, connected, and allowed to read and write repositories and create pull requests."
                 }
               ]
@@ -1422,11 +1422,11 @@
               "text": "Use Supervised when you want commands needing additional permissions and file changes to wait for approval, or the first time you run an unfamiliar task.",
               "evidence": [
                 {
-                  "source": "https://github.com/dbalders/TritonAI-Harness/blob/v0.4.2/docs/user/permission-modes.md",
+                  "source": "https://github.com/UCSD/TritonAI-Harness/blob/v0.4.2/docs/user/permission-modes.md",
                   "quote": "Use **Supervised** when you want commands needing additional permissions and file changes to wait"
                 },
                 {
-                  "source": "https://github.com/dbalders/TritonAI-Harness/blob/v0.4.2/docs/user/permission-modes.md",
+                  "source": "https://github.com/UCSD/TritonAI-Harness/blob/v0.4.2/docs/user/permission-modes.md",
                   "quote": "for approval, or the first time you run an unfamiliar task."
                 }
               ]
@@ -1435,11 +1435,11 @@
               "text": "On web and desktop, choose Settings → Chat → Follow-up behavior to queue new messages for a later turn or steer the running turn immediately.",
               "evidence": [
                 {
-                  "source": "https://github.com/dbalders/TritonAI-Harness/blob/v0.4.2/docs/user/composer.md",
+                  "source": "https://github.com/UCSD/TritonAI-Harness/blob/v0.4.2/docs/user/composer.md",
                   "quote": "On web and desktop, choose **Settings → Chat → Follow-up behavior** to queue"
                 },
                 {
-                  "source": "https://github.com/dbalders/TritonAI-Harness/blob/v0.4.2/docs/user/composer.md",
+                  "source": "https://github.com/UCSD/TritonAI-Harness/blob/v0.4.2/docs/user/composer.md",
                   "quote": "new messages for a later turn or steer the running turn immediately."
                 }
               ]
@@ -1450,11 +1450,11 @@
               "text": "In Settings → Runtime, select your local on-prem or frontier connection. The Access key status shows the last four characters of its configured key.",
               "evidence": [
                 {
-                  "source": "https://github.com/dbalders/TritonAI-Harness/blob/v0.4.2/docs/user/tritonai-access-keys.md",
+                  "source": "https://github.com/UCSD/TritonAI-Harness/blob/v0.4.2/docs/user/tritonai-access-keys.md",
                   "quote": "Open **Settings → Runtime** and select your local on-prem or frontier connection."
                 },
                 {
-                  "source": "https://github.com/dbalders/TritonAI-Harness/blob/v0.4.2/docs/user/tritonai-access-keys.md",
+                  "source": "https://github.com/UCSD/TritonAI-Harness/blob/v0.4.2/docs/user/tritonai-access-keys.md",
                   "quote": "The **Access key** status shows the last four characters of its configured key as"
                 }
               ]
@@ -1463,7 +1463,7 @@
               "text": "To change a key, select Change key, enter the replacement, and choose Check access & save.",
               "evidence": [
                 {
-                  "source": "https://github.com/dbalders/TritonAI-Harness/blob/v0.4.2/docs/user/tritonai-access-keys.md",
+                  "source": "https://github.com/UCSD/TritonAI-Harness/blob/v0.4.2/docs/user/tritonai-access-keys.md",
                   "quote": "Select **Change key**, enter the replacement, and choose **Check access & save**."
                 }
               ]
@@ -1473,47 +1473,47 @@
       },
       "sourceDocuments": {
         "docs/user/install.md": {
-          "url": "https://github.com/dbalders/TritonAI-Harness/blob/v0.4.2/docs/user/install.md",
+          "url": "https://github.com/UCSD/TritonAI-Harness/blob/v0.4.2/docs/user/install.md",
           "sha256": "63d6e0ab82cd6bc89d3a383ba85f027f8c7d991bf899d9a422a80cf21aa7c436"
         },
         "docs/user/updates.md": {
-          "url": "https://github.com/dbalders/TritonAI-Harness/blob/v0.4.2/docs/user/updates.md",
+          "url": "https://github.com/UCSD/TritonAI-Harness/blob/v0.4.2/docs/user/updates.md",
           "sha256": "b9a2d826a1ee4518de5c49d19a2269659873b2d88dcc9041431e2dee0a2acd08"
         },
         "docs/user/ucsd-account.md": {
-          "url": "https://github.com/dbalders/TritonAI-Harness/blob/v0.4.2/docs/user/ucsd-account.md",
+          "url": "https://github.com/UCSD/TritonAI-Harness/blob/v0.4.2/docs/user/ucsd-account.md",
           "sha256": "80429b3cd491add1f0fe8c5873dff012164dc668589c4e2a45f12b0d0ff30ed3"
         },
         "docs/user/computer-use.md": {
-          "url": "https://github.com/dbalders/TritonAI-Harness/blob/v0.4.2/docs/user/computer-use.md",
+          "url": "https://github.com/UCSD/TritonAI-Harness/blob/v0.4.2/docs/user/computer-use.md",
           "sha256": "c9f024cd7069830977838d5519fc68df01e3d5103469924cb75a74bf44ce48cb"
         },
         "docs/user/permission-modes.md": {
-          "url": "https://github.com/dbalders/TritonAI-Harness/blob/v0.4.2/docs/user/permission-modes.md",
+          "url": "https://github.com/UCSD/TritonAI-Harness/blob/v0.4.2/docs/user/permission-modes.md",
           "sha256": "e56934920f576fd4a517c6054575034d49e73a45ca1494232ca76e48a60b4bf9"
         },
         "docs/user/memory.md": {
-          "url": "https://github.com/dbalders/TritonAI-Harness/blob/v0.4.2/docs/user/memory.md",
+          "url": "https://github.com/UCSD/TritonAI-Harness/blob/v0.4.2/docs/user/memory.md",
           "sha256": "7f5e50e3596703f3ac03c0165edf577a289e2d24be095d15679d547eb7ab8de0"
         },
         "docs/user/telemetry.md": {
-          "url": "https://github.com/dbalders/TritonAI-Harness/blob/v0.4.2/docs/user/telemetry.md",
+          "url": "https://github.com/UCSD/TritonAI-Harness/blob/v0.4.2/docs/user/telemetry.md",
           "sha256": "c4f9dba1e388729781cae3519efde60d3f1aeb4cf9f3ecbe0ada8fd0d3b279e0"
         },
         "docs/user/tritonai-commons.md": {
-          "url": "https://github.com/dbalders/TritonAI-Harness/blob/v0.4.2/docs/user/tritonai-commons.md",
+          "url": "https://github.com/UCSD/TritonAI-Harness/blob/v0.4.2/docs/user/tritonai-commons.md",
           "sha256": "a40fdb5c2df1e9b7749b335cd8c56529c694d767b8c77bd5b8ee6610902830cd"
         },
         "docs/user/composer.md": {
-          "url": "https://github.com/dbalders/TritonAI-Harness/blob/v0.4.2/docs/user/composer.md",
+          "url": "https://github.com/UCSD/TritonAI-Harness/blob/v0.4.2/docs/user/composer.md",
           "sha256": "96c40431c928dceb318ae9dbd4d86f488a64180e6cfc41cf0e17e073b06c0f75"
         },
         "README.md": {
-          "url": "https://github.com/dbalders/TritonAI-Harness/blob/v0.4.2/README.md",
+          "url": "https://github.com/UCSD/TritonAI-Harness/blob/v0.4.2/README.md",
           "sha256": "e9c06df820c29889e5e32320cec74bc6bdbd093aca5c26e96899312b354ae37f"
         },
         "docs/user/tritonai-access-keys.md": {
-          "url": "https://github.com/dbalders/TritonAI-Harness/blob/v0.4.2/docs/user/tritonai-access-keys.md",
+          "url": "https://github.com/UCSD/TritonAI-Harness/blob/v0.4.2/docs/user/tritonai-access-keys.md",
           "sha256": "dd5ed69543e057ae1737c3fb940cdf5efff4c00988f5b0695f2e336c4a75baca"
         }
       },
@@ -1533,7 +1533,7 @@
       }
     },
     "v0.4.3": {
-      "source": "https://github.com/dbalders/TritonAI-Harness/releases/tag/v0.4.3",
+      "source": "https://github.com/UCSD/TritonAI-Harness/releases/tag/v0.4.3",
       "sourceDigest": "b5945d1c2dfbee78fa0e22fb8d238313930434491e6c8321ff286287b8817873",
       "lastReviewed": "2026-12-10",
       "reviewStatus": "source-verified",
@@ -1577,7 +1577,7 @@
             "text": "For UC-hosted models, choose Default (Work / Tasks) or Heavy (Build / Code). Harness shows the current model name and reasoning options for each choice.",
             "evidence": [
               {
-                "source": "https://github.com/dbalders/TritonAI-Harness/releases/tag/v0.4.3",
+                "source": "https://github.com/UCSD/TritonAI-Harness/releases/tag/v0.4.3",
                 "quote": "- On-prem models now appear as **Default** (`Work / Tasks`) and **Heavy** (`Build / Code`) with live underlying model names and reasoning options from TritonAI, so model updates arrive without waiting for a Harness release. Existing conversations on retired model names migrate automatically."
               }
             ]
@@ -1586,7 +1586,7 @@
             "text": "In Plugins, select Connect for Microsoft 365. Sign in through your browser to finish connecting without a device code.",
             "evidence": [
               {
-                "source": "https://github.com/dbalders/TritonAI-Harness/releases/tag/v0.4.3",
+                "source": "https://github.com/UCSD/TritonAI-Harness/releases/tag/v0.4.3",
                 "quote": "- Streamlined Plugins view with one row per integration and one-click connect. Microsoft 365 sign-in now opens your browser and finishes automatically without a device code."
               }
             ]
@@ -1595,7 +1595,7 @@
             "text": "Click the microphone in the message box to dictate through TritonAI. You can start without changing any settings.",
             "evidence": [
               {
-                "source": "https://github.com/dbalders/TritonAI-Harness/releases/tag/v0.4.3",
+                "source": "https://github.com/UCSD/TritonAI-Harness/releases/tag/v0.4.3",
                 "quote": "- Clicking the microphone in the composer now dictates through TritonAI out of the box without opening settings first."
               }
             ]
@@ -1604,7 +1604,7 @@
             "text": "If setup stalls or a connection fails, open Help to check for common problems.",
             "evidence": [
               {
-                "source": "https://github.com/dbalders/TritonAI-Harness/releases/tag/v0.4.3",
+                "source": "https://github.com/UCSD/TritonAI-Harness/releases/tag/v0.4.3",
                 "quote": "- Adds built-in problem diagnosis from Help to inspect common setup and connection issues."
               }
             ]
@@ -1616,7 +1616,7 @@
               "text": "To update an existing installation, open Settings, choose About and select Check for Updates.",
               "evidence": [
                 {
-                  "source": "https://github.com/dbalders/TritonAI-Harness/blob/v0.4.3/docs/user/updates.md",
+                  "source": "https://github.com/UCSD/TritonAI-Harness/blob/v0.4.3/docs/user/updates.md",
                   "quote": "- **Harness application:** use **Settings > About > Check for Updates**. A Harness update also carries UCSD-managed configuration, built-in skills, and the managed plugin composition."
                 }
               ]
@@ -1625,7 +1625,7 @@
               "text": "For help with setup or connection problems, open Help and run the built-in checks.",
               "evidence": [
                 {
-                  "source": "https://github.com/dbalders/TritonAI-Harness/releases/tag/v0.4.3",
+                  "source": "https://github.com/UCSD/TritonAI-Harness/releases/tag/v0.4.3",
                   "quote": "- Adds built-in problem diagnosis from Help to inspect common setup and connection issues."
                 }
               ]
@@ -1636,7 +1636,7 @@
               "text": "Choose permissions in the message box for each chat. New chats remember your last choice on that device. Until you choose, the app or project default starts at Auto. A chat opened inside another chat inherits its mode.",
               "evidence": [
                 {
-                  "source": "https://github.com/dbalders/TritonAI-Harness/blob/v0.4.3/docs/user/permission-modes.md",
+                  "source": "https://github.com/UCSD/TritonAI-Harness/blob/v0.4.3/docs/user/permission-modes.md",
                   "quote": "The mode is set per thread, from the mode control in the message composer. Changing it in one\nthread does not change any other thread. A thread created from inside another thread keeps that\nthread's mode. New threads opened in the app remember the last mode you chose in the composer\non that device, including after restarting the app. Until you choose a mode, new threads use\nyour app or project default, which starts as **Auto**. Existing threads and their explicit\ncomposer choices keep their mode."
                 }
               ]
@@ -1645,11 +1645,11 @@
               "text": "Computer use is off by default. To enable it on your local desktop, open Settings, select General and turn on Computer use. Remote connections do not support it.",
               "evidence": [
                 {
-                  "source": "https://github.com/dbalders/TritonAI-Harness/blob/v0.4.3/docs/user/computer-use.md",
+                  "source": "https://github.com/UCSD/TritonAI-Harness/blob/v0.4.3/docs/user/computer-use.md",
                   "quote": "Computer use is off by default. In the desktop app, open **Settings > General** and turn on **Computer use** to opt in. Turning it off again removes the computer-use tools after TritonAI Harness restarts."
                 },
                 {
-                  "source": "https://github.com/dbalders/TritonAI-Harness/blob/v0.4.3/docs/user/computer-use.md",
+                  "source": "https://github.com/UCSD/TritonAI-Harness/blob/v0.4.3/docs/user/computer-use.md",
                   "quote": "Computer use is available only to the local desktop backend. WSL, SSH, and other remote backends intentionally do not receive the host computer-use connection."
                 }
               ]
@@ -1660,15 +1660,15 @@
               "text": "Memory is on by default. It saves daily summaries in a local folder. You can turn it off under Settings > General > Memory.",
               "evidence": [
                 {
-                  "source": "https://github.com/dbalders/TritonAI-Harness/blob/v0.4.3/docs/user/memory.md",
+                  "source": "https://github.com/UCSD/TritonAI-Harness/blob/v0.4.3/docs/user/memory.md",
                   "quote": "Memory keeps a daily summary of your threads in a folder of Markdown notes, and lets Codex agents look back through it when earlier work matters."
                 },
                 {
-                  "source": "https://github.com/dbalders/TritonAI-Harness/blob/v0.4.3/docs/user/memory.md",
+                  "source": "https://github.com/UCSD/TritonAI-Harness/blob/v0.4.3/docs/user/memory.md",
                   "quote": "Memory is on by default for new and existing installations, including Nightly. When you install an update that adds Memory, it starts automatically unless you have explicitly turned it off. The setting is under **Settings > General > Memory**. Choose **All environments** to turn Memory on or off across connected computers, or select one environment to change it separately. **Mixed** means the connected computers have different settings. Offline computers keep their settings until you reconnect and apply the change."
                 },
                 {
-                  "source": "https://github.com/dbalders/TritonAI-Harness/blob/v0.4.3/docs/user/memory.md",
+                  "source": "https://github.com/UCSD/TritonAI-Harness/blob/v0.4.3/docs/user/memory.md",
                   "quote": "Memory lives in a `memory` folder inside the TritonAI Harness home directory, such as `~/.tritonai-harness/memory` or `~/.tritonai-harness-nightly/memory`. The `general` folder inside it holds:"
                 }
               ]
@@ -1677,11 +1677,11 @@
               "text": "To copy notes between computers, turn on Sync memory with OneDrive under Settings > General > Memory. This is optional. Notes stay on your computer, and your Notes folder syncs both ways.",
               "evidence": [
                 {
-                  "source": "https://github.com/dbalders/TritonAI-Harness/blob/v0.4.3/docs/user/memory.md",
+                  "source": "https://github.com/UCSD/TritonAI-Harness/blob/v0.4.3/docs/user/memory.md",
                   "quote": "To see every computer's notes on each of them, turn on **Sync memory with OneDrive** under **Settings > General > Memory**. If the Microsoft 365 plugin is already connected, sync starts right away. Otherwise Memory shows a code to enter at Microsoft's sign-in page with your UC San Diego account. You can turn sync on or off for all connected environments. Expand **Manage environments** for each computer's status, sign-in, sync, and folder actions. If you sign in for a remote computer, open Microsoft's page on your current computer and enter that remote computer's code; the remote environment receives and stores its own credentials. Pending sign-ins identify the computer they authorize. Sync pauses on computers where Memory is off."
                 },
                 {
-                  "source": "https://github.com/dbalders/TritonAI-Harness/blob/v0.4.3/docs/user/memory.md",
+                  "source": "https://github.com/UCSD/TritonAI-Harness/blob/v0.4.3/docs/user/memory.md",
                   "quote": "Your notes stay in the same local folder. Memory copies them to `TritonAI Harness/memory/general` in your OneDrive (Nightly uses `TritonAI Harness Nightly`) and brings in your other computers' notes about every five minutes. Each computer only changes its own notes, so they never overwrite each other. The `Notes` folder syncs both ways; if you edit the same note on two computers before they sync, you keep both versions, one with \"conflict\" and the computer's name in its title."
                 }
               ]
@@ -1692,7 +1692,7 @@
               "text": "Open Settings > Skills to browse TritonAI Commons. Skills you create or add locally stay under Your Skills until you choose to publish them.",
               "evidence": [
                 {
-                  "source": "https://github.com/dbalders/TritonAI-Harness/blob/v0.4.3/docs/user/tritonai-commons.md",
+                  "source": "https://github.com/UCSD/TritonAI-Harness/blob/v0.4.3/docs/user/tritonai-commons.md",
                   "quote": "TritonAI Commons is the public skill library in **Settings → Skills**. AI Team and Community skills come from Commons; skills you create or add locally stay under **Your Skills** until you decide to publish them."
                 }
               ]
@@ -1703,11 +1703,11 @@
               "text": "For an unfamiliar task, choose Supervised. Where supported, safe reads can proceed while file changes and write tools wait for your approval. How commands are handled depends on the provider.",
               "evidence": [
                 {
-                  "source": "https://github.com/dbalders/TritonAI-Harness/blob/v0.4.3/docs/user/permission-modes.md",
+                  "source": "https://github.com/UCSD/TritonAI-Harness/blob/v0.4.3/docs/user/permission-modes.md",
                   "quote": "**Supervised**: where supported, safe read-only work may proceed without a prompt. Commands that\nneed additional permissions, file-changing operations, and write tools pause and wait for approval.\nExact command handling depends on the provider; work outside the workspace remains restricted."
                 },
                 {
-                  "source": "https://github.com/dbalders/TritonAI-Harness/blob/v0.4.3/docs/user/permission-modes.md",
+                  "source": "https://github.com/UCSD/TritonAI-Harness/blob/v0.4.3/docs/user/permission-modes.md",
                   "quote": "Use **Supervised** when you want commands needing additional permissions and file changes to wait\nfor approval, or the first time you run an unfamiliar task."
                 }
               ]
@@ -1718,7 +1718,7 @@
               "text": "For UC-hosted models, choose Default (Work / Tasks) or Heavy (Build / Code). Harness shows the current model name and reasoning options for each choice.",
               "evidence": [
                 {
-                  "source": "https://github.com/dbalders/TritonAI-Harness/releases/tag/v0.4.3",
+                  "source": "https://github.com/UCSD/TritonAI-Harness/releases/tag/v0.4.3",
                   "quote": "- On-prem models now appear as **Default** (`Work / Tasks`) and **Heavy** (`Build / Code`) with live underlying model names and reasoning options from TritonAI, so model updates arrive without waiting for a Harness release. Existing conversations on retired model names migrate automatically."
                 }
               ]
@@ -1728,23 +1728,23 @@
       },
       "sourceDocuments": {
         "docs/user/updates.md": {
-          "url": "https://github.com/dbalders/TritonAI-Harness/blob/v0.4.3/docs/user/updates.md",
+          "url": "https://github.com/UCSD/TritonAI-Harness/blob/v0.4.3/docs/user/updates.md",
           "sha256": "b9a2d826a1ee4518de5c49d19a2269659873b2d88dcc9041431e2dee0a2acd08"
         },
         "docs/user/permission-modes.md": {
-          "url": "https://github.com/dbalders/TritonAI-Harness/blob/v0.4.3/docs/user/permission-modes.md",
+          "url": "https://github.com/UCSD/TritonAI-Harness/blob/v0.4.3/docs/user/permission-modes.md",
           "sha256": "f6ed68ae6b5286c6ee23b83b259212ab877c4728eff1badb36da93da017845f0"
         },
         "docs/user/computer-use.md": {
-          "url": "https://github.com/dbalders/TritonAI-Harness/blob/v0.4.3/docs/user/computer-use.md",
+          "url": "https://github.com/UCSD/TritonAI-Harness/blob/v0.4.3/docs/user/computer-use.md",
           "sha256": "c9f024cd7069830977838d5519fc68df01e3d5103469924cb75a74bf44ce48cb"
         },
         "docs/user/memory.md": {
-          "url": "https://github.com/dbalders/TritonAI-Harness/blob/v0.4.3/docs/user/memory.md",
+          "url": "https://github.com/UCSD/TritonAI-Harness/blob/v0.4.3/docs/user/memory.md",
           "sha256": "7f5e50e3596703f3ac03c0165edf577a289e2d24be095d15679d547eb7ab8de0"
         },
         "docs/user/tritonai-commons.md": {
-          "url": "https://github.com/dbalders/TritonAI-Harness/blob/v0.4.3/docs/user/tritonai-commons.md",
+          "url": "https://github.com/UCSD/TritonAI-Harness/blob/v0.4.3/docs/user/tritonai-commons.md",
           "sha256": "a40fdb5c2df1e9b7749b335cd8c56529c694d767b8c77bd5b8ee6610902830cd"
         }
       }
