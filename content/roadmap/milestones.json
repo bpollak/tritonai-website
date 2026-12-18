@@ -213,6 +213,7 @@
         "Instructors can request a Canvas course tutor for their course. Self-service course activation remains in development.",
         "Campus App Hosting now runs its first production apps, including Passport Visitor Management and Class Planner, under a shared-responsibility path to support.",
         "The live UCSD Skills Library publishes reusable skills and accepts community submissions, which go through review before publication. The Citizen Developer Guide now helps teams scope a first project and choose a supported delivery path.",
+        "TritonAI Dictation is a desktop pilot for Apple silicon Macs and Windows x64 computers. It uses UC-hosted models through the TritonAI Gateway to place dictated text at the cursor, and installing it requires the TritonAI Harness and a Gateway key.",
         "Personal Harness memory is available in the stable desktop release. Shared team and project memory remains in design, including ownership, access, de-identification, and source review before reuse.",
         "Academic advising remains in a scoped prototype and build phase.",
         "Governance and observability work is documenting data, security, reliability, and operational requirements before broader access."
@@ -229,8 +230,8 @@
         { "label": "View the Harness access update", "href": "/about/tritonai-updates.html#2026-08-21-harness-builder-resources" }
       ],
       "owner": "TritonAI platform and solutions teams",
-      "lastReviewed": "2026-12-11",
-      "source": "Public builder pages including the Developer APIs get-started page, the Skills Library, and the Class Planner and Passport use cases; Harness stable v0.4.3 release; the September 30 and October 1, 2026 TritonAI team planning review; and approved TritonAI team project records; reviewed December 11, 2026",
+      "lastReviewed": "2026-12-17",
+      "source": "Public builder pages including the Get Started with TritonAI page, the Skills Library, the Class Planner and Passport use cases, and the TritonAI Dictation pilot; Harness stable v0.4.3 release; the September 30 and October 1, 2026 TritonAI team planning review; and approved TritonAI team project records; reviewed December 17, 2026",
       "relatedSlides": ["TritonGPT Initiative", "AI Roadmap 2026 — Quarter 3", "Citizen Developer Ecosystem", "Campus App Hosting", "harness-memory-architecture", "harness-memory-scale-ucsd"],
       "icon": "wrench",
       "highlights": [
