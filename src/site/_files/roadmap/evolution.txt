@@ -7,36 +7,54 @@ Triton, the animated mascot, narrates this video with an AI-generated voice.
 Hi! I’m Triton! Can you fit a chemistry lab around a part-time job?
 
 00:04
-Class Planner lets students block out work hours, then compare schedules that fit.
+Class Planner finds schedules that fit.
 
-00:09
-It started in 2023, when UC San Diego tested TritonGPT with staff.
+On screen — Class Planner fits a chemistry lab around a work shift.
 
-00:14
-Campus employees got access in 2024. Students joined in 2025.
+00:07
+TritonGPT began in 2023.
 
-00:20
-By 2026, you could ask a question right in the campus mobile app!
+On screen — UC San Diego tested TritonGPT with staff in 2023.
 
-00:24
-Instructors can point a course assistant to readings they choose.
+00:10
+Employees got access, then students.
 
-00:28
-In Procurement, AI flags contract language for a person to review.
+On screen — Campus employees gained access in 2024 and students in 2025.
+
+00:13
+Now it’s in the campus app!
+
+On screen — In 2026, a student asks about Geisel Library in the UC San Diego app.
+
+00:15
+Course assistants use Canvas materials your instructor selects. In Socratic mode, they ask questions to help you reason it out.
+
+On screen — In this example of productive struggle, a student asks, “Why did it react faster?” The tutor draws on the instructor’s Canvas chemistry lab and asks, “How did heat change the rate of collisions?”
+
+00:22
+In a pilot, average contract review time fell from two hours to eleven minutes.
+
+On screen — Procurement timed the review step for nondisclosure agreements and terms and conditions. At the pilot averages of 120 and 11 minutes per review, ten comparable reviews would take 20 hours manually or 1 hour 50 minutes with AI. This is an illustration. A qualified reviewer still decides which edits to accept.
+
+00:27
+About sixty thousand transcripts a year. The pilot processed two hundred twenty-five an hour.
+
+On screen — Admissions handles about 60,000 transcripts annually. The matching pilot processed 225 per hour. Staff review uncertain matches.
 
 00:33
-Admissions staff can focus on transcripts that are hard to match.
+Our Gateway offers open-weight models hosted at SDSC, and frontier models through recharge.
 
-00:37
-The TritonAI Gateway connects campus apps to AI models.
+On screen — The TritonAI Gateway provides access to open-weight models on sovereign UC infrastructure at the San Diego Supercomputer Center (SDSC). Approved frontier models from cloud hyperscalers are available through recharge.
 
-00:42
-The Harness turns your emails and past decisions into a meeting brief. With Dictation, your words appear at your cursor!
+00:40
+Harness connects your data sources with a shared skills library. One skill prepares your meeting brief. Dictation turns speech into text.
+
+On screen — With permission, Harness can use Outlook, Google Drive and Jira alongside project memory. A shared meeting brief skill highlights the Friday launch and asks who will cover support. Dictation inserts “See you on Friday.”
 
 00:49
 TritonAI powers assistants at Berkeley, Merced, UC ANR, and Fairleigh Dickinson!
 
-The animation pairs UC Berkeley with BearGPT, UC Merced with SCOUT, UC Agriculture and Natural Resources with ANR AI, and Fairleigh Dickinson University with FredGPT.
+On screen — The animation pairs UC Berkeley with BearGPT, UC Merced with SCOUT, UC Agriculture and Natural Resources with ANR AI, and Fairleigh Dickinson University with FredGPT.
 
 00:56
 What would you build next?
