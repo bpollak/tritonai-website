@@ -9,32 +9,34 @@ Hi! I’m Triton! Can you fit a chemistry lab around a part-time job?
 00:04
 Class Planner lets students block out work hours, then compare schedules that fit.
 
-00:10
+00:09
 It started in 2023, when UC San Diego tested TritonGPT with staff.
 
-00:15
+00:14
 Campus employees got access in 2024. Students joined in 2025.
 
 00:20
 By 2026, you could ask a question right in the campus mobile app!
 
-00:25
+00:24
 Instructors can point a course assistant to readings they choose.
 
-00:29
+00:28
 In Procurement, AI flags contract language for a person to review.
 
-00:34
+00:33
 Admissions staff can focus on transcripts that are hard to match.
 
-00:38
+00:37
 The TritonAI Gateway connects campus apps to AI models.
 
-00:43
-With the Harness, staff can compare drafts. With Dictation, you speak, and the words appear at your cursor!
+00:42
+The Harness turns your emails and past decisions into a meeting brief. With Dictation, your words appear at your cursor!
 
-00:50
-UC Merced launched its own assistant, SCOUT!
+00:49
+TritonAI powers assistants at Berkeley, Merced, UC ANR, and Fairleigh Dickinson!
 
-00:53
-That’s TritonAI. What would you build next?
+The animation pairs UC Berkeley with BearGPT, UC Merced with SCOUT, UC Agriculture and Natural Resources with ANR AI, and Fairleigh Dickinson University with FredGPT.
+
+00:56
+What would you build next?

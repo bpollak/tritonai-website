@@ -679,13 +679,13 @@ function renderTrainingVideoIndex(allVideos) {
 function renderRoadmapFilm() {
   return `<figure class="roadmap-film">
     <video id="roadmap-film" width="1920" height="1080" controls muted playsinline preload="none" data-playback="manual"
-      poster="/_images/roadmap/evolution.jpg" aria-labelledby="roadmap-film-title">
-      <source src="/_files/roadmap/evolution.mp4" type="video/mp4">
-      <track kind="captions" src="/_files/roadmap/evolution.vtt" srclang="en" label="English" default>
+      poster="/_images/roadmap/evolution.jpg?v=2" aria-labelledby="roadmap-film-title">
+      <source src="/_files/roadmap/evolution.mp4?v=2" type="video/mp4">
+      <track kind="captions" src="/_files/roadmap/evolution.vtt?v=2" srclang="en" label="English" default>
     </video>
     <figcaption>
       <span><strong id="roadmap-film-title">The evolution of TritonAI</strong> · 59 seconds · AI-generated narration</span>
-      <a href="/_files/roadmap/evolution.txt">Read the video transcript</a>
+      <a href="/_files/roadmap/evolution.txt?v=2">Read the video transcript</a>
     </figcaption>
   </figure>
   <script>document.getElementById("roadmap-film").muted = false;</script>`;
