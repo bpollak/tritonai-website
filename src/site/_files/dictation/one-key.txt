@@ -1,0 +1,19 @@
+TritonAI Dictation for Mac and Windows
+
+Triton narrates with an AI-generated voice. A speaker demonstrates Dictation in an email, a chat and a form.
+
+00:00
+How much can you write with just one key? Meet TritonAI Dictation. Click where you want to write, then hold your shortcut and speak.
+
+00:08
+“Hi Maya, um, can we move the workshop to Friday?” Release the key. Even the “um” is gone.
+
+00:15
+Now, in chat. “Friday at ten works for me!”
+
+00:19
+And in a form, try a shortcut you saved. “Insert workshop details.” Three words. A whole paragraph.
+The shortcut inserts the workshop time, location and what to bring.
+
+00:27
+Less typing. More time for your ideas. TritonAI Dictation, from UC San Diego. [Music fades]

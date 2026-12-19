@@ -549,6 +549,31 @@
   padding: 36px 26px;
 }
 
+.roadmap-film {
+  max-width: 760px;
+  margin: 0 auto 36px;
+}
+
+.roadmap-film video {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  background: var(--triton-navy);
+}
+
+.roadmap-film figcaption {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 6px 16px;
+  margin-top: 10px;
+}
+
+.roadmap-film a {
+  text-decoration: underline;
+}
+
 .roadmap-history-grid {
   display: grid;
   gap: 16px;

@@ -1,0 +1,40 @@
+The evolution of TritonAI
+UC San Diego, 2023–2026
+
+Triton, the animated mascot, narrates this video with an AI-generated voice.
+
+00:00
+Hi! I’m Triton! Can you fit a chemistry lab around a part-time job?
+
+00:04
+Class Planner lets students block out work hours, then compare schedules that fit.
+
+00:10
+It started in 2023, when UC San Diego tested TritonGPT with staff.
+
+00:15
+Campus employees got access in 2024. Students joined in 2025.
+
+00:20
+By 2026, you could ask a question right in the campus mobile app!
+
+00:25
+Instructors can point a course assistant to readings they choose.
+
+00:29
+In Procurement, AI flags contract language for a person to review.
+
+00:34
+Admissions staff can focus on transcripts that are hard to match.
+
+00:38
+The TritonAI Gateway connects campus apps to AI models.
+
+00:43
+With the Harness, staff can compare drafts. With Dictation, you speak, and the words appear at your cursor!
+
+00:50
+UC Merced launched its own assistant, SCOUT!
+
+00:53
+That’s TritonAI. What would you build next?
