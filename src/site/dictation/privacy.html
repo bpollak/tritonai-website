@@ -101,7 +101,7 @@
         <article class="doc-card">
           <span class="doc-card-num">01</span>
           <h3>Recordings</h3>
-          <p>Audio is held in memory while you dictate and while it is transcribed. The app does not save recordings to disk. If a clip reaches the recording limit or a send fails, the app holds it for up to 60 seconds while you decide, then discards it. Retry sends the clip again. A microphone check measures the level on your computer and is not kept or sent.</p>
+          <p>Audio is held in memory while you dictate and while it is transcribed. The app does not save recordings to disk. If a clip reaches the recording limit or a send fails, the app holds it for up to 60 seconds while you decide, then discards it. For longer recordings, the app keeps completed sections in memory during this time. Choosing Retry once sends the interrupted section and any remaining audio. A microphone check measures the level on your computer and is not kept or sent.</p>
         </article>
         <article class="doc-card">
           <span class="doc-card-num">02</span>
@@ -155,12 +155,12 @@
         <article class="doc-card">
           <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M4 16H3V3h13v1"/></svg>
           <h3>Clipboard</h3>
-          <p>Copy text puts the transcript on your clipboard when you ask. On a Mac, some applications receive text through a brief paste. To do that the app holds a copy of your current clipboard in memory, pastes the transcript, and puts your clipboard back within about half a second unless something else has changed it. It does not paste when the clipboard holds an item marked confidential. On Windows, insertion does not use the clipboard.</p>
+          <p>Copy text and Copy last dictation put your result on the system clipboard. Clearing the result in Dictation leaves your clipboard unchanged. On a Mac, some applications, including web text areas with multiline drafts, receive text through a brief paste. To do that the app holds a copy of your current clipboard in memory, pastes the transcript, and puts your clipboard back within about half a second unless something else has changed it. It does not paste when the clipboard holds an item marked confidential. On Windows, insertion does not use the clipboard.</p>
         </article>
       </div>
       <div class="doc-notes">
         <h3 id="support-report">Support report</h3>
-        <p>In Setup, you can review a report that shows your app version, whether you use Mac or Windows, your connection status and key type, whether Dictation detects a microphone and whether the shortcut is enabled. On Mac, it also shows whether Dictation found a campus key file and has Accessibility permission. If a Gateway request failed, the report can include the step that failed and an error code.</p>
+        <p>In Setup, you can review a report that shows your app version, whether you use Mac or Windows, your connection status and key type, whether Dictation detects a microphone and whether the shortcut is enabled. On Mac, it also shows whether Dictation found a campus key file and has Accessibility permission. If a Gateway request failed, the report can include the step that failed and an error code. The report can also show how long microphone startup, transcription and insertion took for your last completed dictation. These timings stay in memory until you quit.</p>
         <p>The report leaves out your key, audio, transcript, microphone name and the contents of Gateway replies. Choosing <strong>Copy report</strong> puts it on your clipboard. Dictation does not send the report. You decide whether to share it.</p>
         <h3>When Instant Start is on</h3>
         <p>Starting with version 0.3.30, Instant Start works automatically. After you dictate, your microphone can stay on for up to 15 minutes, even while you use other apps. Starting with version 0.3.32, each dictation restarts the 15 minutes, and closing the Dictation window keeps the microphone ready. On a Mac, opening Dictation can also turn on the microphone if the app is connected to the Gateway and already has microphone access. Launch at login leaves the microphone off.</p>
@@ -212,7 +212,7 @@
       </div>
       <aside class="doc-aside">
         <h3>Last updated</h3>
-        <p>December 16, 2026. This statement changes when the app does. The date here shows the latest revision.</p>
+        <p>December 20, 2026. This statement changes when the app does. The date here shows the latest revision.</p>
       </aside>
     </div>
   </section>
