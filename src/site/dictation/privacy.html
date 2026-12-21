@@ -66,12 +66,12 @@
         <article class="doc-card">
           <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="2" width="6" height="13" rx="3"/><path d="M5 10v2a7 7 0 0 0 14 0v-2M12 19v3"/></svg>
           <h3>Your recording</h3>
-          <p>When you finish dictating, the app sends the audio clip to a UC-hosted speech-to-text model through the Gateway. The request includes your chosen speech language. The default recording limit is five minutes, or one minute if you turn off the five-minute setting in Settings. If you reach either limit, the app asks you to confirm before sending the clip. Canceling before you stop sends no audio. Canceling after you stop cannot recall a clip that was already sent.</p>
+          <p>When you finish dictating, the app sends the audio clip to UC-hosted Cohere Transcribe through the Gateway. The request includes your chosen speech language. The default recording limit is five minutes, or one minute if you turn off the five-minute setting in Settings. If you reach either limit, the app asks you to confirm before sending the clip. Canceling before you stop sends no audio. Canceling after you stop cannot recall a clip that was already sent.</p>
         </article>
         <article class="doc-card">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16zM13 7l4 4"/></svg>
           <h3>The transcript, for cleanup</h3>
-          <p>In English, AI cleanup is on by default for Dictate here. The keyboard shortcut skips it by default. When cleanup is on, Dictation may send plain, unpunctuated text to a second UC-hosted model to decide whether to capitalize the first letter and add a period. Dictation skips this request if the text contains punctuation or numbers. Turning off AI cleanup skips this step.</p>
+          <p>In English, AI cleanup is on by default for Dictate here. The keyboard shortcut skips it by default. Starting with version 0.3.40, Dictation may send plain, unpunctuated English text to UC-hosted DeepSeek 4.1 Flash when cleanup is on. The model decides whether to capitalize the first letter and add a period. It receives no audio. Dictation skips this request if the text contains punctuation or numbers. Turning off AI cleanup skips this step.</p>
         </article>
         <article class="doc-card">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12a9 9 0 1 1-2.6-6.4M21 3v6h-6"/></svg>
@@ -212,7 +212,7 @@
       </div>
       <aside class="doc-aside">
         <h3>Last updated</h3>
-        <p>December 20, 2026. This statement changes when the app does. The date here shows the latest revision.</p>
+        <p>December 21, 2026. This statement changes when the app does. The date here shows the latest revision.</p>
       </aside>
     </div>
   </section>
