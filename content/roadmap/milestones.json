@@ -230,8 +230,8 @@
         { "label": "View the Harness access update", "href": "/about/tritonai-updates.html#2026-08-21-harness-builder-resources" }
       ],
       "owner": "TritonAI platform and solutions teams",
-      "lastReviewed": "2026-12-17",
-      "source": "Public builder pages including the Get Started with TritonAI page, the Skills Library, the Class Planner and Passport use cases, and the TritonAI Dictation pilot; Harness stable v0.4.3 release; the September 30 and October 1, 2026 TritonAI team planning review; and approved TritonAI team project records; reviewed December 17, 2026",
+      "lastReviewed": "2026-12-20",
+      "source": "Public builder pages including the Get Started with TritonAI page, the Skills Library, the Class Planner and Passport use cases, and the TritonAI Dictation pilot; Harness stable v0.4.4 release; the September 30 and October 1, 2026 TritonAI team planning review; and approved TritonAI team project records; reviewed December 20, 2026",
       "relatedSlides": ["TritonGPT Initiative", "AI Roadmap 2026 — Quarter 3", "Citizen Developer Ecosystem", "Campus App Hosting", "harness-memory-architecture", "harness-memory-scale-ucsd"],
       "icon": "wrench",
       "highlights": [
