@@ -2,7 +2,13 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import { readFile } from "node:fs/promises";
 import { HARNESS_GITHUB, installerFromRelease, guidedInstallerFromRelease, guidedInstallerIssues, releaseSnapshot, releaseSummaryIssues } from "../scripts/lib/harness-releases.mjs";
-const fixture = (tag = "v1.2.3") => ({ tag_name: tag, draft: false, prerelease: false, published_at: "2026-10-01T00:00:00Z", html_url: `${HARNESS_GITHUB}/releases/tag/${tag}`, body: "Release notes", assets: ["arm64.dmg", "x64.exe"].map((suffix) => ({ name: `TritonAI-Harness-${tag.slice(1)}-${suffix}`, browser_download_url: `${HARNESS_GITHUB}/releases/download/${tag}/TritonAI-Harness-${tag.slice(1)}-${suffix}`, size: 123, digest: `sha256:${"a".repeat(64)}`, state: "uploaded" })) });
+const fixture = (tag = "v1.2.3") => {
+  const prefix = `TritonAI-Harness-${tag.slice(1)}`;
+  const files = [`${prefix}-arm64.dmg`, "TritonAI-Harness-x86_64.AppImage", `${prefix}-amd64.deb`, `${prefix}-x64.exe`];
+  return { tag_name: tag, draft: false, prerelease: false, published_at: "2026-10-01T00:00:00Z", html_url: `${HARNESS_GITHUB}/releases/tag/${tag}`, body: "Release notes",
+    assets: files.map(name => ({ name, browser_download_url: `${HARNESS_GITHUB}/releases/download/${tag}/${name}`, size: 123, digest: `sha256:${"a".repeat(64)}`, state: "uploaded" })),
+  };
+};
 const previous = { version: "1.0.0", platforms: { mac: { label: "Download for Mac", architecture: "Apple Silicon", format: "DMG" }, windows: { label: "Download for Windows", architecture: "x64", format: "Setup EXE" } } };
 
 test("exclude draft, prerelease, nightly, and unknown-status releases", () => {
@@ -24,6 +30,18 @@ test("select actual installer files rather than blockmaps or release pages", () 
   assert.equal(result.releaseUrl, result.source);
   assert.equal(previous.version, "1.0.0");
 });
+test("Linux downloads use the stable tag for both the AppImage and Debian package", () => {
+  const release = fixture();
+  const { platforms } = installerFromRelease(release, previous, "2026-10-01");
+  assert.equal(platforms.appImage.downloadUrl, `${HARNESS_GITHUB}/releases/download/v1.2.3/TritonAI-Harness-x86_64.AppImage`);
+  assert.equal(platforms.deb.downloadUrl, `${HARNESS_GITHUB}/releases/download/v1.2.3/TritonAI-Harness-1.2.3-amd64.deb`);
+  for (const id of ["appImage", "deb"]) {
+    const invalid = fixture();
+    const asset = invalid.assets.find(file => file.name === platforms[id].filename);
+    asset.browser_download_url = asset.browser_download_url.replace("v1.2.3", "v1.2.2");
+    assert.throws(() => installerFromRelease(invalid, previous, "2026-10-01"), /Missing or invalid/);
+  }
+});
 test("reject missing Windows installers, bad digests, and foreign download URLs", () => {
   for (const alter of [r => r.assets.pop(), r => r.assets[0].digest = "bad", r => r.assets[0].browser_download_url = "https://example.com/app.dmg"]) {
     const release = fixture(); alter(release);
@@ -36,6 +54,7 @@ test("guided setup selects the Installer DMG and Setup EXE, excluding portable a
   release.assets = ["TritonAI-Installer-1.2.3-arm64.dmg", "TritonAI-Installer-Setup-1.2.3-x64.exe", "TritonAI-Installer-1.2.3-x64-portable.exe", "TritonAI-Installer-Setup-1.2.3-x64.exe.blockmap"].map(name => ({ name, browser_download_url: `https://github.com/UCSD/TritonAI-Installer/releases/download/v1.2.3/${name}`, size: 123, digest: `sha256:${"a".repeat(64)}`, state: "uploaded" }));
   const guided = guidedInstallerFromRelease(release, previous, "2026-10-01");
   assert.deepEqual(guidedInstallerIssues(guided), []);
+  assert.deepEqual(Object.keys(guided.platforms), ["mac", "windows"]);
   assert.equal(guided.platforms.windows.filename, "TritonAI-Installer-Setup-1.2.3-x64.exe");
   assert.throws(() => guidedInstallerFromRelease(fixture(), previous, "2026-10-01"), /official repository/);
   const invalid = structuredClone(guided);

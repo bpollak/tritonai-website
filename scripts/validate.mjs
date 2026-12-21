@@ -19,7 +19,7 @@ import { collectTokens } from "./lib/chrome-styling.mjs";
 import { collectStyling } from "./chrome-contract.mjs";
 import { loadSkillsSource } from "./lib/skills-source.mjs";
 import { isMirrored } from "./lib/mirrored-sites.mjs";
-import { HARNESS_GITHUB, HARNESS_RELEASE_PAGE, releaseFragment, releaseSummaryIssues, guidedInstallerIssues } from "./lib/harness-releases.mjs";
+import { HARNESS_GITHUB, HARNESS_RELEASE_PAGE, releaseFragment, releaseSummaryIssues, guidedInstallerIssues, harnessFilenames } from "./lib/harness-releases.mjs";
 
 
 const DIST_DIR = path.resolve("dist");
@@ -280,11 +280,11 @@ if (
 ) {
   contentFindings.push({ source: "harness/installer.json", issue: "Harness installer metadata must use the latest Harness release page" });
 }
-for (const platformId of ["mac", "windows"]) {
+const standaloneFiles = harnessFilenames(harnessInstallerContent.version);
+for (const [platformId, expectedFilename] of Object.entries(standaloneFiles)) {
   const platform = harnessInstallerContent.platforms?.[platformId] || {};
   const platformMissing = missingFields(platform, ["label", "architecture", "format", "filename", "sizeBytes", "sha256", "downloadUrl"]);
   if (platformMissing.length) contentFindings.push({ source: `harness/installer.json#${platformId}`, issue: `Missing fields: ${platformMissing.join(", ")}` });
-  const expectedFilename = `TritonAI-Harness-${harnessInstallerContent.version}-${platformId === "mac" ? "arm64.dmg" : "x64.exe"}`;
   const expectedDownloadUrl = `${HARNESS_GITHUB}/releases/download/v${harnessInstallerContent.version}/${expectedFilename}`;
   if (platform.filename !== expectedFilename || platform.downloadUrl !== expectedDownloadUrl) {
     contentFindings.push({ source: `harness/installer.json#${platformId}`, issue: "Harness downloads must point directly to the matching platform installer" });
@@ -1364,7 +1364,7 @@ for (const page of htmlFiles) {
   if (route === HARNESS_RELEASE_PAGE) {
     const latestId = releaseFragment(harnessReleasesContent.latestTag);
     const latest = $(`main #${latestId}`);
-    if (latest.length !== 1 || latest.find("a").filter((_, el) => $(el).attr("href") === harnessInstallerContent.platforms.mac.downloadUrl).length !== 1 || latest.find("a").filter((_, el) => $(el).attr("href") === harnessInstallerContent.platforms.windows.downloadUrl).length !== 1) {
+    if (latest.length !== 1 || Object.keys(standaloneFiles).some(id => latest.find("a").filter((_, el) => $(el).attr("href") === harnessInstallerContent.platforms[id].downloadUrl).length !== 1)) {
       contentFindings.push({ source: route, issue: "Harness release notes must show the current stable release and matching direct installers" });
     }
     for (const release of harnessReleasesContent.releases) {

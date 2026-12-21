@@ -387,7 +387,12 @@
 </section>
 <section class="build-answer">
 <h4>When does the Harness ask for approval?</h4>
-<p>Choose the mode per chat in the message composer. A chat created from within another chat inherits its mode. Other new chats use your last choice on that device or the app or project default. Without a saved override or remembered choice, the default is <strong>Auto</strong>. Full access allows enabled actions without approval prompts. Use <strong>Supervised</strong> while learning: safe reads may proceed, while file changes and write tools pause for approval. Command handling depends on the provider. Auto-accept edits permits file edits automatically; Auto handles routine actions automatically with provider-dependent review. Account permissions and plugin capabilities still limit which tools are available. <a data-harness-doc="docs/user/permission-modes.md">Read the Harness permission mode documentation</a>.</p>
+<p>Check <strong>Permissions</strong> in the message composer. The starting mode is <strong>Auto-accept edits</strong>, which lets Codex edit files and run commands inside the workspace. New chats remember your last choice on that device or use the app or project default. A chat started inside another chat inherits its mode.</p>
+<p>Choose <strong>Supervised</strong> to review file changes and write actions first. Safe reads may proceed. <strong>Auto</strong> uses automatic review where supported. <strong>Full access</strong> allows commands and edits without prompts. Your account permissions and enabled tools still apply. <a data-harness-doc="docs/user/permission-modes.md">Review permission modes</a>.</p>
+</section>
+<section class="build-answer">
+<h4>How do I use a saved API key?</h4>
+<p>Open <strong>Settings &gt; Secrets &gt; Add secret</strong> and give the key a name. Use that name in chat and check the destination, header and request body before approving. You can allow one request or repeated reads for four hours or for the chat. Writes with a saved key always require approval, even in Full access. <a data-harness-doc="docs/user/secrets.md">Read about saved secrets</a>.</p>
 </section>
 <section class="build-answer">
 <h4>Can I use the API for a production application?</h4>

@@ -3,7 +3,7 @@ title: TritonAI Harness
 path: /developer-apis/harness.html
 description: Use TritonAI Harness to work with local files and approved campus tools. Get a Gateway key, install the desktop app and practice with sample files.
 eyebrow: Build with TritonAI
-lastReviewed: 2026-12-16
+lastReviewed: 2026-12-20
 audiences: [staff, faculty, researchers, developers]
 owner: TritonAI
 source: "TritonAI Harness stable release notes and tagged user documentation; packaged plugin composition; UC San Diego AI service guidance; aggregate Harness activity from Plausible"
@@ -17,7 +17,7 @@ bannerMode: abstract
 
 <section class="hub-section hub-section-intro build-welcome illustrated-intro" aria-labelledby="harness-intro-heading">
 <div class="intro-copy">
-<p class="home-kicker">Desktop pilot · Mac (Apple Silicon) and Windows</p>
+<p class="home-kicker">Desktop pilot · Mac (Apple Silicon) and Windows · Linux x64 standalone</p>
 <h2 id="harness-intro-heading">Work with files on your computer</h2>
 <p>Compare drafts, summarize feedback or prepare a meeting brief. Choose a project folder, connect to campus models with your Gateway key and review each change before keeping it.</p>
 <div class="build-actions">
@@ -105,7 +105,7 @@ bannerMode: abstract
 <ul data-harness-current-highlights></ul>
 <p>Computer use starts off. Enable it in <strong>Settings &gt; General</strong>; on macOS, grant Accessibility and Screen Recording permissions and restart the Harness when prompted.</p>
 
-<p><a data-harness-release>Read the Harness <span data-harness-version></span> release notes</a> · <a data-harness-doc="docs/user/permission-modes.md">Review approval modes</a></p>
+<p><a data-harness-release>Read the Harness <span data-harness-version></span> release notes</a> · <a data-harness-doc="docs/user/permission-modes.md">Review approval modes</a> · <a data-harness-doc="docs/user/secrets.md">Use a saved API key</a></p>
 </section>
 
 <section class="hub-section hub-section-dark hub-full-bleed hub-full-bleed-flush harness-feature-map" id="harness-feature-map" aria-labelledby="harness-feature-map-heading">
@@ -195,7 +195,7 @@ bannerMode: abstract
 <path fill="#FFB900" d="M13 13h10v10H13z"/>
 </svg>
 <h3>Microsoft 365</h3>
-<p>Sign in to read Outlook mail and calendars. Drafts, mail organization, calendar changes and Teams access are opt-in. Sending to existing Teams chats requires separate permission. The plugin cannot send email.</p>
+<p>Sign in to read Outlook mail and calendars or find a shared meeting time. Drafts, mail organization, calendar changes and Teams access are opt-in. Sending to existing Teams chats requires separate permission. The plugin cannot send email.</p>
 </article>
 </div>
 <div class="col-sm-6 col-md-4" data-harness-plugin="kuali-build">
@@ -225,7 +225,7 @@ bannerMode: abstract
 <article class="panel panel-default hub-action-card">
 <span class="glyphicon glyphicon-th" aria-hidden="true"></span>
 <h3>Lucid</h3>
-<p>Search Lucidchart and Lucidspark. Creating, editing and sharing require opt-in and approval for each change. Team and Enterprise admins must first allow MCP access.</p>
+<p>Search Lucidchart and Lucidspark or edit a diagram in place. Creating, editing and sharing require opt-in and approval for each change. Team and Enterprise admins must first allow MCP access.</p>
 </article>
 </div>
 <div class="col-sm-6 col-md-4" data-harness-plugin="ucsd-assistant">
@@ -342,7 +342,7 @@ bannerMode: abstract
 <span class="comparison-mobile-label" aria-hidden="true">TritonAI Harness</span>
 <div class="comparison-table-val">
 <strong>Local workstation</strong>
-<small>Native desktop app installed on your Mac (M1+) or Windows x64 computer.</small>
+<small>Guided setup for Mac (M1+) and Windows x64. Linux x64 users can <a data-harness-release>download a standalone package</a>.</small>
 </div>
 </td>
 </tr>
@@ -410,7 +410,7 @@ bannerMode: abstract
 <span class="comparison-mobile-label" aria-hidden="true">TritonAI Harness</span>
 <div class="comparison-table-val">
 <strong>Per-chat approval modes</strong>
-<small>Supervised pauses for file changes and write tools. Full access allows actions without approval prompts. Plugin abilities and account permissions still apply.</small>
+<small>Supervised pauses for file changes and write tools. Full access allows commands and edits without prompts. Plugin abilities and account permissions still apply.</small>
 </div>
 </td>
 </tr>
@@ -507,7 +507,7 @@ Data classification
 <article>
 <span>03</span>
 <h3>Supervised execution</h3>
-<p>Start with Supervised while learning: safe reads may proceed, while file changes, write tools, and commands needing additional permissions pause for approval. Choose the mode in each chat; exact behavior depends on the provider. Full access allows actions without prompts.</p>
+<p>Choose Supervised while learning. Safe reads may proceed. The app asks before changing files, using write tools or running commands that need more permissions. Writes with saved secrets require approval in every mode.</p>
 </article>
 </div>
 <div class="col-sm-6 col-md-3">

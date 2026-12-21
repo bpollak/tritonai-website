@@ -22,8 +22,10 @@ links do not add or change a global navigation item or the Decorator shell.
 Harness metadata comes from the public GitHub Releases API for
 `UCSD/TritonAI-Harness`. The sync reads all release-list pages and the
 repository's designated latest stable release. It excludes drafts, prereleases,
-and nightly tags, and validates the exact Mac DMG and Windows EXE asset URLs,
-sizes, and source-provided SHA-256 digests before writing files.
+and nightly tags, and validates the URLs, sizes and source-provided SHA-256 digests for the Mac DMG,
+Windows EXE and Linux x64 packages before writing files. The Linux AppImage
+uses an unversioned filename under the release tag. The Debian package includes
+the version in its filename. Linux users install Codex CLI separately.
 
 `content/harness/releases.json` stores version, publication date, original
 notes URL, and a fingerprint of the source note body. It does not mirror raw

@@ -6247,6 +6247,8 @@ main#main-content .harness-release-card li { margin-bottom: 10px; }
 main#main-content .harness-release-archive li { margin-bottom: 12px; }
 main#main-content .harness-release-archive time { display: block; color: #53616c; }
 main#main-content .harness-release-card .btn { margin-bottom: 8px; }
+/* Keep keyboard focus clear of the floating chat control when downloads stack. */
+main#main-content .harness-release-card .harness-actions > .btn { scroll-margin-block-end: 110px; }
 .tutor-guide-note {
   background-color: #faf6e9;
   border-left: 4px solid #c69214;

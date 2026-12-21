@@ -12,7 +12,7 @@ export function harnessPublicationIssues(route, html, releases, summary, install
   if (route.endsWith("harness-release-notes.html")) {
     const current = canvas.find(`#${releaseFragment(releases.latestTag)}`);
     if (!current.length) issues.push("missing current release entry");
-    for (const id of ["mac", "windows"]) {
+    for (const id of Object.keys(installer.platforms)) {
       if (!current.find(`a[href="${installer.platforms[id].downloadUrl}"]`).length) issues.push(`${id} standalone Harness link differs`);
     }
     if (summary.highlights.some((text) => !canvas.text().includes(text))) issues.push("current release highlights differ");

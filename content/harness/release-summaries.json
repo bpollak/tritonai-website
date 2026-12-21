@@ -1748,6 +1748,215 @@
           "sha256": "a40fdb5c2df1e9b7749b335cd8c56529c694d767b8c77bd5b8ee6610902830cd"
         }
       }
+    },
+    "v0.4.4": {
+      "source": "https://github.com/UCSD/TritonAI-Harness/releases/tag/v0.4.4",
+      "sourceDigest": "b8c4b83d2a451e50d94b2b3e4526868f7c5b180aaeb823a0663dd20ad89b0755",
+      "lastReviewed": "2026-12-20",
+      "reviewStatus": "source-verified",
+      "highlights": [
+        "Save an API key in Settings under Secrets. Ask for it by name in a chat and review where the request will go. Harness always asks before using a saved key to make changes, even in Full access.",
+        "New chats now default to Auto-accept edits. You’ll find Computer Use under General and advanced coding settings under Developer Mode.",
+        "Find a meeting time that works for everyone in Outlook, read your own Teams chat or edit a Lucid diagram in place.",
+        "If your Mac can’t verify an update’s signature, Harness gives you a link to reinstall the app.",
+        "On Linux x64, choose the AppImage or the Debian package. Guided setup is available for Mac and Windows."
+      ],
+      "guidance": {
+        "setup": [
+          "On Mac and Windows, use TritonAI Installer for setup and repairs. On Linux, update Codex CLI separately."
+        ],
+        "faq": [
+          "If you previously chose Auto and the setting was blank, select Auto again to keep automatic review. You can change the default in Settings under Threads, New threads, Permissions."
+        ],
+        "privacy": [
+          "Memory saves daily chat summaries by default. In Settings, open General, then Memory to turn it off or choose to sync notes through OneDrive."
+        ],
+        "skills": [
+          "Open Settings and select Skills to browse TritonAI Commons. Skills you create stay under Your Skills until you choose to publish them."
+        ],
+        "citizen": [
+          "Before you send a saved draft, check its permission mode. A draft created in Full access keeps that setting after an update unless you change it."
+        ],
+        "models": [
+          "To replace a model access key, open Settings and select Providers. Choose On-prem models or Cloud models, select Change key, then choose Check access & save."
+        ]
+      },
+      "audience": {
+        "kind": "nontechnical-staff-and-faculty",
+        "policyVersion": 2
+      },
+      "claimEvidence": {
+        "version": "v0.4.4",
+        "highlights": [
+          {
+            "text": "Save an API key in Settings under Secrets. Ask for it by name in a chat and review where the request will go. Harness always asks before using a saved key to make changes, even in Full access.",
+            "evidence": [
+              {
+                "source": "https://github.com/UCSD/TritonAI-Harness/releases/tag/v0.4.4",
+                "quote": "Open **Settings → Secrets → Add secret** in the desktop or web app. Ask for a request by the secret's name, then review the destination, header and request body before approving."
+              },
+              {
+                "source": "https://github.com/UCSD/TritonAI-Harness/releases/tag/v0.4.4",
+                "quote": "Writes always ask, even in Full Access."
+              }
+            ]
+          },
+          {
+            "text": "New chats now default to Auto-accept edits. You’ll find Computer Use under General and advanced coding settings under Developer Mode.",
+            "evidence": [
+              {
+                "source": "https://github.com/UCSD/TritonAI-Harness/releases/tag/v0.4.4",
+                "quote": "Developer Mode groups advanced coding controls. Computer Use is back in General. New threads default to Auto-accept edits."
+              }
+            ]
+          },
+          {
+            "text": "Find a meeting time that works for everyone in Outlook, read your own Teams chat or edit a Lucid diagram in place.",
+            "evidence": [
+              {
+                "source": "https://github.com/UCSD/TritonAI-Harness/releases/tag/v0.4.4",
+                "quote": "Find shared Outlook meeting times, read Teams self-chat, edit Lucid diagrams in place"
+              }
+            ]
+          },
+          {
+            "text": "If your Mac can’t verify an update’s signature, Harness gives you a link to reinstall the app.",
+            "evidence": [
+              {
+                "source": "https://github.com/UCSD/TritonAI-Harness/releases/tag/v0.4.4",
+                "quote": "Mac updates prepare existing installations for UC San Diego signing. If signature verification prevents an update, Harness gives you a reinstall link."
+              }
+            ]
+          },
+          {
+            "text": "On Linux x64, choose the AppImage or the Debian package. Guided setup is available for Mac and Windows.",
+            "evidence": [
+              {
+                "source": "https://github.com/UCSD/TritonAI-Harness/releases/tag/v0.4.4",
+                "quote": "Linux users can now install Harness as an AppImage or a Debian package."
+              },
+              {
+                "source": "https://github.com/UCSD/TritonAI-Harness/releases/tag/v0.4.4",
+                "quote": "Available for Apple silicon Macs, Windows x64 and Linux x64."
+              },
+              {
+                "source": "https://github.com/UCSD/TritonAI-Harness/releases/tag/v0.4.4",
+                "quote": "provides managed setup for Mac and Windows."
+              }
+            ]
+          }
+        ],
+        "guidance": {
+          "setup": [
+            {
+              "text": "On Mac and Windows, use TritonAI Installer for setup and repairs. On Linux, update Codex CLI separately.",
+              "evidence": [
+                {
+                  "source": "https://github.com/UCSD/TritonAI-Harness/blob/v0.4.4/docs/user/updates.md",
+                  "quote": "On Mac and Windows, use the full TritonAI Installer for\ninitial setup and repairs. On Linux, update Codex CLI separately with the tool you used to install it."
+                }
+              ]
+            }
+          ],
+          "faq": [
+            {
+              "text": "If you previously chose Auto and the setting was blank, select Auto again to keep automatic review. You can change the default in Settings under Threads, New threads, Permissions.",
+              "evidence": [
+                {
+                  "source": "https://github.com/UCSD/TritonAI-Harness/blob/v0.4.4/docs/user/permission-modes.md",
+                  "quote": "Choose an app or project default in **Settings → Threads → New threads → Permissions**."
+                },
+                {
+                  "source": "https://github.com/UCSD/TritonAI-Harness/blob/v0.4.4/docs/user/permission-modes.md",
+                  "quote": "After upgrading, a blank setting uses **Auto-accept edits**.\nSelect **Auto** again if you want automatic review."
+                }
+              ]
+            }
+          ],
+          "privacy": [
+            {
+              "text": "Memory saves daily chat summaries by default. In Settings, open General, then Memory to turn it off or choose to sync notes through OneDrive.",
+              "evidence": [
+                {
+                  "source": "https://github.com/UCSD/TritonAI-Harness/blob/v0.4.4/docs/user/memory.md",
+                  "quote": "Memory keeps a daily summary of your threads in a folder of Markdown notes"
+                },
+                {
+                  "source": "https://github.com/UCSD/TritonAI-Harness/blob/v0.4.4/docs/user/memory.md",
+                  "quote": "Memory is on by default for new and existing installations"
+                },
+                {
+                  "source": "https://github.com/UCSD/TritonAI-Harness/blob/v0.4.4/docs/user/memory.md",
+                  "quote": "Choose **All environments** to turn Memory on or off"
+                },
+                {
+                  "source": "https://github.com/UCSD/TritonAI-Harness/blob/v0.4.4/docs/user/memory.md",
+                  "quote": "To see every computer's notes on each of them, turn on **Sync memory with OneDrive** under **Settings > General > Memory**."
+                }
+              ]
+            }
+          ],
+          "skills": [
+            {
+              "text": "Open Settings and select Skills to browse TritonAI Commons. Skills you create stay under Your Skills until you choose to publish them.",
+              "evidence": [
+                {
+                  "source": "https://github.com/UCSD/TritonAI-Harness/blob/v0.4.4/docs/user/tritonai-commons.md",
+                  "quote": "TritonAI Commons is the public skill library in **Settings → Skills**. AI Team and Community skills come from Commons; skills you create or add locally stay under **Your Skills** until you decide to publish them."
+                }
+              ]
+            }
+          ],
+          "citizen": [
+            {
+              "text": "Before you send a saved draft, check its permission mode. A draft created in Full access keeps that setting after an update unless you change it.",
+              "evidence": [
+                {
+                  "source": "https://github.com/UCSD/TritonAI-Harness/blob/v0.4.4/docs/user/permission-modes.md",
+                  "quote": "On web and desktop, an unsent draft also keeps the mode stored when it was created, including\nafter an upgrade or a change to app/project defaults. A draft created earlier in Full access\ntherefore stays in Full access until you change its mode."
+                }
+              ]
+            }
+          ],
+          "models": [
+            {
+              "text": "To replace a model access key, open Settings and select Providers. Choose On-prem models or Cloud models, select Change key, then choose Check access & save.",
+              "evidence": [
+                {
+                  "source": "https://github.com/UCSD/TritonAI-Harness/blob/v0.4.4/docs/user/tritonai-access-keys.md",
+                  "quote": "Open **Settings → Providers** and select **On-prem models** or **Cloud models**."
+                },
+                {
+                  "source": "https://github.com/UCSD/TritonAI-Harness/blob/v0.4.4/docs/user/tritonai-access-keys.md",
+                  "quote": "Select **Add key** for a new connection or **Change key** to replace an existing key.\nEnter the key and choose **Check access & save**."
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "sourceDocuments": {
+        "docs/user/updates.md": {
+          "url": "https://github.com/UCSD/TritonAI-Harness/blob/v0.4.4/docs/user/updates.md",
+          "sha256": "095e3afac913375572e9aef025ce67aa5a7a8ef1692e41a04b603a10307c978e"
+        },
+        "docs/user/permission-modes.md": {
+          "url": "https://github.com/UCSD/TritonAI-Harness/blob/v0.4.4/docs/user/permission-modes.md",
+          "sha256": "2e56a0705d75296cf63fba008d1bcd61cd74e4ef3f25931853c271386117f020"
+        },
+        "docs/user/memory.md": {
+          "url": "https://github.com/UCSD/TritonAI-Harness/blob/v0.4.4/docs/user/memory.md",
+          "sha256": "7f5e50e3596703f3ac03c0165edf577a289e2d24be095d15679d547eb7ab8de0"
+        },
+        "docs/user/tritonai-commons.md": {
+          "url": "https://github.com/UCSD/TritonAI-Harness/blob/v0.4.4/docs/user/tritonai-commons.md",
+          "sha256": "a40fdb5c2df1e9b7749b335cd8c56529c694d767b8c77bd5b8ee6610902830cd"
+        },
+        "docs/user/tritonai-access-keys.md": {
+          "url": "https://github.com/UCSD/TritonAI-Harness/blob/v0.4.4/docs/user/tritonai-access-keys.md",
+          "sha256": "40cc996b3f54f18efda1c3733668b1b0a751c9a82320dd32a7b3ae924baee3a3"
+        }
+      }
     }
   }
 }

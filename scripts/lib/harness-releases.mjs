@@ -36,23 +36,40 @@ export function releaseSnapshot(releases, latestTag, reviewedDate) {
   };
 }
 
+export function harnessFilenames(version) {
+  return {
+    mac: `TritonAI-Harness-${version}-arm64.dmg`,
+    windows: `TritonAI-Harness-${version}-x64.exe`,
+    appImage: "TritonAI-Harness-x86_64.AppImage",
+    deb: `TritonAI-Harness-${version}-amd64.deb`,
+  };
+}
+
+const linuxPackages = {
+  appImage: { label: "Linux AppImage", architecture: "x64", format: "AppImage" },
+  deb: { label: "Linux Debian package", architecture: "x64", format: "DEB" },
+};
+
 export function installerFromRelease(release, previous, reviewedDate) {
   const latest = `${HARNESS_GITHUB}/releases/latest`;
-  return downloadMetadata(release, { ...previous, source: latest, releaseUrl: latest }, reviewedDate, HARNESS_GITHUB, (version, id) => `TritonAI-Harness-${version}-${id === "mac" ? "arm64.dmg" : "x64.exe"}`);
+  const platforms = { ...previous.platforms, ...linuxPackages };
+  return downloadMetadata(release, { ...previous, platforms, source: latest, releaseUrl: latest }, reviewedDate, HARNESS_GITHUB, harnessFilenames);
 }
 
 export function guidedInstallerFromRelease(release, previous, reviewedDate) {
-  const result = downloadMetadata(release, previous, reviewedDate, GUIDED_INSTALLER_GITHUB, (version, id) => id === "mac" ? `TritonAI-Installer-${version}-arm64.dmg` : `TritonAI-Installer-Setup-${version}-x64.exe`);
+  const result = downloadMetadata(release, previous, reviewedDate, GUIDED_INSTALLER_GITHUB, version => ({
+    mac: `TritonAI-Installer-${version}-arm64.dmg`,
+    windows: `TritonAI-Installer-Setup-${version}-x64.exe`,
+  }));
   return { ...result, product: "TritonAI Installer", source: `${GUIDED_INSTALLER_GITHUB}/releases/latest`, releaseUrl: release.html_url };
 }
 
-function downloadMetadata(release, previous, reviewedDate, repositoryUrl, filenameFor) {
+function downloadMetadata(release, previous, reviewedDate, repositoryUrl, filenamesFor) {
   if (!stableRelease(release)) throw new Error("Installer source must be a published stable release.");
   if (release.html_url !== `${repositoryUrl}/releases/tag/${release.tag_name}`) throw new Error("Installer release must come from its official repository.");
   const version = release.tag_name.slice(1);
   const platforms = {};
-  for (const id of ["mac", "windows"]) {
-    const filename = filenameFor(version, id);
+  for (const [id, filename] of Object.entries(filenamesFor(version))) {
     const matching = (release.assets || []).filter((asset) => asset.name === filename);
     const asset = matching[0];
     const downloadUrl = `${repositoryUrl}/releases/download/${release.tag_name}/${filename}`;

@@ -3,7 +3,7 @@ title: Build with TritonAI
 path: /developer-apis/index.html
 description: Start with TritonAI Harness for everyday work on your computer, then connect an application or workflow through the TritonAI Gateway.
 eyebrow: TritonAI Harness and Gateway
-lastReviewed: 2026-12-16
+lastReviewed: 2026-12-20
 audiences: [developers, researchers, staff, leaders, students]
 source: TritonAI developer documentation, API access intake and funding guidance, UC Protection Level Classification, TritonAI strategy presentation, ITS-TritonAI n8n service documentation, TritonAI Harness stable documentation, the public Model Hub reviewed October 2, 2026, and RAIN student Gateway intake confirmed November 19, 2026
 canonicalUrl: /developer-apis/index.html
@@ -151,7 +151,7 @@ bannerMode: abstract
 
 <div class="hub-heading"><h2 id="harness-heading">Choose a client</h2></div>
 <div class="build-tool-grid">
-<article class="build-tool-preferred"><p class="build-tool-label">UC San Diego’s primary supported client</p><h3>TritonAI Harness</h3><p>Use campus skills and plugins on Mac (Apple Silicon) and Windows. Harness is in pilot for Gateway key holders.</p></article>
+<article class="build-tool-preferred"><p class="build-tool-label">UC San Diego’s primary supported client</p><h3>TritonAI Harness</h3><p>Guided setup is available for Mac (Apple Silicon) and Windows. Linux x64 packages are available separately. Harness is in pilot for Gateway key holders.</p></article>
 <article><p class="build-tool-label">Supported alternatives</p><h3>Claude Code and Codex</h3><p>Connect an existing terminal or desktop workflow to your approved models.</p></article>
 <article><p class="build-tool-label">Self-managed setup</p><h3>Hermes, OpenCode and others</h3><p>Use the Gateway endpoint and key with a compatible client you support.</p></article>
 </div>

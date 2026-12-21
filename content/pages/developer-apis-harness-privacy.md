@@ -3,7 +3,7 @@ title: TritonAI Harness Privacy Statement
 path: /developer-apis/harness-privacy.html
 description: How TritonAI Harness handles data residency, campus network transit, credential protection, and UC Protection Levels.
 eyebrow: Build with TritonAI
-lastReviewed: 2026-10-03
+lastReviewed: 2026-12-20
 audiences: [staff, faculty, researchers, developers]
 owner: TritonAI
 source: "UC San Diego IT Services AI governance and data protection guidance; TritonAI Harness stable tagged user, integration, and credential-storage documentation"
@@ -126,7 +126,7 @@ bannerMode: abstract
 <article>
 <span>03</span>
 <h3>Write permissions and approvals</h3>
-<p>Email draft tools create unsent drafts. Calendar write tools make real changes when enabled. Available actions depend on account permissions and plugin capabilities; the task approval mode determines when the agent asks. Choose Supervised for write tools to pause for approval. Full access allows enabled actions without approval prompts.</p>
+<p>Email draft tools create unsent drafts. Calendar write tools make real changes when enabled. Available actions depend on account permissions and plugin capabilities; the task approval mode determines when the agent asks. Choose Supervised for write tools to pause for approval. Writes using a saved secret require approval even in Full access.</p>
 </article>
 </div>
 <div class="col-sm-6 col-md-3">
@@ -205,4 +205,5 @@ bannerMode: abstract
 <p>TritonAI Harness <strong data-harness-version></strong>.</p></div>
 <p class="hub-section-action"><a class="btn btn-default" data-harness-release>Read the release notes</a></p>
 <ul data-harness-guidance="privacy"></ul>
+<p>When you use a <a data-harness-doc="docs/user/secrets.md">saved API key</a>, the destination service receives the key and the agent receives the response. Check the full address, header and request body before approving. Keep private information out of the key’s name because agents can see saved names.</p>
 </section>

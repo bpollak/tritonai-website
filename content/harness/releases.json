@@ -4,9 +4,15 @@
   "source": "https://github.com/UCSD/TritonAI-Harness/releases",
   "canonicalUrl": "/developer-apis/harness-release-notes.html",
   "dataClassification": "Public",
-  "lastReviewed": "2026-12-18",
-  "latestTag": "v0.4.3",
+  "lastReviewed": "2026-12-20",
+  "latestTag": "v0.4.4",
   "releases": [
+    {
+      "tag": "v0.4.4",
+      "publishedAt": "2026-12-20T22:06:22Z",
+      "notesUrl": "https://github.com/UCSD/TritonAI-Harness/releases/tag/v0.4.4",
+      "notesDigest": "b8c4b83d2a451e50d94b2b3e4526868f7c5b180aaeb823a0663dd20ad89b0755"
+    },
     {
       "tag": "v0.4.3",
       "publishedAt": "2026-12-10T04:37:49Z",

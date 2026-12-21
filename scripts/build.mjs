@@ -5,7 +5,7 @@ import { load } from "cheerio";
 import matter from "gray-matter";
 import MarkdownIt from "markdown-it";
 import { loadCatalog, renderSection } from "./lib/model-catalog.mjs";
-import { HARNESS_RELEASE_PAGE, releaseFragment, releaseSummaryIssues, guidedInstallerIssues } from "./lib/harness-releases.mjs";
+import { HARNESS_RELEASE_PAGE, releaseFragment, releaseSummaryIssues, guidedInstallerIssues, harnessFilenames } from "./lib/harness-releases.mjs";
 import { renderHarnessUsage } from "./lib/harness-usage.mjs";
 import { applyHarnessPageMetadata } from "./lib/harness-page-metadata.mjs";
 import { copyMirroredSites, MIRRORED_SITES } from "./lib/mirrored-sites.mjs";
@@ -222,7 +222,10 @@ function renderHarnessReleases(snapshot, summaries, installer) {
   const notes = detailed.map((release) => {
     const summary = summaries.releases[release.tag];
     const latest = release.tag === snapshot.latestTag;
-    const downloads = latest ? `<p class="harness-actions"><a class="btn btn-primary" href="${escapeHtml(installer.platforms.mac.downloadUrl)}">Download for Mac</a> <a class="btn btn-primary" href="${escapeHtml(installer.platforms.windows.downloadUrl)}">Download for Windows</a></p>` : "";
+    const downloads = latest ? `<p class="harness-actions">${Object.keys(harnessFilenames(installer.version)).map(id => {
+      const file = installer.platforms[id];
+      return `<a class="btn btn-primary" href="${escapeHtml(file.downloadUrl)}">${escapeHtml(file.label)}</a>`;
+    }).join(" ")}</p>` : "";
 
     return `<article class="harness-release-card" id="${releaseFragment(release.tag)}"><p class="home-kicker">${latest ? "Current stable release" : "Previous release"}</p><h2>TritonAI Harness ${escapeHtml(release.tag)}</h2><p>Published <time datetime="${escapeHtml(release.publishedAt)}">${escapeHtml(date(release.publishedAt))}</time></p><ul>${summary.highlights.map((item) => `<li>${escapeHtml(item)}</li>`).join("")}</ul>${downloads}<p><a href="${escapeHtml(release.notesUrl)}">Full ${escapeHtml(release.tag)} release notes on GitHub</a></p></article>`;
   }).join("");
@@ -1766,7 +1769,7 @@ requireFields(tritonAiUpdates, ["schemaVersion", "title", "description", "owner"
 tritonAiUpdates.lastReviewed = isoDate(tritonAiUpdates.lastReviewed);
 requireFields(harnessInstaller, ["schemaVersion", "product", "version", "publishedAt", "owner", "source", "lastReviewed", "dataClassification", "canonicalUrl", "releaseUrl", "platforms"], "content/harness/installer.json");
 harnessInstaller.lastReviewed = isoDate(harnessInstaller.lastReviewed);
-for (const platformId of ["mac", "windows"]) {
+for (const platformId of Object.keys(harnessFilenames(harnessInstaller.version))) {
   requireFields(harnessInstaller.platforms[platformId] || {}, ["label", "architecture", "format", "filename", "sizeBytes", "sha256", "downloadUrl"], `Harness installer platform ${platformId}`);
 }
 const updateStreamIds = new Set();

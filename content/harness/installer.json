@@ -3,7 +3,7 @@
   "product": "TritonAI Harness",
   "owner": "TritonAI service team",
   "source": "https://github.com/UCSD/TritonAI-Harness/releases/latest",
-  "lastReviewed": "2026-12-18",
+  "lastReviewed": "2026-12-20",
   "dataClassification": "Public",
   "canonicalUrl": "/developer-apis/start.html",
   "releaseUrl": "https://github.com/UCSD/TritonAI-Harness/releases/latest",
@@ -12,23 +12,41 @@
       "label": "Download for Mac",
       "architecture": "Apple Silicon",
       "format": "DMG",
-      "downloadUrl": "https://github.com/UCSD/TritonAI-Harness/releases/download/v0.4.3/TritonAI-Harness-0.4.3-arm64.dmg",
-      "filename": "TritonAI-Harness-0.4.3-arm64.dmg",
-      "sizeBytes": 308362231,
-      "sha256": "9ec8a6473f7896c6a83c945fe71c943b7e9a1ced02cede314add8b0826695ead"
+      "downloadUrl": "https://github.com/UCSD/TritonAI-Harness/releases/download/v0.4.4/TritonAI-Harness-0.4.4-arm64.dmg",
+      "filename": "TritonAI-Harness-0.4.4-arm64.dmg",
+      "sizeBytes": 364078714,
+      "sha256": "b1eeefcb39b586dddd5d766749ee1dbe1026fbaf8faac0206632d5909f1676e1"
     },
     "windows": {
       "label": "Download for Windows",
       "architecture": "x64",
       "format": "Setup EXE",
-      "downloadUrl": "https://github.com/UCSD/TritonAI-Harness/releases/download/v0.4.3/TritonAI-Harness-0.4.3-x64.exe",
-      "filename": "TritonAI-Harness-0.4.3-x64.exe",
-      "sizeBytes": 385034600,
-      "sha256": "619d7b3c58c9a44a93567e03f376988734e230ac6f857f8bea04f50aa6a0caf8"
+      "downloadUrl": "https://github.com/UCSD/TritonAI-Harness/releases/download/v0.4.4/TritonAI-Harness-0.4.4-x64.exe",
+      "filename": "TritonAI-Harness-0.4.4-x64.exe",
+      "sizeBytes": 470679856,
+      "sha256": "0eaf5cf098c92e024ea8b8e07e3b5a582e8f1a9c750a8e4254e58fa41e64ff81"
+    },
+    "appImage": {
+      "label": "Linux AppImage",
+      "architecture": "x64",
+      "format": "AppImage",
+      "filename": "TritonAI-Harness-x86_64.AppImage",
+      "sizeBytes": 329250917,
+      "sha256": "3f6e8ea486a96e1671fb26b7e626057e582ee55ad86cb2b688eb2e94eb5376dd",
+      "downloadUrl": "https://github.com/UCSD/TritonAI-Harness/releases/download/v0.4.4/TritonAI-Harness-x86_64.AppImage"
+    },
+    "deb": {
+      "label": "Linux Debian package",
+      "architecture": "x64",
+      "format": "DEB",
+      "filename": "TritonAI-Harness-0.4.4-amd64.deb",
+      "sizeBytes": 271740256,
+      "sha256": "44f08ede58be359c021b2ff11cb94fa2e00f31e31e25e0aa9726009403d4e28e",
+      "downloadUrl": "https://github.com/UCSD/TritonAI-Harness/releases/download/v0.4.4/TritonAI-Harness-0.4.4-amd64.deb"
     }
   },
-  "version": "0.4.3",
-  "publishedAt": "2026-12-10T04:37:49Z",
+  "version": "0.4.4",
+  "publishedAt": "2026-12-20T22:06:22Z",
   "guided": {
     "owner": "TritonAI service team",
     "dataClassification": "Public",
@@ -38,26 +56,26 @@
         "label": "Download for Mac",
         "architecture": "Apple Silicon",
         "format": "DMG",
-        "filename": "TritonAI-Installer-0.4.3-arm64.dmg",
-        "sizeBytes": 628032870,
-        "sha256": "c45efb6ee08b9dd732c2991eef2cc9ee6c19eb19980cd3f26488e3f14aaa609c",
-        "downloadUrl": "https://github.com/UCSD/TritonAI-Installer/releases/download/v0.4.3/TritonAI-Installer-0.4.3-arm64.dmg"
+        "filename": "TritonAI-Installer-0.4.4-arm64.dmg",
+        "sizeBytes": 705001542,
+        "sha256": "69222854d7808f0b18357e48ef1714619231faa3e01a340ae752e1875ad750eb",
+        "downloadUrl": "https://github.com/UCSD/TritonAI-Installer/releases/download/v0.4.4/TritonAI-Installer-0.4.4-arm64.dmg"
       },
       "windows": {
         "label": "Download for Windows",
         "architecture": "x64",
         "format": "Setup EXE",
-        "filename": "TritonAI-Installer-Setup-0.4.3-x64.exe",
-        "sizeBytes": 643691840,
-        "sha256": "09b74bc4a792955000b100064f531aebcb84f22de352463cb2a20138ccacafb3",
-        "downloadUrl": "https://github.com/UCSD/TritonAI-Installer/releases/download/v0.4.3/TritonAI-Installer-Setup-0.4.3-x64.exe"
+        "filename": "TritonAI-Installer-Setup-0.4.4-x64.exe",
+        "sizeBytes": 745991280,
+        "sha256": "a16b010c988b0312cd1075fe65409b05f03d40de9d73b466c695a71222c52fa1",
+        "downloadUrl": "https://github.com/UCSD/TritonAI-Installer/releases/download/v0.4.4/TritonAI-Installer-Setup-0.4.4-x64.exe"
       }
     },
-    "version": "0.4.3",
-    "publishedAt": "2026-12-10T04:38:06Z",
-    "lastReviewed": "2026-12-18",
+    "version": "0.4.4",
+    "publishedAt": "2026-12-20T22:07:49Z",
+    "lastReviewed": "2026-12-20",
     "product": "TritonAI Installer",
     "source": "https://github.com/UCSD/TritonAI-Installer/releases/latest",
-    "releaseUrl": "https://github.com/UCSD/TritonAI-Installer/releases/tag/v0.4.3"
+    "releaseUrl": "https://github.com/UCSD/TritonAI-Installer/releases/tag/v0.4.4"
   }
 }

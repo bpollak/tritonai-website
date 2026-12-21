@@ -1,10 +1,10 @@
 ---
 title: TritonAI Harness Release Notes
 path: /developer-apis/harness-release-notes.html
-description: Review stable TritonAI Harness releases, find direct Mac and Windows installers, and read the original release details.
+description: Review stable TritonAI Harness releases, download the app for Mac, Windows or Linux, and read the original release details.
 eyebrow: Build with TritonAI
 owner: TritonAI service team
-lastReviewed: 2026-10-01
+lastReviewed: 2026-12-20
 audiences: [staff, faculty, researchers, developers]
 source: https://github.com/UCSD/TritonAI-Harness/releases
 canonicalUrl: /developer-apis/harness-release-notes.html
@@ -15,7 +15,8 @@ bannerPosition: center
 bannerMode: abstract
 ---
 
-<div class="hub-section build-welcome"><p><strong>First installation?</strong> <a href="/developer-apis/start.html#harness">Use the guided installer</a>. To update an existing installation, open <strong>Settings &gt; About &gt; Check for Updates</strong>.</p></div>
+<div class="hub-section build-welcome"><p><strong>First installation on Mac or Windows?</strong> <a href="/developer-apis/start.html#harness">Use the guided installer</a>. To update an existing installation, open <strong>Settings &gt; About &gt; Check for Updates</strong>.</p>
+<p id="linux-setup"><strong>Linux x64</strong> requires a separate installation of Codex CLI. Verify it with <code>codex --version</code>. Allow the AppImage to run in file properties, or open the Debian package in your software installer. In Harness, open <strong>Settings &gt; Providers</strong>, select your model connection and choose <strong>Add key</strong>.</p></div>
 
 <div data-harness-release-notes></div>
 
