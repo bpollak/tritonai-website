@@ -1,22 +1,21 @@
 {
   "schemaVersion": 1,
   "owner": "TritonAI",
-  "source": "https://tritonai.ucsd.edu/ and the published TritonAI Discovery Series",
-  "lastReviewed": "2026-12-12",
+  "source": "https://tritonai.ucsd.edu/tritongpt/, https://tritonai.ucsd.edu/developer-apis/ and the published TritonAI Discovery Series",
+  "lastReviewed": "2026-12-21",
   "rotationIntervalMs": 7000,
   "slides": [
     {
-      "id": "ai-town-hall",
-      "expiresAt": "2026-12-14T12:00:00-08:00",
-      "title": "AI Town Hall · Dec 14 at 10:30 AM PT",
-      "accent": "AI in everyday work",
-      "description": "Campus staff will demonstrate how they use AI and share steps you can try.",
-      "image": "/_images/homepage/ai-town-hall-hero.png",
-      "optimizedImage": "/_images/homepage/ai-town-hall-hero-2048.webp",
-      "mobileImage": "/_images/homepage/ai-town-hall-hero-828.webp",
-      "imageAlt": "Abstract meeting circle with connected people",
-      "link": "https://ucsd.zoom.us/webinar/register/WN_Xm4nPvW1R2KB1iUm4GTonQ#/registration",
-      "linkLabel": "Register now"
+      "id": "tritonai-hub",
+      "title": "TritonGPT",
+      "accent": "Your campus AI assistant",
+      "description": "Sign in with your campus account to ask a question about UC San Diego or get help with a document.",
+      "image": "/_images/homepage/tritongpt-conversation.svg",
+      "optimizedImage": "/_images/homepage/tritongpt-conversation-2500.webp",
+      "mobileImage": "/_images/homepage/tritongpt-conversation-828.webp",
+      "imageAlt": "Two overlapping chat bubbles.",
+      "link": "/tritongpt/index.html",
+      "linkLabel": "Explore TritonGPT"
     },
     {
       "id": "discovery-series",
@@ -55,26 +54,15 @@
       }
     },
     {
-      "id": "tritonai-hub",
-      "title": "TritonAI",
-      "accent": "Campus AI at UC San Diego",
-      "description": "TritonGPT is the assistant most people start with. Sign in with your campus account.",
-      "image": "/_images/homepage/TritonAI_Hero_2500.png",
-      "optimizedImage": "/_images/homepage/TritonAI_Hero_2500.webp",
-      "mobileImage": "/_images/homepage/TritonAI_Hero_828.webp",
-      "imageAlt": "Colorful blue and gold grit pattern",
-      "link": "/tritongpt/index.html",
-      "linkLabel": "Explore TritonGPT"
-    },
-    {
       "id": "build-with-tritonai",
       "title": "Build with TritonAI",
       "accent": "TritonAI Harness and Gateway",
-      "description": "Try a task on your computer or connect an application to campus models.",
-      "image": "/_images/hero-abstract/build.webp",
-      "imageAlt": "Abstract blue circles, layers, and connecting lines on a navy background",
+      "description": "Try a Harness lesson with sample files or use the Gateway to connect your app to campus AI models.",
+      "image": "/_images/homepage/harness-gateway.svg",
+      "optimizedImage": "/_images/homepage/harness-gateway-2500.webp",
+      "imageAlt": "An application window connected to two model endpoints.",
       "link": "/developer-apis/index.html",
-      "linkLabel": "Explore Build resources"
+      "linkLabel": "Start building"
     }
   ]
 }
