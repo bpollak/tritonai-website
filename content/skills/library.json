@@ -1,25 +1,42 @@
 {
   "schemaVersion": 1,
-  "syncedAt": "2026-12-03T21:05:00.000Z",
+  "syncedAt": "2026-12-21T16:30:46.956Z",
   "source": {
     "repository": "dbalders/UCSD-Skills-Library",
-    "url": "https://github.com/dbalders/UCSD-Skills-Library",
+    "url": "https://github.com/UCSD/UCSD-Skills-Library",
     "description": "Agent skills for UC San Diego and TritonAI",
     "defaultBranch": "main",
-    "commitSha": "e89f790eab9c778f959420c03d1ae0337947534c",
-    "commitUrl": "https://github.com/dbalders/UCSD-Skills-Library/commit/e89f790eab9c778f959420c03d1ae0337947534c",
-    "commitDate": "2026-11-02T23:21:34Z",
-    "pushedAt": "2026-11-02T23:21:34Z",
+    "commitSha": "48e9a6b31105a46f26cdcd76543b024205ef8f75",
+    "commitUrl": "https://github.com/UCSD/UCSD-Skills-Library/commit/48e9a6b31105a46f26cdcd76543b024205ef8f75",
+    "commitDate": "2026-12-17T23:21:32Z",
+    "pushedAt": "2026-12-17T23:21:32Z",
     "license": "MIT"
   },
   "collections": [
     {
       "id": "tritonai",
       "label": "TritonAI maintained",
-      "count": 9
+      "count": 10
     }
   ],
   "skills": [
+    {
+      "name": "tritonai",
+      "description": "Navigate UC San Diego's TritonAI services and documentation. Use for questions or work involving TritonAI, TritonGPT, TritonAI Harness, the Developer API or Gateway, and campus n8n workflows.",
+      "collection": "tritonai",
+      "collectionLabel": "TritonAI maintained",
+      "maintainer": null,
+      "path": "tritonai/tritonai/SKILL.md",
+      "directory": "tritonai/tritonai",
+      "sourceUrl": "https://github.com/dbalders/UCSD-Skills-Library/blob/48e9a6b31105a46f26cdcd76543b024205ef8f75/tritonai/tritonai/SKILL.md",
+      "directoryUrl": "https://github.com/dbalders/UCSD-Skills-Library/tree/48e9a6b31105a46f26cdcd76543b024205ef8f75/tritonai/tritonai",
+      "resources": {
+        "references": 0,
+        "scripts": 0,
+        "assets": 0,
+        "other": 1
+      }
+    },
     {
       "name": "tritonai-autoreview",
       "description": "Use for TritonAI Harness or UCSD AI Tools code-review closeout before commit, pull request update, merge, release, or ship. Trigger when the user says use tritonai-autoreview, run TritonAI autoreview, autoreview this, auto review, Codex review, second-model review, review this branch, review this PR, review this commit, before merge, before ship, closeout review, run tests plus review, or fix accepted review findings.",
@@ -28,8 +45,8 @@
       "maintainer": null,
       "path": "tritonai/tritonai-autoreview/SKILL.md",
       "directory": "tritonai/tritonai-autoreview",
-      "sourceUrl": "https://github.com/dbalders/UCSD-Skills-Library/blob/e89f790eab9c778f959420c03d1ae0337947534c/tritonai/tritonai-autoreview/SKILL.md",
-      "directoryUrl": "https://github.com/dbalders/UCSD-Skills-Library/tree/e89f790eab9c778f959420c03d1ae0337947534c/tritonai/tritonai-autoreview",
+      "sourceUrl": "https://github.com/dbalders/UCSD-Skills-Library/blob/48e9a6b31105a46f26cdcd76543b024205ef8f75/tritonai/tritonai-autoreview/SKILL.md",
+      "directoryUrl": "https://github.com/dbalders/UCSD-Skills-Library/tree/48e9a6b31105a46f26cdcd76543b024205ef8f75/tritonai/tritonai-autoreview",
       "resources": {
         "references": 0,
         "scripts": 0,
@@ -45,8 +62,8 @@
       "maintainer": null,
       "path": "tritonai/tritonai-feedback/SKILL.md",
       "directory": "tritonai/tritonai-feedback",
-      "sourceUrl": "https://github.com/dbalders/UCSD-Skills-Library/blob/e89f790eab9c778f959420c03d1ae0337947534c/tritonai/tritonai-feedback/SKILL.md",
-      "directoryUrl": "https://github.com/dbalders/UCSD-Skills-Library/tree/e89f790eab9c778f959420c03d1ae0337947534c/tritonai/tritonai-feedback",
+      "sourceUrl": "https://github.com/dbalders/UCSD-Skills-Library/blob/48e9a6b31105a46f26cdcd76543b024205ef8f75/tritonai/tritonai-feedback/SKILL.md",
+      "directoryUrl": "https://github.com/dbalders/UCSD-Skills-Library/tree/48e9a6b31105a46f26cdcd76543b024205ef8f75/tritonai/tritonai-feedback",
       "resources": {
         "references": 0,
         "scripts": 0,
@@ -62,8 +79,8 @@
       "maintainer": null,
       "path": "tritonai/tritonai-harness-config/SKILL.md",
       "directory": "tritonai/tritonai-harness-config",
-      "sourceUrl": "https://github.com/dbalders/UCSD-Skills-Library/blob/e89f790eab9c778f959420c03d1ae0337947534c/tritonai/tritonai-harness-config/SKILL.md",
-      "directoryUrl": "https://github.com/dbalders/UCSD-Skills-Library/tree/e89f790eab9c778f959420c03d1ae0337947534c/tritonai/tritonai-harness-config",
+      "sourceUrl": "https://github.com/dbalders/UCSD-Skills-Library/blob/48e9a6b31105a46f26cdcd76543b024205ef8f75/tritonai/tritonai-harness-config/SKILL.md",
+      "directoryUrl": "https://github.com/dbalders/UCSD-Skills-Library/tree/48e9a6b31105a46f26cdcd76543b024205ef8f75/tritonai/tritonai-harness-config",
       "resources": {
         "references": 0,
         "scripts": 0,
@@ -79,8 +96,8 @@
       "maintainer": null,
       "path": "tritonai/ucsd-accessibility-compliance/SKILL.md",
       "directory": "tritonai/ucsd-accessibility-compliance",
-      "sourceUrl": "https://github.com/dbalders/UCSD-Skills-Library/blob/e89f790eab9c778f959420c03d1ae0337947534c/tritonai/ucsd-accessibility-compliance/SKILL.md",
-      "directoryUrl": "https://github.com/dbalders/UCSD-Skills-Library/tree/e89f790eab9c778f959420c03d1ae0337947534c/tritonai/ucsd-accessibility-compliance",
+      "sourceUrl": "https://github.com/dbalders/UCSD-Skills-Library/blob/48e9a6b31105a46f26cdcd76543b024205ef8f75/tritonai/ucsd-accessibility-compliance/SKILL.md",
+      "directoryUrl": "https://github.com/dbalders/UCSD-Skills-Library/tree/48e9a6b31105a46f26cdcd76543b024205ef8f75/tritonai/ucsd-accessibility-compliance",
       "resources": {
         "references": 1,
         "scripts": 0,
@@ -96,8 +113,8 @@
       "maintainer": null,
       "path": "tritonai/ucsd-cms/SKILL.md",
       "directory": "tritonai/ucsd-cms",
-      "sourceUrl": "https://github.com/dbalders/UCSD-Skills-Library/blob/e89f790eab9c778f959420c03d1ae0337947534c/tritonai/ucsd-cms/SKILL.md",
-      "directoryUrl": "https://github.com/dbalders/UCSD-Skills-Library/tree/e89f790eab9c778f959420c03d1ae0337947534c/tritonai/ucsd-cms",
+      "sourceUrl": "https://github.com/dbalders/UCSD-Skills-Library/blob/48e9a6b31105a46f26cdcd76543b024205ef8f75/tritonai/ucsd-cms/SKILL.md",
+      "directoryUrl": "https://github.com/dbalders/UCSD-Skills-Library/tree/48e9a6b31105a46f26cdcd76543b024205ef8f75/tritonai/ucsd-cms",
       "resources": {
         "references": 0,
         "scripts": 0,
@@ -113,8 +130,8 @@
       "maintainer": null,
       "path": "tritonai/ucsd-data-classification/SKILL.md",
       "directory": "tritonai/ucsd-data-classification",
-      "sourceUrl": "https://github.com/dbalders/UCSD-Skills-Library/blob/e89f790eab9c778f959420c03d1ae0337947534c/tritonai/ucsd-data-classification/SKILL.md",
-      "directoryUrl": "https://github.com/dbalders/UCSD-Skills-Library/tree/e89f790eab9c778f959420c03d1ae0337947534c/tritonai/ucsd-data-classification",
+      "sourceUrl": "https://github.com/dbalders/UCSD-Skills-Library/blob/48e9a6b31105a46f26cdcd76543b024205ef8f75/tritonai/ucsd-data-classification/SKILL.md",
+      "directoryUrl": "https://github.com/dbalders/UCSD-Skills-Library/tree/48e9a6b31105a46f26cdcd76543b024205ef8f75/tritonai/ucsd-data-classification",
       "resources": {
         "references": 3,
         "scripts": 0,
@@ -130,8 +147,8 @@
       "maintainer": null,
       "path": "tritonai/ucsd-decorator/SKILL.md",
       "directory": "tritonai/ucsd-decorator",
-      "sourceUrl": "https://github.com/dbalders/UCSD-Skills-Library/blob/e89f790eab9c778f959420c03d1ae0337947534c/tritonai/ucsd-decorator/SKILL.md",
-      "directoryUrl": "https://github.com/dbalders/UCSD-Skills-Library/tree/e89f790eab9c778f959420c03d1ae0337947534c/tritonai/ucsd-decorator",
+      "sourceUrl": "https://github.com/dbalders/UCSD-Skills-Library/blob/48e9a6b31105a46f26cdcd76543b024205ef8f75/tritonai/ucsd-decorator/SKILL.md",
+      "directoryUrl": "https://github.com/dbalders/UCSD-Skills-Library/tree/48e9a6b31105a46f26cdcd76543b024205ef8f75/tritonai/ucsd-decorator",
       "resources": {
         "references": 8,
         "scripts": 0,
@@ -147,8 +164,8 @@
       "maintainer": null,
       "path": "tritonai/ucsd-memory/SKILL.md",
       "directory": "tritonai/ucsd-memory",
-      "sourceUrl": "https://github.com/dbalders/UCSD-Skills-Library/blob/e89f790eab9c778f959420c03d1ae0337947534c/tritonai/ucsd-memory/SKILL.md",
-      "directoryUrl": "https://github.com/dbalders/UCSD-Skills-Library/tree/e89f790eab9c778f959420c03d1ae0337947534c/tritonai/ucsd-memory",
+      "sourceUrl": "https://github.com/dbalders/UCSD-Skills-Library/blob/48e9a6b31105a46f26cdcd76543b024205ef8f75/tritonai/ucsd-memory/SKILL.md",
+      "directoryUrl": "https://github.com/dbalders/UCSD-Skills-Library/tree/48e9a6b31105a46f26cdcd76543b024205ef8f75/tritonai/ucsd-memory",
       "resources": {
         "references": 0,
         "scripts": 0,
@@ -164,8 +181,8 @@
       "maintainer": null,
       "path": "tritonai/ucsd-memory-create/SKILL.md",
       "directory": "tritonai/ucsd-memory-create",
-      "sourceUrl": "https://github.com/dbalders/UCSD-Skills-Library/blob/e89f790eab9c778f959420c03d1ae0337947534c/tritonai/ucsd-memory-create/SKILL.md",
-      "directoryUrl": "https://github.com/dbalders/UCSD-Skills-Library/tree/e89f790eab9c778f959420c03d1ae0337947534c/tritonai/ucsd-memory-create",
+      "sourceUrl": "https://github.com/dbalders/UCSD-Skills-Library/blob/48e9a6b31105a46f26cdcd76543b024205ef8f75/tritonai/ucsd-memory-create/SKILL.md",
+      "directoryUrl": "https://github.com/dbalders/UCSD-Skills-Library/tree/48e9a6b31105a46f26cdcd76543b024205ef8f75/tritonai/ucsd-memory-create",
       "resources": {
         "references": 1,
         "scripts": 0,

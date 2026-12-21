@@ -48,6 +48,11 @@ jobs:
       - name: Install Chromium for UX checks
         run: npx playwright install --with-deps chromium
 
+      - name: Refresh UCSD Skills Library catalog
+        env:
+          SKILLS_GITHUB_TOKEN: ${{ github.token }}
+        run: npm run sync:skills
+
       - name: Validate both deployment modes
         run: |
           npm test

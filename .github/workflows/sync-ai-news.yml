@@ -63,6 +63,11 @@ jobs:
           fi
           npm run check:newsletter-links -- "${newsletters[@]}"
 
+      - name: Refresh UCSD Skills Library catalog
+        env:
+          SKILLS_GITHUB_TOKEN: ${{ github.token }}
+        run: npm run sync:skills
+
       - name: Validate the updated site
         if: steps.changes.outputs.changed == 'true'
         run: npm test
