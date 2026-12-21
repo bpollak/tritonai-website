@@ -1,5 +1,5 @@
 {
-  "lastSynced": "2026-12-12T22:54:22.362Z",
+  "lastSynced": "2026-12-21T16:32:52.608Z",
   "source": "https://docs.tritonai.ucsd.edu/api/model-catalog",
   "models": [
     {
@@ -272,7 +272,7 @@
       "family": "GLM 5.3",
       "hosting": "Approved enterprise cloud",
       "type": "Chat and reasoning",
-      "maxInputTokens": 1000000,
+      "maxInputTokens": 872000,
       "logo": {
         "src": "/images/model-logos/zai.webp",
         "alt": "Z.ai"
